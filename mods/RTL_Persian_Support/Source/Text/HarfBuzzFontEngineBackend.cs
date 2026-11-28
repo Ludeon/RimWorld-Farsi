@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
+using System.Text.RegularExpressions;
 using UnityEngine;
 
 namespace RTL_Persian.TextRendering
@@ -11,18 +12,21 @@ namespace RTL_Persian.TextRendering
     /// SheenBidi, and Unity's TextCore FontEngine glyph-ID atlas. Draws via
     /// GUI.DrawTextureWithTexCoords inside GUIStyle.Internal_Draw* so GUIClip scrollviews,
     /// GUI.matrix UI scaling, RichText colors, bold styling, and backgrounds remain exact.
-    /// Automatically delegates non-custom-font or fallback paths to ManagedImGuiBackend.
+    /// Automatically delegates missing glyphs (e.g. Latin in IranianSans) to fallback fonts.
     /// </summary>
     internal sealed class HarfBuzzFontEngineBackend : IRtlTextBackend, ICustomImGuiRenderer
     {
         private sealed class PreparedGlyph
         {
+            public string FontKey;
+            public int PointSize;
             public uint GlyphId;
             public float XOffset;
             public float YOffset;
             public float XAdvance;
             public Color? ColorOverride;
             public bool IsBold;
+            public bool SkipDraw;
         }
 
         private sealed class PreparedLine
@@ -33,7 +37,6 @@ namespace RTL_Persian.TextRendering
 
         private sealed class PreparedBlock
         {
-            public string FontKey;
             public int PointSize;
             public float Ascender;
             public float LineStep;
@@ -86,13 +89,21 @@ namespace RTL_Persian.TextRendering
         }
 
         private const int MaxBlockCache = 4000;
+        private const float LatinCompactScale = 0.84f;
+        private const float PersianCompactScale = 0.88f;
+
+        private static readonly Regex GluedTimeUnitRegex = new Regex(
+            @"(\d)(ساعت|روز|دقیقه|ثانیه|سال|ماه|هفته)(?![\u0600-\u06FF\uFB50-\uFEFC])",
+            RegexOptions.Compiled
+        );
 
         private readonly IRtlTextBackend _fallback;
         private readonly FontEngineGlyphAtlas _atlas = new FontEngineGlyphAtlas();
+        private readonly List<string> _fallbackFontKeys = new List<string>(4);
         private readonly Dictionary<BlockCacheKey, PreparedBlock> _blockCache = new Dictionary<BlockCacheKey, PreparedBlock>();
         private readonly Queue<BlockCacheKey> _blockOrder = new Queue<BlockCacheKey>();
-        private readonly Dictionary<string, bool> _preShapedSkipCache = new Dictionary<string, bool>(StringComparer.Ordinal);
         private RtlGlyphOut[] _shapeScratch;
+        private RtlGlyphOut[] _fallbackScratch;
 
         public HarfBuzzFontEngineBackend(IRtlTextBackend fallback)
         {
@@ -101,9 +112,14 @@ namespace RTL_Persian.TextRendering
 
         public string Name => "HarfBuzz+SheenBidi+FontEngine";
 
-        public IntPtr RegisterFont(string fontKey, byte[] ttfBytes)
+        public IntPtr RegisterFont(string fontKey, byte[] ttfBytes, bool addAsFallback = true)
         {
-            return _atlas.RegisterFont(fontKey, ttfBytes);
+            IntPtr h = _atlas.RegisterFont(fontKey, ttfBytes);
+            if (h != IntPtr.Zero && addAsFallback && !_fallbackFontKeys.Contains(fontKey))
+            {
+                _fallbackFontKeys.Add(fontKey);
+            }
+            return h;
         }
 
         public bool IsNativeReadyForStyle(GUIStyle style)
@@ -167,7 +183,6 @@ namespace RTL_Persian.TextRendering
             {
                 _blockCache.Clear();
                 _blockOrder.Clear();
-                _preShapedSkipCache.Clear();
             }
         }
 
@@ -224,7 +239,8 @@ namespace RTL_Persian.TextRendering
                 var line = block.Lines[l];
                 for (int g = 0; g < line.Glyphs.Count; g++)
                 {
-                    _atlas.TryGetOrRasterizeGlyph(block.FontKey, block.PointSize, line.Glyphs[g].GlyphId, out _);
+                    var pg = line.Glyphs[g];
+                    _atlas.TryGetOrRasterizeGlyph(pg.FontKey, pg.PointSize > 0 ? pg.PointSize : block.PointSize, pg.GlyphId, out _);
                 }
             }
             _atlas.FlushDirtyPages();
@@ -255,7 +271,8 @@ namespace RTL_Persian.TextRendering
                     for (int g = 0; g < line.Glyphs.Count; g++)
                     {
                         PreparedGlyph pg = line.Glyphs[g];
-                        if (_atlas.TryGetOrRasterizeGlyph(block.FontKey, block.PointSize, pg.GlyphId, out var glyph) && glyph.HasPixels)
+                        int ptSize = pg.PointSize > 0 ? pg.PointSize : block.PointSize;
+                        if (!pg.SkipDraw && _atlas.TryGetOrRasterizeGlyph(pg.FontKey, ptSize, pg.GlyphId, out var glyph) && glyph.HasPixels)
                         {
                             float qx = penX + glyph.BearingX + pg.XOffset;
                             float qy = baselineY - (glyph.BearingY + pg.YOffset);
@@ -352,11 +369,15 @@ namespace RTL_Persian.TextRendering
                     return true;
             }
 
-            if (!NativeShaperInterop.GetFontMetrics(nativeFont, pointSize, out float asc, out float desc, out float gap))
+            int persianPointSize = Mathf.Max(8, Mathf.RoundToInt(pointSize * PersianCompactScale));
+            if (!NativeShaperInterop.GetFontMetrics(nativeFont, persianPointSize, out float asc, out float desc, out float gap))
                 return false;
 
             float metricLineH = asc - desc + Math.Max(0f, gap);
-            float lineStep = style.lineHeight > 0f ? Math.Max(style.lineHeight, metricLineH) : metricLineH;
+            float lineStep = style.lineHeight > 0f ? style.lineHeight : metricLineH;
+            float baselineAscender = style.lineHeight > 0f
+                ? Math.Min(asc, lineStep * 0.78f)
+                : asc;
 
             string normalized = NormalizeForHarfBuzz(logicalText);
             string[] paragraphs = normalized.Split('\n');
@@ -382,7 +403,7 @@ namespace RTL_Persian.TextRendering
 
                 if (float.IsInfinity(innerWidthConstraint) || innerWidthConstraint <= 4f)
                 {
-                    PreparedLine single = ShapePlainLine(nativeFont, plain, 0, plain.Length, -1, pointSize, stacks, isBoldStyle, out bool rtl);
+                    PreparedLine single = ShapePlainLine(fontKey, nativeFont, plain, 0, plain.Length, -1, pointSize, stacks, isBoldStyle, out bool rtl);
                     if (single == null) return false;
                     if (rtl) anyRtl = true;
                     if (single.AdvanceX > maxLineWidth) maxLineWidth = single.AdvanceX;
@@ -390,7 +411,7 @@ namespace RTL_Persian.TextRendering
                     continue;
                 }
 
-                PreparedLine fullTry = ShapePlainLine(nativeFont, plain, 0, plain.Length, -1, pointSize, stacks, isBoldStyle, out bool paraRtl);
+                PreparedLine fullTry = ShapePlainLine(fontKey, nativeFont, plain, 0, plain.Length, -1, pointSize, stacks, isBoldStyle, out bool paraRtl);
                 if (fullTry == null) return false;
                 if (paraRtl) anyRtl = true;
 
@@ -403,14 +424,13 @@ namespace RTL_Persian.TextRendering
 
                 // Word-wrap logical words cleanly against native HarfBuzz width
                 int baseOverride = paraRtl ? 1 : 0;
-                WrapAndShapeParagraph(nativeFont, plain, stacks, innerWidthConstraint, baseOverride, pointSize, isBoldStyle, lines, ref maxLineWidth);
+                WrapAndShapeParagraph(fontKey, nativeFont, plain, stacks, innerWidthConstraint, baseOverride, pointSize, isBoldStyle, lines, ref maxLineWidth);
             }
 
             block = new PreparedBlock
             {
-                FontKey = fontKey,
                 PointSize = pointSize,
-                Ascender = asc,
+                Ascender = baselineAscender,
                 LineStep = lineStep,
                 MaxLineWidth = maxLineWidth,
                 TotalHeight = lines.Count * lineStep,
@@ -437,6 +457,7 @@ namespace RTL_Persian.TextRendering
         }
 
         private void WrapAndShapeParagraph(
+            string fontKey,
             IntPtr nativeFont,
             string plain,
             RichTextTokenizer.TagEntry[][] stacks,
@@ -451,10 +472,10 @@ namespace RTL_Persian.TextRendering
             int idx = 0;
             while (idx < plain.Length)
             {
-                while (idx < plain.Length && plain[idx] == ' ') idx++;
+                while (idx < plain.Length && (plain[idx] == ' ' || plain[idx] == '\u00A0')) idx++;
                 if (idx >= plain.Length) break;
                 int start = idx;
-                while (idx < plain.Length && plain[idx] != ' ') idx++;
+                while (idx < plain.Length && plain[idx] != ' ' && plain[idx] != '\u00A0') idx++;
                 words.Add((start, idx - start));
             }
 
@@ -477,7 +498,7 @@ namespace RTL_Persian.TextRendering
                     int mid = lo + ((hi - lo) >> 1);
                     int pStart = words[wStart].start;
                     int pEnd = words[mid - 1].start + words[mid - 1].length;
-                    PreparedLine cand = ShapePlainLine(nativeFont, plain, pStart, pEnd - pStart, baseOverride, pointSize, stacks, isBoldStyle, out _);
+                    PreparedLine cand = ShapePlainLine(fontKey, nativeFont, plain, pStart, pEnd - pStart, baseOverride, pointSize, stacks, isBoldStyle, out _);
                     if (cand != null && cand.AdvanceX <= maxWidth)
                     {
                         bestEnd = mid;
@@ -498,9 +519,20 @@ namespace RTL_Persian.TextRendering
                     continue;
                 }
 
-                // Single oversized token: split at safe non-combining boundaries
-                int cStart = words[wStart].start;
-                int cLimit = cStart + words[wStart].length;
+                // Avoid chopping short Persian/Arabic words (e.g. "روز", "سال") mid-word when slightly wider than column.
+                var singleWord = words[wStart];
+                PreparedLine wholeWord = ShapePlainLine(fontKey, nativeFont, plain, singleWord.start, singleWord.length, baseOverride, pointSize, stacks, isBoldStyle, out _);
+                if (wholeWord != null && (singleWord.length <= 10 || wholeWord.AdvanceX <= maxWidth * 1.35f))
+                {
+                    if (wholeWord.AdvanceX > maxLineWidth) maxLineWidth = wholeWord.AdvanceX;
+                    outLines.Add(wholeWord);
+                    wStart++;
+                    continue;
+                }
+
+                // Very long unspaced token (URL/path/ID): split at safe non-combining boundaries
+                int cStart = singleWord.start;
+                int cLimit = cStart + singleWord.length;
                 while (cStart < cLimit)
                 {
                     int clo = cStart + 1;
@@ -508,7 +540,7 @@ namespace RTL_Persian.TextRendering
                     int bestCharEnd = Math.Min(cLimit, cStart + 1);
                     while (bestCharEnd < cLimit && PersianShaper.IsTransparentMark(plain[bestCharEnd]))
                         bestCharEnd++;
-                    PreparedLine bestChunk = ShapePlainLine(nativeFont, plain, cStart, bestCharEnd - cStart, baseOverride, pointSize, stacks, isBoldStyle, out _);
+                    PreparedLine bestChunk = ShapePlainLine(fontKey, nativeFont, plain, cStart, bestCharEnd - cStart, baseOverride, pointSize, stacks, isBoldStyle, out _);
 
                     while (clo <= chi)
                     {
@@ -516,7 +548,7 @@ namespace RTL_Persian.TextRendering
                         while (cmid < cLimit && PersianShaper.IsTransparentMark(plain[cmid]))
                             cmid++;
 
-                        PreparedLine chunk = ShapePlainLine(nativeFont, plain, cStart, cmid - cStart, baseOverride, pointSize, stacks, isBoldStyle, out _);
+                        PreparedLine chunk = ShapePlainLine(fontKey, nativeFont, plain, cStart, cmid - cStart, baseOverride, pointSize, stacks, isBoldStyle, out _);
                         if (chunk != null && chunk.AdvanceX <= maxWidth)
                         {
                             bestCharEnd = cmid;
@@ -541,6 +573,7 @@ namespace RTL_Persian.TextRendering
         }
 
         private PreparedLine ShapePlainLine(
+            string fontKey,
             IntPtr nativeFont,
             string plain,
             int startIndex,
@@ -551,13 +584,16 @@ namespace RTL_Persian.TextRendering
             bool isBoldStyle,
             out bool baseIsRtl)
         {
+            int mainPointSize = Mathf.Max(8, Mathf.RoundToInt(pixelSize * PersianCompactScale));
+            int compactPointSize = Mathf.Max(8, Mathf.RoundToInt(pixelSize * LatinCompactScale));
+
             if (!NativeShaperInterop.ShapeLine(
                 nativeFont,
                 plain,
                 startIndex,
                 length,
                 baseOverride,
-                pixelSize,
+                mainPointSize,
                 ref _shapeScratch,
                 out int glyphCount,
                 out float totalAdv,
@@ -565,30 +601,242 @@ namespace RTL_Persian.TextRendering
             {
                 return null;
             }
-
             var list = new List<PreparedGlyph>(glyphCount);
+            float recomputedAdv = 0f;
+
             for (int i = 0; i < glyphCount; i++)
             {
                 RtlGlyphOut go = _shapeScratch[i];
                 int globalPlainIdx = startIndex + (int)go.Cluster;
-                ResolveStyleAt(stacks, globalPlainIdx, out Color? colorOverride, out bool tagBold);
+                char logicalCh = (globalPlainIdx >= 0 && globalPlainIdx < plain.Length) ? plain[globalPlainIdx] : '\0';
+                bool isInvisibleFormat = IsInvisibleFormatChar(logicalCh);
 
+                // Compact ASCII Latin runs (A-Z/a-z) even when primary font (e.g. Vazirmatn) has them natively,
+                // while keeping pure-numeric LTR runs (e.g. 120, 41/60) at full size.
+                if (go.IsRtl == 0 && go.GlyphId != 0 && IsAsciiLetter(logicalCh))
+                {
+                    int endLatin = i + 1;
+                    int minLat = (int)go.Cluster;
+                    int maxLat = minLat;
+                    while (endLatin < glyphCount)
+                    {
+                        RtlGlyphOut nGo = _shapeScratch[endLatin];
+                        if (nGo.IsRtl != 0 || nGo.GlyphId == 0)
+                            break;
+                        int nGlobal = startIndex + (int)nGo.Cluster;
+                        char nCh = (nGlobal >= 0 && nGlobal < plain.Length) ? plain[nGlobal] : '\0';
+                        if (!IsAsciiLetter(nCh) && !char.IsDigit(nCh) && nCh != '-' && nCh != '.' && nCh != '_' && nCh != ' ')
+                            break;
+                        if (nCh == ' ')
+                        {
+                            bool moreLatin = false;
+                            for (int look = endLatin + 1; look < glyphCount; look++)
+                            {
+                                if (_shapeScratch[look].IsRtl != 0) break;
+                                int lg = startIndex + (int)_shapeScratch[look].Cluster;
+                                char lch = (lg >= 0 && lg < plain.Length) ? plain[lg] : '\0';
+                                if (lch != ' ')
+                                {
+                                    moreLatin = _shapeScratch[look].GlyphId != 0 && IsAsciiLetter(lch);
+                                    break;
+                                }
+                            }
+                            if (!moreLatin) break;
+                        }
+                        if ((int)nGo.Cluster < minLat) minLat = (int)nGo.Cluster;
+                        if ((int)nGo.Cluster > maxLat) maxLat = (int)nGo.Cluster;
+                        endLatin++;
+                    }
+
+                    int latStart = startIndex + minLat;
+                    int latEnd = Math.Min(startIndex + length, startIndex + maxLat + 1);
+                    if (NativeShaperInterop.ShapeLine(nativeFont, plain, latStart, latEnd - latStart, 0, compactPointSize, ref _fallbackScratch, out int latCount, out _, out _) && latCount > 0)
+                    {
+                        for (int k = 0; k < latCount; k++)
+                        {
+                            RtlGlyphOut lgo = _fallbackScratch[k];
+                            int lgIdx = latStart + (int)lgo.Cluster;
+                            ResolveStyleAt(stacks, lgIdx, out Color? lCol, out bool lBold);
+                            list.Add(new PreparedGlyph
+                            {
+                                FontKey = fontKey,
+                                PointSize = compactPointSize,
+                                GlyphId = lgo.GlyphId,
+                                XOffset = lgo.XOffset,
+                                YOffset = lgo.YOffset,
+                                XAdvance = lgo.XAdvance,
+                                ColorOverride = lCol,
+                                IsBold = isBoldStyle || lBold,
+                                SkipDraw = false
+                            });
+                            recomputedAdv += lgo.XAdvance;
+                        }
+                        i = endLatin - 1;
+                        continue;
+                    }
+                }
+
+                if (go.GlyphId == 0 && !isInvisibleFormat && !char.IsWhiteSpace(logicalCh) && _fallbackFontKeys.Count > 0)
+                {
+                    // Collect contiguous missing-glyph cluster span in the same BiDi direction
+                    byte dirFlag = go.IsRtl;
+                    int endRun = i + 1;
+                    int minLocal = (int)go.Cluster;
+                    int maxLocal = minLocal;
+
+                    while (endRun < glyphCount)
+                    {
+                        RtlGlyphOut nextGo = _shapeScratch[endRun];
+                        int nextGlobal = startIndex + (int)nextGo.Cluster;
+                        char nextCh = (nextGlobal >= 0 && nextGlobal < plain.Length) ? plain[nextGlobal] : '\0';
+                        if (nextGo.IsRtl != dirFlag)
+                            break;
+                        if (nextGo.GlyphId != 0 && !char.IsWhiteSpace(nextCh))
+                            break;
+                        // Stop before trailing spaces unless bridging two missing glyphs
+                        if (char.IsWhiteSpace(nextCh))
+                        {
+                            bool moreMissing = false;
+                            for (int look = endRun + 1; look < glyphCount; look++)
+                            {
+                                if (_shapeScratch[look].IsRtl != dirFlag) break;
+                                int lg = startIndex + (int)_shapeScratch[look].Cluster;
+                                char lch = (lg >= 0 && lg < plain.Length) ? plain[lg] : '\0';
+                                if (!char.IsWhiteSpace(lch))
+                                {
+                                    moreMissing = _shapeScratch[look].GlyphId == 0 && !IsInvisibleFormatChar(lch);
+                                    break;
+                                }
+                            }
+                            if (!moreMissing) break;
+                        }
+                        if ((int)nextGo.Cluster < minLocal) minLocal = (int)nextGo.Cluster;
+                        if ((int)nextGo.Cluster > maxLocal) maxLocal = (int)nextGo.Cluster;
+                        endRun++;
+                    }
+
+                    int sliceStart = startIndex + minLocal;
+                    int sliceEnd = startIndex + maxLocal + 1;
+                    if (sliceEnd > startIndex + length) sliceEnd = startIndex + length;
+                    while (sliceEnd < startIndex + length && PersianShaper.IsTransparentMark(plain[sliceEnd]))
+                        sliceEnd++;
+
+                    float fbPixelSize = dirFlag == 0 ? compactPointSize : mainPointSize;
+                    if (TryShapeWithFallback(fontKey, plain, sliceStart, sliceEnd - sliceStart, dirFlag != 0 ? 1 : 0, fbPixelSize, stacks, isBoldStyle, list, ref recomputedAdv))
+                    {
+                        i = endRun - 1;
+                        continue;
+                    }
+                }
+
+                ResolveStyleAt(stacks, globalPlainIdx, out Color? colorOverride, out bool tagBold);
                 list.Add(new PreparedGlyph
                 {
+                    FontKey = fontKey,
+                    PointSize = mainPointSize,
                     GlyphId = go.GlyphId,
                     XOffset = go.XOffset,
                     YOffset = go.YOffset,
                     XAdvance = go.XAdvance,
                     ColorOverride = colorOverride,
-                    IsBold = isBoldStyle || tagBold
+                    IsBold = isBoldStyle || tagBold,
+                    SkipDraw = isInvisibleFormat || (go.GlyphId == 0 && char.IsControl(logicalCh))
                 });
+                recomputedAdv += go.XAdvance;
             }
 
             return new PreparedLine
             {
                 Glyphs = list,
-                AdvanceX = totalAdv
+                AdvanceX = recomputedAdv > 0f ? recomputedAdv : totalAdv
             };
+        }
+
+        private static bool IsAsciiLetter(char c) => (c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z');
+
+        private bool TryShapeWithFallback(
+            string primaryFontKey,
+            string plain,
+            int sliceStart,
+            int sliceLength,
+            int baseOverride,
+            float pixelSize,
+            RichTextTokenizer.TagEntry[][] stacks,
+            bool isBoldStyle,
+            List<PreparedGlyph> targetList,
+            ref float recomputedAdv)
+        {
+            if (sliceLength <= 0)
+                return false;
+
+            int fbPointSize = Mathf.Max(8, Mathf.RoundToInt(pixelSize));
+            for (int f = 0; f < _fallbackFontKeys.Count; f++)
+            {
+                string fbKey = _fallbackFontKeys[f];
+                if (string.Equals(fbKey, primaryFontKey, StringComparison.Ordinal))
+                    continue;
+                if (!_atlas.TryGetNativeFont(fbKey, out IntPtr fbHandle))
+                    continue;
+
+                if (!NativeShaperInterop.ShapeLine(
+                    fbHandle,
+                    plain,
+                    sliceStart,
+                    sliceLength,
+                    baseOverride,
+                    fbPointSize,
+                    ref _fallbackScratch,
+                    out int fbCount,
+                    out _,
+                    out _) || fbCount <= 0)
+                {
+                    continue;
+                }
+
+                bool anyResolved = false;
+                for (int k = 0; k < fbCount; k++)
+                {
+                    if (_fallbackScratch[k].GlyphId != 0)
+                    {
+                        anyResolved = true;
+                        break;
+                    }
+                }
+                if (!anyResolved)
+                    continue;
+
+                for (int k = 0; k < fbCount; k++)
+                {
+                    RtlGlyphOut go = _fallbackScratch[k];
+                    int globalPlainIdx = sliceStart + (int)go.Cluster;
+                    char logicalCh = (globalPlainIdx >= 0 && globalPlainIdx < plain.Length) ? plain[globalPlainIdx] : '\0';
+                    ResolveStyleAt(stacks, globalPlainIdx, out Color? colorOverride, out bool tagBold);
+
+                    targetList.Add(new PreparedGlyph
+                    {
+                        FontKey = fbKey,
+                        PointSize = fbPointSize,
+                        GlyphId = go.GlyphId,
+                        XOffset = go.XOffset,
+                        YOffset = go.YOffset,
+                        XAdvance = go.XAdvance,
+                        ColorOverride = colorOverride,
+                        IsBold = isBoldStyle || tagBold,
+                        SkipDraw = IsInvisibleFormatChar(logicalCh)
+                    });
+                    recomputedAdv += go.XAdvance;
+                }
+                return true;
+            }
+            return false;
+        }
+
+        private static bool IsInvisibleFormatChar(char c)
+        {
+            return (c >= '\u200B' && c <= '\u200F')
+                || (c >= '\u202A' && c <= '\u202E')
+                || (c >= '\u2066' && c <= '\u2069')
+                || c == '\uFEFF';
         }
 
         private bool ResolveFontKey(GUIStyle style, out string fontKey)
@@ -629,8 +877,11 @@ namespace RTL_Persian.TextRendering
 
         private static string NormalizeForHarfBuzz(string text)
         {
-            string s = text.Replace("\r\n", "\n").Replace('\r', '\n');
-            return PersianShaper.NormalizePersianCharacters(s);
+            string s = text.Replace("\r\n", "\n").Replace('\r', '\n').Replace('\t', ' ');
+            s = PersianShaper.NormalizePersianCharacters(s);
+            if (s.IndexOf('\u200B') >= 0)
+                s = s.Replace("\u200B", "");
+            return GluedTimeUnitRegex.Replace(s, "$1 $2");
         }
 
         private static void ResolveStyleAt(

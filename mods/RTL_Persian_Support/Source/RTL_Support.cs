@@ -22,7 +22,8 @@ namespace RTL_Persian
         private static Font _iranianSansFont;
         private static Font _osFont;
 
-        // Cached Base Font Sizes for Scaling
+        // Cached Base Font Assets & Sizes for Scaling
+        private static Font[] _originalFonts;
         private static int[] _baseFontSizes;
         private static int[] _baseTextFieldFontSizes;
         private static int[] _baseTextAreaFontSizes;
@@ -156,8 +157,25 @@ namespace RTL_Persian
                     anyRegistered = true;
 
                 string iranianPath = Path.Combine(_contentPack.RootDir, "IranianSans.ttf");
-                if (File.Exists(iranianPath) && nativeBackend.RegisterFont("IranianSans", File.ReadAllBytes(iranianPath)) != IntPtr.Zero)
+                if (File.Exists(iranianPath) && nativeBackend.RegisterFont("IranianSans", File.ReadAllBytes(iranianPath), addAsFallback: false) != IntPtr.Zero)
                     anyRegistered = true;
+
+                string[] osFallbacks = new string[]
+                {
+                    @"C:\Windows\Fonts\segoeui.ttf",
+                    @"C:\Windows\Fonts\arial.ttf",
+                    @"C:\Windows\Fonts\tahoma.ttf",
+                    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+                    "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
+                };
+                for (int i = 0; i < osFallbacks.Length; i++)
+                {
+                    if (File.Exists(osFallbacks[i]))
+                    {
+                        nativeBackend.RegisterFont($"OSFallback_{i}", File.ReadAllBytes(osFallbacks[i]));
+                        break;
+                    }
+                }
 
                 if (anyRegistered)
                 {
@@ -361,6 +379,14 @@ namespace RTL_Persian
                     UpdateSelectedFont();
                     if (PersianFont != null)
                     {
+                        if (_originalFonts == null && Text.fontStyles != null && Text.fontStyles.Length > 0)
+                        {
+                            _originalFonts = new Font[Text.fontStyles.Length];
+                            for (int i = 0; i < Text.fontStyles.Length; i++)
+                            {
+                                _originalFonts[i] = Text.fontStyles[i]?.font;
+                            }
+                        }
                         if (OriginalFont == null && Text.fontStyles != null && Text.fontStyles.Length > 0 && Text.fontStyles[0] != null)
                         {
                             OriginalFont = Text.fontStyles[0].font;
@@ -383,6 +409,21 @@ namespace RTL_Persian
             }
 
             Widgets.ClearLabelCache();
+        }
+
+        public static Font GetOriginalFontForSize(int fontSize)
+        {
+            if (_originalFonts != null && _originalFonts.Length > 0)
+            {
+                if (fontSize <= 12 && _originalFonts[0] != null) return _originalFonts[0];
+                if (fontSize <= 15 && _originalFonts.Length > 1 && _originalFonts[1] != null) return _originalFonts[1];
+                if (_originalFonts.Length > 2 && _originalFonts[2] != null) return _originalFonts[2];
+                for (int i = 0; i < _originalFonts.Length; i++)
+                {
+                    if (_originalFonts[i] != null) return _originalFonts[i];
+                }
+            }
+            return OriginalFont;
         }
 
         private static readonly FieldInfo _fontsField = typeof(Text).GetField("fonts", BindingFlags.NonPublic | BindingFlags.Static);
@@ -646,6 +687,53 @@ namespace RTL_Persian
             if (__state.Active)
             {
                 RTL_Support.suppressAnchorPatch = __state.PrevSuppress;
+            }
+            return __exception;
+        }
+    }
+
+    // Patch 5b: Keep FloatMenuOption labels left-aligned when extraPartOnGUI (e.g. [i] info button)
+    // is positioned after Text.CalcSize(Label).x from the left edge.
+    [HarmonyPatch(typeof(FloatMenuOption), "DoGUI")]
+    public static class Patch_FloatMenuOption_DoGUI
+    {
+        public struct FloatMenuState
+        {
+            public bool Active;
+            public bool PrevSuppressAnchor;
+            public bool PrevSuppressMiddle;
+        }
+
+        [HarmonyPrefix]
+        public static void Prefix(FloatMenuOption __instance, out FloatMenuState __state)
+        {
+            if (__instance != null
+                && __instance.extraPartOnGUI != null
+                && !__instance.extraPartRightJustified
+                && RTL_Support.IsPersianActive())
+            {
+                __state = new FloatMenuState
+                {
+                    Active = true,
+                    PrevSuppressAnchor = RTL_Support.suppressAnchorPatch,
+                    PrevSuppressMiddle = RTL_Support.suppressMiddleLeftFlip
+                };
+                RTL_Support.suppressAnchorPatch = true;
+                RTL_Support.suppressMiddleLeftFlip = true;
+            }
+            else
+            {
+                __state = default;
+            }
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, FloatMenuState __state)
+        {
+            if (__state.Active)
+            {
+                RTL_Support.suppressAnchorPatch = __state.PrevSuppressAnchor;
+                RTL_Support.suppressMiddleLeftFlip = __state.PrevSuppressMiddle;
             }
             return __exception;
         }

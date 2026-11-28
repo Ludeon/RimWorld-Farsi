@@ -42,10 +42,22 @@ namespace RTL_Persian.Patches
         public struct DrawScope
         {
             public bool AlignmentOverridden;
+            public bool FontOverridden;
             public GUIStyle Style;
             public TextAnchor OriginalAlignment;
+            public Font OriginalFont;
+            public int OriginalFontSize;
             public bool ScratchUsed;
             internal CustomDrawPayload CustomPayload;
+        }
+
+        public struct MeasureScope
+        {
+            public bool ScratchUsed;
+            public bool FontOverridden;
+            public GUIStyle Style;
+            public Font OriginalFont;
+            public int OriginalFontSize;
         }
 
         public static void PrepareDraw(
@@ -83,6 +95,16 @@ namespace RTL_Persian.Patches
                     style.alignment = flipped;
                     effectiveAlignment = flipped;
                 }
+            }
+
+            if ((settings == null || settings.enablePersianFont) && ShouldUseCompactEnglishStyle(style, origText, out Font origEngFont, out int compactSize))
+            {
+                scope.FontOverridden = true;
+                scope.Style = style;
+                scope.OriginalFont = style.font;
+                scope.OriginalFontSize = style.fontSize;
+                style.font = origEngFont;
+                style.fontSize = compactSize;
             }
 
             if (settings != null && !settings.enablePersianFixer)
@@ -127,9 +149,15 @@ namespace RTL_Persian.Patches
 
         public static void FinishDraw(ref DrawScope scope)
         {
-            if (scope.AlignmentOverridden && scope.Style != null)
+            if (scope.Style != null)
             {
-                scope.Style.alignment = scope.OriginalAlignment;
+                if (scope.AlignmentOverridden)
+                    scope.Style.alignment = scope.OriginalAlignment;
+                if (scope.FontOverridden)
+                {
+                    scope.Style.font = scope.OriginalFont;
+                    scope.Style.fontSize = scope.OriginalFontSize;
+                }
             }
             if (scope.ScratchUsed)
             {
@@ -182,18 +210,29 @@ namespace RTL_Persian.Patches
                 && custom.TryCalcMinMaxWidth(style, content.text, out minMax);
         }
 
-        public static bool PrepareMeasure(GUIStyle style, float width, ref GUIContent content)
+        public static MeasureScope PrepareMeasure(GUIStyle style, float width, ref GUIContent content)
         {
+            var scope = default(MeasureScope);
             if (ImGuiTextGuard.IsInsideHook || style == null || content == null)
-                return false;
+                return scope;
 
             string origText = content.text;
             if (string.IsNullOrEmpty(origText) || !RTL_Support.IsPersianActive())
-                return false;
+                return scope;
 
             ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
+            if ((settings == null || settings.enablePersianFont) && ShouldUseCompactEnglishStyle(style, origText, out Font origEngFont, out int compactSize))
+            {
+                scope.FontOverridden = true;
+                scope.Style = style;
+                scope.OriginalFont = style.font;
+                scope.OriginalFontSize = style.fontSize;
+                style.font = origEngFont;
+                style.fontSize = compactSize;
+            }
+
             if (settings != null && !settings.enablePersianFixer)
-                return false;
+                return scope;
 
             IRtlTextBackend backend = RtlBackends.Active;
             string shaped = width > 0f && !float.IsInfinity(width)
@@ -203,7 +242,50 @@ namespace RTL_Persian.Patches
             if (!ReferenceEquals(shaped, origText))
             {
                 content = ImGuiScratchContent.Prepare(content, shaped);
-                return true;
+                scope.ScratchUsed = true;
+            }
+            return scope;
+        }
+
+        public static void FinishMeasure(ref MeasureScope scope)
+        {
+            if (scope.FontOverridden && scope.Style != null)
+            {
+                scope.Style.font = scope.OriginalFont;
+                scope.Style.fontSize = scope.OriginalFontSize;
+            }
+            if (scope.ScratchUsed)
+            {
+                ImGuiScratchContent.ReleaseImageRef();
+            }
+        }
+
+        private static bool ShouldUseCompactEnglishStyle(GUIStyle style, string text, out Font origFont, out int compactSize)
+        {
+            origFont = null;
+            compactSize = style.fontSize;
+            if (RTL_Support.PersianFont == null || style.font != RTL_Support.PersianFont || ContainsRtlOrPresentation(text))
+                return false;
+
+            Font fallback = RTL_Support.GetOriginalFontForSize(style.fontSize);
+            if (fallback == null)
+                return false;
+
+            origFont = fallback;
+            compactSize = style.fontSize >= 12 ? style.fontSize - 1 : style.fontSize;
+            return true;
+        }
+
+        internal static bool ContainsRtlOrPresentation(string text)
+        {
+            for (int i = 0; i < text.Length; i++)
+            {
+                char c = text[i];
+                if ((c >= '\u0600' && c <= '\u06FF')
+                    || (c >= '\u0750' && c <= '\u077F')
+                    || (c >= '\uFB50' && c <= '\uFEFC')
+                    || (c >= '\u0590' && c <= '\u05FF'))
+                    return true;
             }
             return false;
         }
@@ -291,12 +373,12 @@ namespace RTL_Persian.Patches
     public static class Patch_GUIStyle_Internal_CalcSize
     {
         [HarmonyPrefix]
-        public static bool Prefix(GUIStyle __instance, ref GUIContent content, ref Vector2 __result, out bool __state)
+        public static bool Prefix(GUIStyle __instance, ref GUIContent content, ref Vector2 __result, out ImGuiHookHelper.MeasureScope __state)
         {
             if (ImGuiHookHelper.TryOverrideCalcSize(__instance, content, float.PositiveInfinity, out Vector2 sz))
             {
                 __result = sz;
-                __state = false;
+                __state = default;
                 return false;
             }
             __state = ImGuiHookHelper.PrepareMeasure(__instance, -1f, ref content);
@@ -304,9 +386,9 @@ namespace RTL_Persian.Patches
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception, bool __state)
+        public static Exception Finalizer(Exception __exception, ref ImGuiHookHelper.MeasureScope __state)
         {
-            if (__state) ImGuiScratchContent.ReleaseImageRef();
+            ImGuiHookHelper.FinishMeasure(ref __state);
             return __exception;
         }
     }
@@ -315,12 +397,12 @@ namespace RTL_Persian.Patches
     public static class Patch_GUIStyle_Internal_CalcSizeWithConstraints
     {
         [HarmonyPrefix]
-        public static bool Prefix(GUIStyle __instance, ref GUIContent content, Vector2 maxSize, ref Vector2 __result, out bool __state)
+        public static bool Prefix(GUIStyle __instance, ref GUIContent content, Vector2 maxSize, ref Vector2 __result, out ImGuiHookHelper.MeasureScope __state)
         {
             if (ImGuiHookHelper.TryOverrideCalcSize(__instance, content, maxSize.x, out Vector2 sz))
             {
                 __result = sz;
-                __state = false;
+                __state = default;
                 return false;
             }
             __state = ImGuiHookHelper.PrepareMeasure(__instance, maxSize.x, ref content);
@@ -328,9 +410,9 @@ namespace RTL_Persian.Patches
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception, bool __state)
+        public static Exception Finalizer(Exception __exception, ref ImGuiHookHelper.MeasureScope __state)
         {
-            if (__state) ImGuiScratchContent.ReleaseImageRef();
+            ImGuiHookHelper.FinishMeasure(ref __state);
             return __exception;
         }
     }
@@ -339,12 +421,12 @@ namespace RTL_Persian.Patches
     public static class Patch_GUIStyle_CalcHeight
     {
         [HarmonyPrefix]
-        public static bool Prefix(GUIStyle __instance, ref GUIContent content, float width, ref float __result, out bool __state)
+        public static bool Prefix(GUIStyle __instance, ref GUIContent content, float width, ref float __result, out ImGuiHookHelper.MeasureScope __state)
         {
             if (ImGuiHookHelper.TryOverrideCalcHeight(__instance, content, width, out float h))
             {
                 __result = h;
-                __state = false;
+                __state = default;
                 return false;
             }
             __state = ImGuiHookHelper.PrepareMeasure(__instance, width, ref content);
@@ -352,9 +434,9 @@ namespace RTL_Persian.Patches
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception, bool __state)
+        public static Exception Finalizer(Exception __exception, ref ImGuiHookHelper.MeasureScope __state)
         {
-            if (__state) ImGuiScratchContent.ReleaseImageRef();
+            ImGuiHookHelper.FinishMeasure(ref __state);
             return __exception;
         }
     }
@@ -363,12 +445,12 @@ namespace RTL_Persian.Patches
     public static class Patch_GUIStyle_Internal_CalcMinMaxWidth
     {
         [HarmonyPrefix]
-        public static bool Prefix(GUIStyle __instance, ref GUIContent content, ref Vector2 __result, out bool __state)
+        public static bool Prefix(GUIStyle __instance, ref GUIContent content, ref Vector2 __result, out ImGuiHookHelper.MeasureScope __state)
         {
             if (ImGuiHookHelper.TryOverrideCalcMinMaxWidth(__instance, content, out Vector2 mm))
             {
                 __result = mm;
-                __state = false;
+                __state = default;
                 return false;
             }
             __state = ImGuiHookHelper.PrepareMeasure(__instance, -1f, ref content);
@@ -376,9 +458,9 @@ namespace RTL_Persian.Patches
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception, bool __state)
+        public static Exception Finalizer(Exception __exception, ref ImGuiHookHelper.MeasureScope __state)
         {
-            if (__state) ImGuiScratchContent.ReleaseImageRef();
+            ImGuiHookHelper.FinishMeasure(ref __state);
             return __exception;
         }
     }
@@ -389,7 +471,7 @@ namespace RTL_Persian.Patches
         [HarmonyPrefix]
         public static bool Prefix(Rect rect, string text, ref string __result)
         {
-            if (string.IsNullOrEmpty(text) || !RTL_Support.IsPersianActive())
+            if (string.IsNullOrEmpty(text) || !ImGuiHookHelper.ContainsRtlOrPresentation(text) || !RTL_Support.IsPersianActive())
                 return true;
 
             ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
@@ -407,7 +489,7 @@ namespace RTL_Persian.Patches
         [HarmonyPrefix]
         public static bool Prefix(string str, float width, Dictionary<string, string> cache, ref string __result)
         {
-            if (string.IsNullOrEmpty(str) || !RTL_Support.IsPersianActive())
+            if (string.IsNullOrEmpty(str) || !ImGuiHookHelper.ContainsRtlOrPresentation(str) || !RTL_Support.IsPersianActive())
                 return true;
 
             ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
