@@ -39,7 +39,7 @@ jobs:
             rid: osx-universal
             lib_name: librtl_shaper.dylib
             smoke_exe: rtl_shaper_smoke
-            cmake_args: '-DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=x86_64;arm64'
+            cmake_args: -DCMAKE_BUILD_TYPE=Release
 
     steps:
       - name: Checkout repository

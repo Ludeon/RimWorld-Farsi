@@ -4,6 +4,10 @@ if(POLICY CMP0091)
     cmake_policy(SET CMP0091 NEW)
 endif()
 
+if(APPLE AND NOT DEFINED CMAKE_OSX_ARCHITECTURES)
+    set(CMAKE_OSX_ARCHITECTURES "x86_64;arm64" CACHE STRING "" FORCE)
+endif()
+
 project(rtl_shaper LANGUAGES C CXX)
 
 set(CMAKE_C_STANDARD 11)
@@ -28,6 +32,14 @@ FetchContent_Declare(
     GIT_SHALLOW    TRUE
 )
 FetchContent_MakeAvailable(SheenBidi)
+if(NOT TARGET SheenBidi)
+    add_library(SheenBidi STATIC "${sheenbidi_SOURCE_DIR}/Source/SheenBidi.c")
+    target_compile_definitions(SheenBidi PRIVATE SB_CONFIG_UNITY)
+    target_include_directories(SheenBidi PUBLIC
+        "${sheenbidi_SOURCE_DIR}/Headers"
+        "${sheenbidi_SOURCE_DIR}/Source"
+    )
+endif()
 
 # HarfBuzz (Old MIT) — Pure OpenType GSUB/GPOS shaping without FreeType dependency
 set(HB_HAVE_FREETYPE OFF CACHE BOOL "" FORCE)
