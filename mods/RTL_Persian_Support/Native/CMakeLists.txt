@@ -56,10 +56,11 @@ add_library(rtl_shaper SHARED
 target_compile_definitions(rtl_shaper PRIVATE RTL_SHAPER_EXPORTS)
 target_include_directories(rtl_shaper PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}"
+    "${harfbuzz_SOURCE_DIR}/src"
     "${sheenbidi_SOURCE_DIR}/Headers"
 )
 target_link_libraries(rtl_shaper PRIVATE
-    harfbuzz::harfbuzz
+    harfbuzz
     SheenBidi
 )
 
