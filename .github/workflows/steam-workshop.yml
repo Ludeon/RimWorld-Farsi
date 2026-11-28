@@ -71,6 +71,7 @@ jobs:
           cp -r mods/RTL_Persian_Support/About "$STAGING_DIR/"
           cp -r mods/RTL_Persian_Support/Assemblies "$STAGING_DIR/"
           cp -r mods/RTL_Persian_Support/Resources "$STAGING_DIR/"
+          [ -d "mods/RTL_Persian_Support/Native" ] && cp -r mods/RTL_Persian_Support/Native "$STAGING_DIR/"
           cp mods/RTL_Persian_Support/*.ttf "$STAGING_DIR/" 2>/dev/null || true
           cp mods/RTL_Persian_Support/README.txt "$STAGING_DIR/" 2>/dev/null || true
 

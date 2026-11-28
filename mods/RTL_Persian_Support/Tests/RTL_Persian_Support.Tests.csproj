@@ -8,6 +8,7 @@
     <IsPackable>false</IsPackable>
     <IsTestProject>true</IsTestProject>
     <RootNamespace>RTL_Persian.Tests</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
   <ItemGroup>
@@ -27,6 +28,12 @@
     <Compile Include="..\Source\ArabicSupport.cs" Link="Source\ArabicSupport.cs" />
     <Compile Include="..\Source\PersianFixer.cs" Link="Source\PersianFixer.cs" />
     <Compile Include="..\Source\PersianWordLookupHelper.cs" Link="Source\PersianWordLookupHelper.cs" />
+    <Compile Include="..\Source\Text\IRtlTextBackend.cs" Link="Source\Text\IRtlTextBackend.cs" />
+    <Compile Include="..\Source\Text\ManagedImGuiBackend.cs" Link="Source\Text\ManagedImGuiBackend.cs" />
+    <Compile Include="..\Source\Text\NativeShaperInterop.cs" Link="Source\Text\NativeShaperInterop.cs" />
+    <Compile Include="..\Source\Text\PersianShaper.cs" Link="Source\Text\PersianShaper.cs" />
+    <Compile Include="..\Source\Text\RichTextTokenizer.cs" Link="Source\Text\RichTextTokenizer.cs" />
+    <Compile Include="..\Source\Text\Uax9Bidi.cs" Link="Source\Text\Uax9Bidi.cs" />
   </ItemGroup>
 
 </Project>

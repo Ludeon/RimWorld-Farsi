@@ -33,8 +33,9 @@ namespace RTL_Persian
             {
                 RTL_Support.LogFile("Triggering Live Translation Hot-Reload (Ctrl + F5)...");
 
-                // 1. Clear BiDi shaping cache
+                // 1. Clear BiDi shaping and RimWorld label caches
                 PersianFixer.ClearCache();
+                Widgets.ClearLabelCache();
 
                 // 2. Reload active language XML assets from disk
                 if (LanguageDatabase.activeLanguage != null)

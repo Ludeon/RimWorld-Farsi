@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using ArabicSupport;
+using RTL_Persian.TextRendering;
 using Xunit;
 
 namespace RTL_Persian.Tests
@@ -11,19 +13,70 @@ namespace RTL_Persian.Tests
         public void PersianFixer_PureLatinText_RemainsUnchanged()
         {
             const string input = "RimWorld 1.6 (English)";
-            Assert.Equal(input, PersianFixer.Fix(input));
-            Assert.Equal(input, PersianFixer.FixNoMarker(input));
+            Assert.Same(input, PersianFixer.Fix(input));
+            Assert.Same(input, PersianFixer.FixNoMarker(input));
         }
 
         [Fact]
-        public void PersianFixer_PersianText_ShapesAndAppendsIdempotencyMarker()
+        public void PersianFixer_ShapesWithoutZeroWidthSpaceSentinel_AndIsIdempotent()
         {
             string fixedOnce = PersianFixer.Fix("سلام دنیا");
-            Assert.EndsWith("\u200B", fixedOnce);
+            Assert.DoesNotContain("\u200B", fixedOnce, StringComparison.Ordinal);
             Assert.Equal(fixedOnce, PersianFixer.Fix(fixedOnce));
 
             string noMarker = PersianFixer.FixNoMarker("سلام دنیا");
-            Assert.False(noMarker.Contains("\u200B", StringComparison.Ordinal));
+            Assert.Equal(fixedOnce, noMarker);
+        }
+
+        [Fact]
+        public void PersianFixer_PreShapedEssentialText_PassesThroughUnchanged()
+        {
+            const string preShaped = "\uFEB3\uFEFC\uFEE1"; // pre-shaped visual forms only
+            Assert.Equal(preShaped, PersianFixer.Fix(preShaped));
+        }
+
+        [Theory]
+        [InlineData("لا", '\uFEFB', '\uFEFC')]
+        [InlineData("لآ", '\uFEF5', '\uFEF6')]
+        [InlineData("لأ", '\uFEF7', '\uFEF8')]
+        [InlineData("لإ", '\uFEF9', '\uFEFA')]
+        public void PersianShaper_LamAlefLigatures_UseExactIsolatedAndFinalCodepoints(
+            string isolatedPair,
+            char expectedIsolated,
+            char expectedFinal)
+        {
+            string shapedIso = PersianShaper.Shape(isolatedPair);
+            Assert.Single(shapedIso);
+            Assert.Equal(expectedIsolated, shapedIso[0]);
+
+            string joinedPair = "ب" + isolatedPair; // بـ joins after
+            string shapedJoined = PersianShaper.Shape(joinedPair);
+            Assert.Equal(2, shapedJoined.Length);
+            Assert.Equal('\uFE91', shapedJoined[0]); // ب initial
+            Assert.Equal(expectedFinal, shapedJoined[1]);
+        }
+
+        [Fact]
+        public void PersianShaper_ZwnjAndDiacritics_PreservedCleanlyWithoutUnsupportedForms()
+        {
+            string withZwnj = PersianShaper.Shape("می‌خواهم");
+            string withoutZwnj = PersianShaper.Shape("میخواهم");
+            Assert.DoesNotContain("\u200C", withZwnj, StringComparison.Ordinal);
+            Assert.NotEqual(withoutZwnj, withZwnj);
+
+            string tashkeel = PersianShaper.Shape("مُحَمَّد");
+            Assert.Contains('\u064F', tashkeel); // base damma kept, not 0xFE70..0xFE7F
+            Assert.Contains('\u0651', tashkeel); // shadda kept, not missing 0xFC60..0xFC62
+        }
+
+        [Fact]
+        public void PersianShaper_FinalHehWithYeh_AvoidsMissingVazirmatnIsolatedGlyph()
+        {
+            string standalone = PersianShaper.Shape("ۀ");
+            Assert.Equal("\u06C0", standalone);
+
+            string attached = PersianShaper.Shape("خانۀ");
+            Assert.Contains('\uFBA5', attached);
         }
 
         [Theory]
@@ -35,7 +88,6 @@ namespace RTL_Persian.Tests
         {
             string output = PersianFixer.FixNoMarker(input);
             Assert.False(string.IsNullOrEmpty(output));
-            // Brackets must remain balanced and tokens must survive intact
             int openParens = output.Split('(').Length - 1;
             int closeParens = output.Split(')').Length - 1;
             Assert.Equal(openParens, closeParens);
@@ -48,15 +100,63 @@ namespace RTL_Persian.Tests
         }
 
         [Fact]
-        public void PersianFixer_PreservesRichTextTagsCleanly()
+        public void RichTextTokenizer_HandlesNestedTagsAcrossWordBoundaryShaping()
         {
-            const string input = "<color=#FF0000><b>هشدار</b>: (IED)</color>";
+            const string input = "<color=#FF0000><b>هشدار</b>: می<color=#00FF00>‌خوا</color>هم</color>";
             string output = PersianFixer.FixNoMarker(input);
+
+            Assert.DoesNotContain("\u200C", output, StringComparison.Ordinal);
             Assert.Contains("<color=#FF0000>", output, StringComparison.Ordinal);
-            Assert.Contains("</color>", output, StringComparison.Ordinal);
+            Assert.Contains("<color=#00FF00>", output, StringComparison.Ordinal);
             Assert.Contains("<b>", output, StringComparison.Ordinal);
             Assert.Contains("</b>", output, StringComparison.Ordinal);
-            Assert.Contains("IED", output, StringComparison.Ordinal);
+
+            // Balanced close tag count must match open tags cleanly
+            Assert.Equal(
+                output.Split(new[] { "<color=" }, StringSplitOptions.None).Length,
+                output.Split(new[] { "</color>" }, StringSplitOptions.None).Length
+            );
+        }
+
+        [Fact]
+        public void ManagedBackend_WrapsLongParagraphWithBalancedNestedRichTags()
+        {
+            var backend = new ManagedImGuiBackend();
+            const string input = "<color=#FFD700>این یک متن بسیار طولانی فارسی برای آزمایش شکست خطوط است</color>";
+            string wrapped = backend.ShapeForWidthCustomMeasure(
+                input,
+                width: 24f,
+                parseRichText: true,
+                measureSingleLineWidth: s => RichTextTokenizer.StripRichTags(s).Length
+            );
+
+            string[] lines = wrapped.Split('\n');
+            Assert.True(lines.Length >= 2, $"Expected multiple wrapped lines, got {lines.Length}");
+            foreach (string line in lines)
+            {
+                Assert.Contains("<color=#FFD700>", line, StringComparison.Ordinal);
+                Assert.Contains("</color>", line, StringComparison.Ordinal);
+                Assert.True(RichTextTokenizer.StripRichTags(line).Length <= 24);
+            }
+        }
+
+        [Fact]
+        public void RichTextTokenizer_TruncateLogicalBalanced_PreservesClosingTags()
+        {
+            const string input = "<color=#FF0000><b>سلام دنیای بزرگ</b></color>";
+            string truncated = RichTextTokenizer.TruncateLogicalBalanced(input, 4, "...");
+            Assert.EndsWith("</color>...", truncated, StringComparison.Ordinal);
+            Assert.Contains("</b>", truncated, StringComparison.Ordinal);
+            Assert.Contains("سلام", truncated, StringComparison.Ordinal);
+        }
+
+        [Fact]
+        public void Uax9Bidi_IsRtlParagraph_DetectsParagraphDirectionIgnoringTags()
+        {
+            Assert.True(Uax9Bidi.IsRtlParagraph("<color=#FFF>سلام</color>"));
+            Assert.False(Uax9Bidi.IsRtlParagraph("<color=#FFF>RimWorld 1.6</color>"));
+            Assert.False(Uax9Bidi.IsRtlParagraph("x5"));
+            Assert.False(Uax9Bidi.IsRtlParagraph("0/60"));
         }
 
         [Fact]
@@ -70,15 +170,6 @@ namespace RTL_Persian.Tests
         }
 
         [Fact]
-        public void PersianFixer_ZwnjPreventsJoiningAndIsStrippedCleanly()
-        {
-            string withZwnj = PersianFixer.FixNoMarker("می‌توانند");
-            string withoutZwnj = PersianFixer.FixNoMarker("میتوانند");
-            Assert.False(withZwnj.Contains("\u200C", StringComparison.Ordinal));
-            Assert.NotEqual(withoutZwnj, withZwnj);
-        }
-
-        [Fact]
         public void PersianFixer_GluedTimeUnitGetsSpacedCleanly()
         {
             string output = PersianFixer.FixNoMarker("12ساعت");
@@ -87,18 +178,17 @@ namespace RTL_Persian.Tests
         }
 
         [Fact]
-        public void ArabicFixer_ConsecutiveSpacesWithRtlFalse_DoesNotThrow()
+        public void ArabicFixer_ConsecutiveSpacesAndTashkeelAndThreads_AreSafe()
         {
-            string output = ArabicFixer.Fix("hello   world", false);
-            Assert.NotNull(output);
-        }
+            Assert.NotNull(ArabicFixer.Fix("hello   world", false));
+            string muhammad = ArabicFixer.Fix("مُحَمَّد 1234", true, true, false);
+            Assert.Contains("1234", muhammad, StringComparison.Ordinal);
 
-        [Fact]
-        public void ArabicFixer_TashkeelAndDigits_DoesNotThrowOutOfRange()
-        {
-            string output = ArabicFixer.Fix("مُحَمَّد 1234", true, true, false);
-            Assert.NotNull(output);
-            Assert.Contains("1234", output, StringComparison.Ordinal);
+            string expected = ArabicFixer.Fix("بلا لآ لأ لإ می‌خواهم 123");
+            Parallel.For(0, 64, _ =>
+            {
+                Assert.Equal(expected, ArabicFixer.Fix("بلا لآ لأ لإ می‌خواهم 123"));
+            });
         }
 
         [Fact]

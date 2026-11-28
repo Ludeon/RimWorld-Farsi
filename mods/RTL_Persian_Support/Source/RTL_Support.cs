@@ -3,6 +3,7 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using HarmonyLib;
+using RTL_Persian.TextRendering;
 using UnityEngine;
 using Verse;
 using RimWorld;
@@ -115,6 +116,9 @@ namespace RTL_Persian
                 // Method 4: Fallback to OS installed Persian / Arabic fonts
                 _osFont = LoadOSFont();
 
+                // Method 5: Try activating native HarfBuzz + SheenBidi + FontEngine pipeline if native library exists
+                InitializeNativeTextBackend();
+
                 // Select active font according to user settings
                 UpdateSelectedFont();
 
@@ -131,6 +135,44 @@ namespace RTL_Persian
             {
                 Log.Error($"[RTL Support] Error loading font: {e.Message}");
                 LogFile($"EXCEPTION while loading font: {e}");
+            }
+        }
+
+        private static void InitializeNativeTextBackend()
+        {
+            try
+            {
+                if (!NativeShaperInterop.TryLoad(_contentPack.RootDir))
+                {
+                    LogFile($"Native RTL shaper not active ({NativeShaperInterop.LastLoadError}); using ManagedImGuiBackend.");
+                    return;
+                }
+
+                var nativeBackend = new HarfBuzzFontEngineBackend(RtlBackends.ManagedFallback);
+                bool anyRegistered = false;
+
+                string vazirPath = Path.Combine(_contentPack.RootDir, "Vazirmatn.ttf");
+                if (File.Exists(vazirPath) && nativeBackend.RegisterFont("Vazirmatn", File.ReadAllBytes(vazirPath)) != IntPtr.Zero)
+                    anyRegistered = true;
+
+                string iranianPath = Path.Combine(_contentPack.RootDir, "IranianSans.ttf");
+                if (File.Exists(iranianPath) && nativeBackend.RegisterFont("IranianSans", File.ReadAllBytes(iranianPath)) != IntPtr.Zero)
+                    anyRegistered = true;
+
+                if (anyRegistered)
+                {
+                    RtlBackends.Active = nativeBackend;
+                    Log.Message($"[RTL Support] Native OpenType core text backend active ({NativeShaperInterop.LoadedLibraryPath}).");
+                    LogFile($"Native RTL backend activated: {NativeShaperInterop.LoadedLibraryPath}");
+                }
+                else
+                {
+                    LogFile("Native RTL shaper loaded but no .ttf fonts were registered; keeping ManagedImGuiBackend.");
+                }
+            }
+            catch (Exception ex)
+            {
+                LogFile($"Failed to initialize native RTL backend: {ex.Message}");
             }
         }
 
@@ -339,6 +381,8 @@ namespace RTL_Persian
                     SetGameFont(OriginalFont, 1.0f);
                 }
             }
+
+            Widgets.ClearLabelCache();
         }
 
         private static readonly FieldInfo _fontsField = typeof(Text).GetField("fonts", BindingFlags.NonPublic | BindingFlags.Static);
@@ -491,7 +535,7 @@ namespace RTL_Persian
         }
     }
 
-    // Patch 1: Trigger update when language changes
+    // Patch 1: Trigger update and invalidate caches when language changes
     [HarmonyPatch(typeof(LanguageDatabase), "SelectLanguage")]
     public static class Patch_SelectLanguage
     {
@@ -501,24 +545,14 @@ namespace RTL_Persian
             RTL_Support.LogFile("Language changed.");
             RTL_Support.dirty = true;
             PersianFixer.ClearCache();
+            Widgets.ClearLabelCache();
         }
     }
 
-    // Patch 2: Apply changes safely at the start of the GUI loop
+    // Patch 2: Apply font/worker updates cleanly when dirty at the start of OnGUI
     [HarmonyPatch(typeof(Text), "StartOfOnGUI")]
     public static class Patch_StartOfOnGUI
     {
-        [HarmonyPrefix]
-        public static void Prefix()
-        {
-            if (Text.Anchor != TextAnchor.UpperLeft)
-            {
-                RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = TextAnchor.UpperLeft;
-                RTL_Support.suppressAnchorPatch = false;
-            }
-        }
-
         [HarmonyPostfix]
         public static void Postfix()
         {
@@ -530,181 +564,39 @@ namespace RTL_Persian
         }
     }
 
-    // Patch 3: Force RTL alignment logic for Text widgets
-    [HarmonyPatch(typeof(Text), "Anchor", MethodType.Setter)]
-    public static class Patch_TextAnchor
-    {
-        [HarmonyPrefix]
-        public static void Prefix(ref TextAnchor value)
-        {
-            if (RTL_Support.suppressAnchorPatch) return;
-
-            if (RTL_Support.IsPersianActive())
-            {
-                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
-                if (settings != null && settings.enableRTLAlignment)
-                {
-                    switch (value)
-                    {
-                        case TextAnchor.UpperLeft: value = TextAnchor.UpperRight; break;
-                        case TextAnchor.MiddleLeft:
-                            if (!RTL_Support.suppressMiddleLeftFlip)
-                                value = TextAnchor.MiddleRight;
-                            break;
-                        case TextAnchor.LowerLeft: value = TextAnchor.LowerRight; break;
-                    }
-                }
-            }
-        }
-    }
-
-    // Patch 4: Cleanly reset Anchor at frame boundary in UIRoot
-    [HarmonyPatch(typeof(UIRoot), "UIRootOnGUI")]
-    public static class Patch_UIRoot_UIRootOnGUI
-    {
-        [HarmonyPrefix]
-        public static void Prefix()
-        {
-            if (Text.Anchor != TextAnchor.UpperLeft)
-            {
-                RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = TextAnchor.UpperLeft;
-                RTL_Support.suppressAnchorPatch = false;
-            }
-        }
-
-        [HarmonyPostfix]
-        public static void Postfix()
-        {
-            if (Text.Anchor != TextAnchor.UpperLeft)
-            {
-                RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = TextAnchor.UpperLeft;
-                RTL_Support.suppressAnchorPatch = false;
-            }
-        }
-    }
-
-    [HarmonyPatch(typeof(UIRoot_Entry), "UIRootOnGUI")]
-    public static class Patch_UIRoot_Entry_UIRootOnGUI
-    {
-        [HarmonyPostfix]
-        public static void Postfix()
-        {
-            if (Text.Anchor != TextAnchor.UpperLeft)
-            {
-                RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = TextAnchor.UpperLeft;
-                RTL_Support.suppressAnchorPatch = false;
-            }
-        }
-    }
-
-    [HarmonyPatch(typeof(UIRoot_Play), "UIRootOnGUI")]
-    public static class Patch_UIRoot_Play_UIRootOnGUI
-    {
-        [HarmonyPostfix]
-        public static void Postfix()
-        {
-            if (Text.Anchor != TextAnchor.UpperLeft)
-            {
-                RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = TextAnchor.UpperLeft;
-                RTL_Support.suppressAnchorPatch = false;
-            }
-        }
-    }
-
-    // Patch 5: Layout bounding box and width-aware line wrap calculations
-    [HarmonyPatch(typeof(Text), "CalcHeight")]
-    public static class Patch_Text_CalcHeight
-    {
-        [HarmonyPrefix]
-        public static void Prefix(ref string text, float width)
-        {
-            if (RTL_Support.IsPersianActive())
-            {
-                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
-                if (settings != null && settings.enablePersianFixer)
-                {
-                    text = PersianFixer.FixForWidth(text, width, Text.CurFontStyle);
-                }
-            }
-        }
-    }
-
-    [HarmonyPatch(typeof(Text), "CalcSize")]
-    public static class Patch_Text_CalcSize
-    {
-        [HarmonyPrefix]
-        public static void Prefix(ref string text)
-        {
-            if (RTL_Support.IsPersianActive())
-            {
-                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
-                if (settings != null && settings.enablePersianFixer)
-                {
-                    text = PersianFixer.Fix(text);
-                }
-            }
-        }
-    }
-
-    // Patch 6: Fix Text with width-aware wrapping before drawing Widgets.Label
-    // (Widgets.Label(Rect, TaggedString) and Widgets.ButtonText* all funnel here.)
-    [HarmonyPatch(typeof(Widgets), "Label", new Type[] { typeof(Rect), typeof(string) })]
-    public static class Patch_Widgets_Label
-    {
-        [HarmonyPrefix]
-        public static void Prefix(Rect rect, ref string label)
-        {
-            if (RTL_Support.IsPersianActive())
-            {
-                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
-                if (settings != null && settings.enablePersianFixer)
-                {
-                    label = PersianFixer.FixForWidth(label, rect.width, Text.CurFontStyle, rect.height);
-                }
-            }
-        }
-    }
-
-    // Patch 7: Protect Widgets.ButtonTextSubtle from right-edge clipping
+    // Patch 3: Protect Widgets.ButtonTextSubtle from right-edge clipping
     // (ButtonTextSubtle adds textLeftMargin to rect.x without shrinking rect.width,
     // so flipping MiddleLeft -> MiddleRight pushes labels past rect.xMax.)
     [HarmonyPatch(typeof(Widgets), "ButtonTextSubtle")]
     public static class Patch_Widgets_ButtonTextSubtle
     {
         [HarmonyPrefix]
-        public static void Prefix(ref string label)
+        public static void Prefix(out bool __state)
         {
+            __state = RTL_Support.suppressAnchorPatch;
             if (RTL_Support.IsPersianActive())
             {
                 RTL_Support.suppressAnchorPatch = true;
-                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
-                if (settings != null && settings.enablePersianFixer)
-                {
-                    label = PersianFixer.Fix(label);
-                }
             }
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception)
+        public static Exception Finalizer(Exception __exception, bool __state)
         {
-            RTL_Support.suppressAnchorPatch = false;
+            RTL_Support.suppressAnchorPatch = __state;
             return __exception;
         }
     }
 
-    // Patch 8: Keep ModSummaryWindow DLC/Mod card labels MiddleLeft next to their icon
+    // Patch 4: Keep ModSummaryWindow DLC/Mod card labels MiddleLeft next to their icon
     // (Ludeon calculates rect.width without subtracting itemListInnerMargin, so right-aligning overlaps adjacent cards.)
     [HarmonyPatch(typeof(ModSummaryWindow), "DrawContents")]
     public static class Patch_ModSummaryWindow_DrawContents
     {
         [HarmonyPrefix]
-        public static void Prefix()
+        public static void Prefix(out bool __state)
         {
+            __state = RTL_Support.suppressMiddleLeftFlip;
             if (RTL_Support.IsPersianActive())
             {
                 RTL_Support.suppressMiddleLeftFlip = true;
@@ -712,14 +604,14 @@ namespace RTL_Persian
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception)
+        public static Exception Finalizer(Exception __exception, bool __state)
         {
-            RTL_Support.suppressMiddleLeftFlip = false;
+            RTL_Support.suppressMiddleLeftFlip = __state;
             return __exception;
         }
     }
 
-    // Patch 8b: Keep Bill card title & repeat counter left-aligned inside their designated sub-rects
+    // Patch 5: Keep Bill card title & repeat counter left-aligned inside their designated sub-rects
     // so UpperRight doesn't collide with top-right suspend/copy/delete icons or +/- buttons.
     [HarmonyPatch(typeof(Bill), "DoInterface")]
     public static class Patch_Bill_DoInterface
@@ -728,7 +620,6 @@ namespace RTL_Persian
         {
             public bool Active;
             public bool PrevSuppress;
-            public TextAnchor PrevAnchor;
         }
 
         [HarmonyPrefix]
@@ -739,11 +630,9 @@ namespace RTL_Persian
                 __state = new BillAnchorState
                 {
                     Active = true,
-                    PrevSuppress = RTL_Support.suppressAnchorPatch,
-                    PrevAnchor = Text.Anchor
+                    PrevSuppress = RTL_Support.suppressAnchorPatch
                 };
                 RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = TextAnchor.UpperLeft;
             }
             else
             {
@@ -756,8 +645,6 @@ namespace RTL_Persian
         {
             if (__state.Active)
             {
-                RTL_Support.suppressAnchorPatch = true;
-                Text.Anchor = __state.PrevAnchor;
                 RTL_Support.suppressAnchorPatch = __state.PrevSuppress;
             }
             return __exception;

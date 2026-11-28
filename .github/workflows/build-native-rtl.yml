@@ -1,0 +1,77 @@
+name: Build Native RTL Shaper
+
+on:
+  push:
+    branches: [beta]
+    paths:
+      - 'mods/RTL_Persian_Support/Native/**'
+      - '.github/workflows/build-native-rtl.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-native-rtl-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-native:
+    name: Build ${{ matrix.rid }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            rid: win-x64
+            lib_name: rtl_shaper.dll
+            smoke_exe: Release/rtl_shaper_smoke.exe
+            cmake_args: -A x64 -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded
+          - os: ubuntu-latest
+            rid: linux-x64
+            lib_name: librtl_shaper.so
+            smoke_exe: rtl_shaper_smoke
+            cmake_args: -DCMAKE_BUILD_TYPE=Release
+          - os: macos-latest
+            rid: osx-universal
+            lib_name: librtl_shaper.dylib
+            smoke_exe: rtl_shaper_smoke
+            cmake_args: '-DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=x86_64;arm64'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Configure & Build Native RTL Shaper
+        shell: bash
+        run: |
+          cmake -S mods/RTL_Persian_Support/Native -B build-native-${{ matrix.rid }} ${{ matrix.cmake_args }}
+          cmake --build build-native-${{ matrix.rid }} --config Release --parallel
+
+      - name: Stage Native Binary & Run Smoke Test
+        shell: bash
+        run: |
+          mkdir -p staged/${{ matrix.rid }}
+          if [ -f "build-native-${{ matrix.rid }}/Release/${{ matrix.lib_name }}" ]; then
+            cp "build-native-${{ matrix.rid }}/Release/${{ matrix.lib_name }}" "staged/${{ matrix.rid }}/"
+            cp "build-native-${{ matrix.rid }}/${{ matrix.smoke_exe }}" "staged/${{ matrix.rid }}/"
+          else
+            cp "build-native-${{ matrix.rid }}/${{ matrix.lib_name }}" "staged/${{ matrix.rid }}/"
+            cp "build-native-${{ matrix.rid }}/${{ matrix.smoke_exe }}" "staged/${{ matrix.rid }}/"
+          fi
+          ls -la "staged/${{ matrix.rid }}/"
+          export LD_LIBRARY_PATH="$(pwd)/staged/${{ matrix.rid }}:${LD_LIBRARY_PATH:-}"
+          export DYLD_LIBRARY_PATH="$(pwd)/staged/${{ matrix.rid }}:${DYLD_LIBRARY_PATH:-}"
+          "staged/${{ matrix.rid }}/$(basename '${{ matrix.smoke_exe }}')" mods/RTL_Persian_Support/Vazirmatn.ttf
+          "staged/${{ matrix.rid }}/$(basename '${{ matrix.smoke_exe }}')" mods/RTL_Persian_Support/IranianSans.ttf
+          rm -f "staged/${{ matrix.rid }}/$(basename '${{ matrix.smoke_exe }}')"
+
+      - name: Upload Native Binary Artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: rtl-shaper-${{ matrix.rid }}
+          path: staged/${{ matrix.rid }}/${{ matrix.lib_name }}
+          retention-days: 30
