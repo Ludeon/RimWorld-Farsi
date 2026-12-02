@@ -26,7 +26,8 @@ namespace RTL_Persian
 
         public static string FixForWidth(string text, float width, GUIStyle style, float height = -1f)
         {
-            return RtlBackends.Active.ShapeForStyle(text, width, style, height);
+            float fontSize = style != null && style.fontSize > 0 ? style.fontSize : 14f;
+            return RtlBackends.Active.ShapeForWidth(text, width, fontSize, parseRichText: true);
         }
     }
 }

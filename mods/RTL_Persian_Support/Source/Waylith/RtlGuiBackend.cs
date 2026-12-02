@@ -1,0 +1,611 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.InteropServices;
+using RTL_Persian.TextRendering;
+using UnityEngine;
+using UnityStubs.Gui;
+
+namespace RTL_Persian.Waylith
+{
+    internal sealed class RtlGuiBackend : IGuiBackend
+    {
+        private readonly struct LayoutCacheKey : IEquatable<LayoutCacheKey>
+        {
+            public readonly string Text;
+            public readonly int SizeKey;
+            public readonly int WrapWidthKey;
+            public readonly bool RichText;
+
+            public LayoutCacheKey(string text, float resolvedPx, float wrapWidth, bool richText)
+            {
+                Text = text ?? string.Empty;
+                SizeKey = Mathf.RoundToInt(resolvedPx * 100f);
+                WrapWidthKey = wrapWidth > 0f && !float.IsPositiveInfinity(wrapWidth)
+                    ? Mathf.RoundToInt(wrapWidth * 100f)
+                    : -1;
+                RichText = richText;
+            }
+
+            public bool Equals(LayoutCacheKey other)
+            {
+                return SizeKey == other.SizeKey
+                    && WrapWidthKey == other.WrapWidthKey
+                    && RichText == other.RichText
+                    && string.Equals(Text, other.Text, StringComparison.Ordinal);
+            }
+
+            public override bool Equals(object obj) => obj is LayoutCacheKey other && Equals(other);
+
+            public override int GetHashCode()
+            {
+                unchecked
+                {
+                    int h = Text.GetHashCode();
+                    h = (h * 397) ^ SizeKey;
+                    h = (h * 397) ^ WrapWidthKey;
+                    h = (h * 397) ^ (RichText ? 1 : 0);
+                    return h;
+                }
+            }
+        }
+
+        private const int MaxLayoutCacheSize = 4096;
+        private const float BoldOffsetPx = 0.55f;
+        private const float ItalicShearFactor = 0.20f;
+
+        private readonly IGuiBackend _inner;
+        private readonly WaylithFontManager _fontManager;
+        private readonly object _cacheLock = new object();
+        private readonly Dictionary<LayoutCacheKey, RtlLayoutBlock> _layoutCache = new Dictionary<LayoutCacheKey, RtlLayoutBlock>();
+        private readonly Queue<LayoutCacheKey> _layoutCacheOrder = new Queue<LayoutCacheKey>();
+
+        // Scratch per-page vertex lists reused across frames to minimize allocations inside DrawText.
+        private readonly Dictionary<int, List<GuiVertex>> _pageVertexBuckets = new Dictionary<int, List<GuiVertex>>(2);
+        private readonly List<int> _activePageKeys = new List<int>(2);
+
+        internal static int TextFieldDrawDepth;
+
+        public IGuiBackend Inner => _inner;
+        public float UserFontScale { get; set; } = 1.0f;
+
+        public RtlGuiBackend(IGuiBackend inner, WaylithFontManager fontManager)
+        {
+            _inner = inner ?? throw new ArgumentNullException(nameof(inner));
+            _fontManager = fontManager ?? throw new ArgumentNullException(nameof(fontManager));
+        }
+
+        public bool MouseOutsideHitClip => _inner.MouseOutsideHitClip;
+        public int GroupCount => _inner.GroupCount;
+        public bool InlineControlsObscured => _inner.InlineControlsObscured;
+
+        public void ClearLayoutCache()
+        {
+            lock (_cacheLock)
+            {
+                _layoutCache.Clear();
+                _layoutCacheOrder.Clear();
+            }
+        }
+
+        public bool ShouldInterceptText(int fontIndex, string text)
+            => ShouldIntercept(fontIndex, text);
+
+        public bool ShouldInterceptMetrics(int fontIndex)
+            => _fontManager.Atlas.IsAvailable
+                && _fontManager.HasVazirmatnData
+                && RTL_Support.IsPersianActive()
+                && (RTL_Support.GetModSettings()?.enablePersianFont ?? true)
+                && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex));
+
+        public Vector2 MeasureTextIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, bool richText)
+        {
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            return new Vector2(block.Width, block.Height);
+        }
+
+        public float LineSpacingIntercepted(int fontIndex, float fontSize)
+        {
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            _fontManager.Shaper.GetFontMetrics(px, out _, out _, out float lh);
+            return lh;
+        }
+
+        public void FontMetricsIntercepted(int fontIndex, out float importSize, out float ascent, out float lineSpacing)
+        {
+            importSize = _fontManager.GetImportSize(fontIndex) * Math.Max(0.75f, UserFontScale);
+            _fontManager.Shaper.GetFontMetrics(importSize, out ascent, out _, out lineSpacing);
+        }
+
+        public int TextIndexAtIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, Vector2 local, bool richText)
+        {
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            return block.HitTest(local.x, local.y);
+        }
+
+        public Vector2 TextCursorPosIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, int index, out float lineHeight, bool richText)
+        {
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            block.GetCursorPos(index, out float cx, out float cy, out lineHeight);
+            return new Vector2(cx, cy);
+        }
+
+        public void TextSelectionRectsIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, int from, int to, List<Rect> rects, bool richText)
+        {
+            if (rects == null)
+                return;
+
+            rects.Clear();
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            var tmp = new List<RtlSelectionRect>(8);
+            block.GetSelectionRects(from, to, tmp);
+            for (int i = 0; i < tmp.Count; i++)
+            {
+                RtlSelectionRect r = tmp[i];
+                rects.Add(new Rect(r.X, r.Y, r.Width, r.Height));
+            }
+        }
+
+        public void DrawTextIntercepted(
+            Rect rect,
+            string text,
+            int fontIndex,
+            float fontSize,
+            FontStyle fontStyle,
+            TextAnchor anchor,
+            bool wordWrap,
+            Color color,
+            Rect clipRect,
+            bool richText)
+        {
+            DrawTextInternal(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
+        }
+
+        public Vector2 MeasureText(int fontIndex, float fontSize, FontStyle fontStyle, string text, float wrapWidth, bool richText)
+        {
+            if (!ShouldIntercept(fontIndex, text))
+                return _inner.MeasureText(fontIndex, fontSize, fontStyle, text, wrapWidth, richText);
+
+            return MeasureTextIntercepted(fontIndex, fontSize, text, wrapWidth, richText);
+        }
+
+        public float LineSpacing(int fontIndex, float fontSize)
+        {
+            if (RTL_Support.IsPersianActive() && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex)))
+            {
+                float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+                _fontManager.Shaper.GetFontMetrics(px, out _, out _, out float lh);
+                return lh;
+            }
+
+            return _inner.LineSpacing(fontIndex, fontSize);
+        }
+
+        public void FontMetrics(int fontIndex, out float importSize, out float ascent, out float lineSpacing)
+        {
+            if (RTL_Support.IsPersianActive() && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex)))
+            {
+                importSize = _fontManager.GetImportSize(fontIndex) * Math.Max(0.75f, UserFontScale);
+                _fontManager.Shaper.GetFontMetrics(importSize, out ascent, out _, out lineSpacing);
+                return;
+            }
+
+            _inner.FontMetrics(fontIndex, out importSize, out ascent, out lineSpacing);
+        }
+
+        public int RegisterFont(string name, byte[] fontData, float importSize, int renderingMode)
+            => _inner.RegisterFont(name, fontData, importSize, renderingMode);
+
+        public void UnregisterFont(int fontIndex)
+            => _inner.UnregisterFont(fontIndex);
+
+        public int TextIndexAt(int fontIndex, float fontSize, FontStyle fontStyle, string text, float wrapWidth, Vector2 local, bool richText)
+        {
+            if (!ShouldIntercept(fontIndex, text))
+                return _inner.TextIndexAt(fontIndex, fontSize, fontStyle, text, wrapWidth, local, richText);
+
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            return block.HitTest(local.x, local.y);
+        }
+
+        public Vector2 TextCursorPos(int fontIndex, float fontSize, FontStyle fontStyle, string text, float wrapWidth, int index, out float lineHeight, bool richText)
+        {
+            if (!ShouldIntercept(fontIndex, text))
+                return _inner.TextCursorPos(fontIndex, fontSize, fontStyle, text, wrapWidth, index, out lineHeight, richText);
+
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            block.GetCursorPos(index, out float cx, out float cy, out lineHeight);
+            return new Vector2(cx, cy);
+        }
+
+        public void TextSelectionRects(int fontIndex, float fontSize, FontStyle fontStyle, string text, float wrapWidth, int from, int to, List<Rect> rects, bool richText)
+        {
+            if (!ShouldIntercept(fontIndex, text))
+            {
+                _inner.TextSelectionRects(fontIndex, fontSize, fontStyle, text, wrapWidth, from, to, rects, richText);
+                return;
+            }
+
+            if (rects == null)
+                return;
+
+            rects.Clear();
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            var tmp = new List<RtlSelectionRect>(8);
+            block.GetSelectionRects(from, to, tmp);
+            for (int i = 0; i < tmp.Count; i++)
+            {
+                RtlSelectionRect r = tmp[i];
+                rects.Add(new Rect(r.X, r.Y, r.Width, r.Height));
+            }
+        }
+
+        public void DrawText(
+            Rect rect,
+            string text,
+            int fontIndex,
+            float fontSize,
+            FontStyle fontStyle,
+            TextAnchor anchor,
+            bool wordWrap,
+            Color color,
+            Rect clipRect,
+            bool richText)
+        {
+            if (!ShouldIntercept(fontIndex, text))
+            {
+                _inner.DrawText(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
+                return;
+            }
+
+            DrawTextInternal(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
+        }
+
+        private void DrawTextInternal(
+            Rect rect,
+            string text,
+            int fontIndex,
+            float fontSize,
+            FontStyle fontStyle,
+            TextAnchor anchor,
+            bool wordWrap,
+            Color color,
+            Rect clipRect,
+            bool richText)
+        {
+
+            if (string.IsNullOrEmpty(text))
+                return;
+
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            float wrapWidth = wordWrap ? rect.width : -1f;
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+
+            if (block.Lines.Count == 0)
+                return;
+
+            TextAnchor effectiveAnchor = anchor;
+            ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
+            bool rtlAlignEnabled = settings == null || settings.enableRTLAlignment;
+            if (rtlAlignEnabled && TextFieldDrawDepth == 0 && !RTL_Support.suppressAnchorPatch && block.AnyRtlParagraph)
+            {
+                effectiveAnchor = MirrorLeftAnchorToRight(anchor);
+            }
+
+            float blockStartY = ComputeVerticalStart(rect, block.Height, effectiveAnchor);
+            Color32 baseColor = (Color32)color;
+
+            if (baseColor.a == 0)
+                return;
+
+            bool globalBold = fontStyle == FontStyle.Bold || fontStyle == FontStyle.BoldAndItalic;
+            bool globalItalic = fontStyle == FontStyle.Italic || fontStyle == FontStyle.BoldAndItalic;
+
+            ResetVertexBuckets();
+
+            for (int l = 0; l < block.Lines.Count; l++)
+            {
+                RtlLayoutLine line = block.Lines[l];
+                float lineX = ComputeLineHorizontalStart(rect, line.Width, effectiveAnchor);
+                float lineBaselineY = blockStartY + line.TopY + line.Ascender;
+
+                for (int g = 0; g < line.Glyphs.Count; g++)
+                {
+                    RtlLayoutGlyph glyph = line.Glyphs[g];
+                    float rasterPx = Math.Max(4f, glyph.FontSize * VazirmatnShaper.OpticalScale);
+
+                    if (!_fontManager.Atlas.TryGetOrRasterizeGlyph(glyph.GlyphId, glyph.Codepoint, rasterPx, out AtlasGlyphInfo info))
+                        continue;
+                    if (!info.HasBitmap)
+                        continue;
+
+                    Color32 glyphColor = glyph.Style.HasExplicitColor
+                        ? new Color32(
+                            glyph.Style.R,
+                            glyph.Style.G,
+                            glyph.Style.B,
+                            (byte)((glyph.Style.A * baseColor.a) / 255))
+                        : baseColor;
+
+                    if (glyphColor.a == 0)
+                        continue;
+
+                    float gx = Mathf.Round(lineX + glyph.X + info.BearingX + glyph.XOffset);
+                    float gy = Mathf.Round(lineBaselineY - info.BearingY - glyph.YOffset);
+                    float w = info.Width;
+                    float h = info.Height;
+
+                    bool italic = globalItalic || glyph.Style.IsItalic;
+                    float topSkew = italic ? h * ItalicShearFactor : 0f;
+
+                    List<GuiVertex> bucket = GetOrCreateBucket(info.PageIndex);
+                    EmitQuad(bucket, gx, gy, w, h, topSkew, info, glyphColor);
+
+                    if (globalBold || glyph.Style.IsBold)
+                    {
+                        Color32 boldShadow = new Color32(glyphColor.r, glyphColor.g, glyphColor.b, (byte)(glyphColor.a * 3 / 4));
+                        EmitQuad(bucket, gx + BoldOffsetPx, gy, w, h, topSkew, info, boldShadow);
+                    }
+                }
+            }
+
+            if (_activePageKeys.Count == 0)
+                return;
+
+            bool hasClip = clipRect.width > 0f && clipRect.height > 0f;
+            if (hasClip)
+                _inner.PushClipRect(clipRect);
+
+            try
+            {
+                for (int i = 0; i < _activePageKeys.Count; i++)
+                {
+                    int pageIdx = _activePageKeys[i];
+                    List<GuiVertex> verts = _pageVertexBuckets[pageIdx];
+                    if (verts.Count == 0)
+                        continue;
+
+                    Texture2D tex = _fontManager.Atlas.GetPageTextureAndFlush(pageIdx);
+                    if (tex == null)
+                        continue;
+
+                    _inner.DrawPrimitives(7, CollectionsMarshal.AsSpan(verts), tex, screenSpace: false);
+                }
+            }
+            finally
+            {
+                if (hasClip)
+                    _inner.PopClipRect();
+            }
+        }
+
+        private bool ShouldIntercept(int fontIndex, string text)
+        {
+            if (!_fontManager.Atlas.IsAvailable || !_fontManager.HasVazirmatnData)
+                return false;
+
+            if (ContainsRtlScript(text))
+                return true;
+
+            if (RTL_Support.IsPersianActive())
+            {
+                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
+                bool enableFont = settings == null || settings.enablePersianFont;
+                if (enableFont && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex)))
+                    return true;
+            }
+
+            return false;
+        }
+
+        private float ResolveEffectiveFontSize(int fontIndex, float explicitFontSize)
+        {
+            if (explicitFontSize > 0f)
+                return explicitFontSize;
+
+            float scale = Math.Max(0.75f, UserFontScale);
+            return _fontManager.GetImportSize(fontIndex) * scale;
+        }
+
+        private RtlLayoutBlock GetOrBuildLayout(string text, float effectivePx, float wrapWidth, bool richText)
+        {
+            var key = new LayoutCacheKey(text, effectivePx, wrapWidth, richText);
+            lock (_cacheLock)
+            {
+                if (_layoutCache.TryGetValue(key, out RtlLayoutBlock cached))
+                    return cached;
+            }
+
+            RtlLayoutBlock built = RtlTextLayoutEngine.BuildLayout(
+                _fontManager.Shaper,
+                text,
+                effectivePx,
+                255, 255, 255, 255,
+                wrapWidth,
+                richText);
+
+            lock (_cacheLock)
+            {
+                if (_layoutCache.Count >= MaxLayoutCacheSize && _layoutCacheOrder.Count > 0)
+                {
+                    LayoutCacheKey oldest = _layoutCacheOrder.Dequeue();
+                    _layoutCache.Remove(oldest);
+                }
+
+                if (!_layoutCache.ContainsKey(key))
+                {
+                    _layoutCache[key] = built;
+                    _layoutCacheOrder.Enqueue(key);
+                }
+            }
+
+            return built;
+        }
+
+        private void ResetVertexBuckets()
+        {
+            for (int i = 0; i < _activePageKeys.Count; i++)
+            {
+                int k = _activePageKeys[i];
+                if (_pageVertexBuckets.TryGetValue(k, out List<GuiVertex> list))
+                    list.Clear();
+            }
+            _activePageKeys.Clear();
+        }
+
+        private List<GuiVertex> GetOrCreateBucket(int pageIndex)
+        {
+            if (!_pageVertexBuckets.TryGetValue(pageIndex, out List<GuiVertex> list))
+            {
+                list = new List<GuiVertex>(256);
+                _pageVertexBuckets[pageIndex] = list;
+            }
+            if (list.Count == 0 && !_activePageKeys.Contains(pageIndex))
+                _activePageKeys.Add(pageIndex);
+            return list;
+        }
+
+        private static void EmitQuad(
+            List<GuiVertex> verts,
+            float x,
+            float y,
+            float w,
+            float h,
+            float topSkew,
+            AtlasGlyphInfo info,
+            Color32 color)
+        {
+            // Double-flip UV contract verified against UnityStubs Texture2D.SetPixels32 + ImGuiGuiBackend.DrawPrimitives(7):
+            // Atlas rows are written top-down and UVs are top-down (V0 = top, V1 = bottom).
+            verts.Add(new GuiVertex { position = new Vector2(x + topSkew, y), uv = new Vector2(info.U0, info.V0), color = color });
+            verts.Add(new GuiVertex { position = new Vector2(x + w + topSkew, y), uv = new Vector2(info.U1, info.V0), color = color });
+            verts.Add(new GuiVertex { position = new Vector2(x + w, y + h), uv = new Vector2(info.U1, info.V1), color = color });
+            verts.Add(new GuiVertex { position = new Vector2(x, y + h), uv = new Vector2(info.U0, info.V1), color = color });
+        }
+
+        private static TextAnchor MirrorLeftAnchorToRight(TextAnchor anchor)
+        {
+            return anchor switch
+            {
+                TextAnchor.UpperLeft => TextAnchor.UpperRight,
+                TextAnchor.MiddleLeft => TextAnchor.MiddleRight,
+                TextAnchor.LowerLeft => TextAnchor.LowerRight,
+                _ => anchor
+            };
+        }
+
+        private static float ComputeVerticalStart(Rect rect, float blockHeight, TextAnchor anchor)
+        {
+            return anchor switch
+            {
+                TextAnchor.MiddleLeft or TextAnchor.MiddleCenter or TextAnchor.MiddleRight
+                    => rect.y + (rect.height - blockHeight) * 0.5f,
+                TextAnchor.LowerLeft or TextAnchor.LowerCenter or TextAnchor.LowerRight
+                    => rect.y + (rect.height - blockHeight),
+                _ => rect.y
+            };
+        }
+
+        private static float ComputeLineHorizontalStart(Rect rect, float lineWidth, TextAnchor anchor)
+        {
+            return anchor switch
+            {
+                TextAnchor.UpperRight or TextAnchor.MiddleRight or TextAnchor.LowerRight
+                    => rect.x + rect.width - lineWidth,
+                TextAnchor.UpperCenter or TextAnchor.MiddleCenter or TextAnchor.LowerCenter
+                    => rect.x + (rect.width - lineWidth) * 0.5f,
+                _ => rect.x
+            };
+        }
+
+        private static bool ContainsRtlScript(string s)
+        {
+            if (string.IsNullOrEmpty(s))
+                return false;
+
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if ((c >= '\u0600' && c <= '\u06FF')
+                    || (c >= '\u0750' && c <= '\u077F')
+                    || (c >= '\uFB50' && c <= '\uFEFC')
+                    || (c >= '\u0590' && c <= '\u05FF')
+                    || c == '\u200F'
+                    || c == '\u061C')
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        public void DrawTexture(Rect rect, Texture image, ScaleMode scaleMode, Color color)
+            => _inner.DrawTexture(rect, image, scaleMode, color);
+
+        public void DrawTextureWithTexCoords(Rect rect, Texture image, Rect texCoords, Color color)
+            => _inner.DrawTextureWithTexCoords(rect, image, texCoords, color);
+
+        public void DrawTextureWithMaterial(Rect rect, Texture image, Rect texCoords, Color color, UnityEngine.Material material, global::Waylith.Rendering.Material passMaterial)
+            => _inner.DrawTextureWithMaterial(rect, image, texCoords, color, material, passMaterial);
+
+        public void FillRect(Rect rect, Color color)
+            => _inner.FillRect(rect, color);
+
+        public void FillRectRounded(Rect rect, Color color, float rounding)
+            => _inner.FillRectRounded(rect, color, rounding);
+
+        public void DrawTextureQuad(Vector2 p0, Vector2 p1, Vector2 p2, Vector2 p3, Texture image, Color color)
+            => _inner.DrawTextureQuad(p0, p1, p2, p3, image, color);
+
+        public void DrawPrimitives(int mode, ReadOnlySpan<GuiVertex> vertices, Texture texture, bool screenSpace)
+            => _inner.DrawPrimitives(mode, vertices, texture, screenSpace);
+
+        public void SetMatrix(Matrix4x4 matrix)
+            => _inner.SetMatrix(matrix);
+
+        public void PushGroup(Rect rect)
+            => _inner.PushGroup(rect);
+
+        public void PushScrollView(Rect clipRect, Vector2 contentOffset)
+            => _inner.PushScrollView(clipRect, contentOffset);
+
+        public void PopGroup()
+            => _inner.PopGroup();
+
+        public void GetGroup(int index, out Rect rect, out Vector2 contentOrigin)
+            => _inner.GetGroup(index, out rect, out contentOrigin);
+
+        public void BeginWindowContent(Rect windowRect)
+            => _inner.BeginWindowContent(windowRect);
+
+        public void EndWindowContent()
+            => _inner.EndWindowContent();
+
+        public void PushClipRect(Rect rect)
+            => _inner.PushClipRect(rect);
+
+        public void PopClipRect()
+            => _inner.PopClipRect();
+
+        public void ActiveRenderTextureChanged(RenderTexture active)
+            => _inner.ActiveRenderTextureChanged(active);
+
+        public void SetTextLanguage(string languageFolderName)
+            => _inner.SetTextLanguage(languageFolderName);
+
+        public Vector2 ScreenToGuiPoint(Vector2 screenPoint)
+            => _inner.ScreenToGuiPoint(screenPoint);
+
+        public Vector2 GuiToScreenPoint(Vector2 guiPoint)
+            => _inner.GuiToScreenPoint(guiPoint);
+
+        public Vector2 GuiToDevicePoint(Vector2 guiPoint)
+            => _inner.GuiToDevicePoint(guiPoint);
+    }
+}

@@ -78,7 +78,7 @@ namespace RTL_Persian.Tests
         }
 
         [Fact]
-        public void NativeShaperInterop_IranianSansMissingLatin_ResolvedCleanlyByVazirmatnFallback()
+        public void NativeShaperInterop_VazirmatnCoversPersianAndLatin_ReportsZeroGlyphForMissingUiSymbol()
         {
             string modRoot = FindModRoot();
             if (string.IsNullOrEmpty(modRoot))
@@ -90,25 +90,25 @@ namespace RTL_Persian.Tests
 
             Assert.True(NativeShaperInterop.TryLoad(modRoot), NativeShaperInterop.LastLoadError);
 
-            IntPtr iranian = NativeShaperInterop.CreateFont(File.ReadAllBytes(Path.Combine(modRoot, "IranianSans.ttf")));
             IntPtr vazir = NativeShaperInterop.CreateFont(File.ReadAllBytes(Path.Combine(modRoot, "Vazirmatn.ttf")));
-            Assert.NotEqual(IntPtr.Zero, iranian);
             Assert.NotEqual(IntPtr.Zero, vazir);
 
             try
             {
                 RtlGlyphOut[] buf = null;
-                const string latinSample = "X Keep (64-bit)";
-                Assert.True(NativeShaperInterop.ShapeLine(iranian, latinSample, 0, latinSample.Length, 0, 14f, ref buf, out int irCount, out _, out _));
-                Assert.Contains(buf[..irCount], g => g.GlyphId == 0);
-
-                Assert.True(NativeShaperInterop.ShapeLine(vazir, latinSample, 0, latinSample.Length, 0, 14f, ref buf, out int vzCount, out float vzAdv, out _));
+                const string latinSample = "RimWorld 1.7 (فارسی)";
+                Assert.True(NativeShaperInterop.ShapeLine(vazir, latinSample, 0, latinSample.Length, 1, 14f, ref buf, out int vzCount, out float vzAdv, out _));
                 Assert.True(vzAdv > 0f);
                 Assert.DoesNotContain(buf[..vzCount], g => g.GlyphId == 0);
+
+                // Exotic symbol outside Vazirmatn reports GlyphId == 0 so NativeFreeTypeAtlas falls back cleanly to Pretendard/Arial.
+                const string blockSymbol = "\u2588";
+                Assert.True(NativeShaperInterop.ShapeLine(vazir, blockSymbol, 0, blockSymbol.Length, 0, 14f, ref buf, out int symCount, out _, out _));
+                Assert.True(symCount > 0);
+                Assert.Contains(buf[..symCount], g => g.GlyphId == 0);
             }
             finally
             {
-                NativeShaperInterop.DestroyFont(iranian);
                 NativeShaperInterop.DestroyFont(vazir);
             }
         }

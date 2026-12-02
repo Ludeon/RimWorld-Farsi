@@ -2,7 +2,7 @@ name: PR CI Validation Gate
 
 on:
   pull_request:
-    branches: [master, beta]
+    branches: [master, beta, rimworld-1.7]
   workflow_dispatch:
 
 permissions:
@@ -56,9 +56,9 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: '10.0.x'
 
-      - name: Build RTL_Persian_Support against RimWorld 1.6 ref assemblies
+      - name: Build RTL_Persian_Support (RimWorld 1.7 Waylith CI stubs)
         run: |
           dotnet build mods/RTL_Persian_Support/Source/RTL_Persian_Support.csproj -c Release -p:UseLocalManaged=false
 

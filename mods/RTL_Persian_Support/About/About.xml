@@ -4,14 +4,14 @@
     <author>Danial Pahlavan Mosavari</author>
     <packageId>danial.rtlpersiansupport</packageId>
     <url>https://github.com/Ludeon/RimWorld-Farsi</url>
-    <description>پشتیبانی کامل از زبان فارسی در ریم‌ورلد (RimWorld) با موتور حروف‌چینی راست‌به‌چپ (RTL)، قلم مدرن وزیرمتن (Vazirmatn)، ایرانیان سنس، تنظیم مقیاس فونت برای استیم دک (Steam Deck)، و موتور دستور زبان فارسی (اضافه و جمع هوشمند).
+    <description>پشتیبانی کامل و نیتیو از زبان فارسی در ریم‌ورلد ۱.۷ (موتور جدید Waylith) با موتور حروف‌چینی راست‌به‌چپ (RTL)، رندر مستقیم FreeType و HarfBuzz، قلم وزیرمتن (Vazirmatn)، ویرایش کامل متن فارسی، و موتور دستور زبان فارسی.
 
-Features:
-- Dynamic Right-to-Left (RTL) text shaping and BiDi alignment.
-- Typeface options: Modern Vazirmatn (وزیرمتن) and Classic Iranian Sans (ایرانیان سنس).
-- In-game Font Scaling slider (optimized for 720p/800p Steam Deck and 4K displays).
+Features (RimWorld 1.7 Native Waylith):
+- Native IGuiBackend + FreeType 2.15 glyph atlas + OpenType/HarfBuzz RTL shaping pipeline.
+- Modern Vazirmatn (وزیرمتن) typeface with automatic UI symbol fallback.
+- BiDi text editing: right-aligned input boxes, caret hit-testing, disjoint selection boxes, and ZWNJ word boundaries.
+- In-game Font Scaling slider and live Ctrl+F5 translation reload.
 - Advanced Persian LanguageWorker: dynamic Ezāfeh connectors and smart numeral pluralization.
-- Zero FPS impact with high-performance LRU caching.
     </description>
     <modDependencies>
         <li>
@@ -25,7 +25,6 @@ Features:
         <li>brrainz.harmony</li>
     </loadAfter>
     <supportedVersions>
-        <li>1.5</li>
-        <li>1.6</li>
+        <li>1.7</li>
     </supportedVersions>
 </ModMetaData>

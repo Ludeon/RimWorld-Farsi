@@ -1,10 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <LangVersion>latest</LangVersion>
-    <RollForward>LatestMajor</RollForward>
-    <NoWarn>$(NoWarn);NU1701</NoWarn>
     <IsPackable>false</IsPackable>
     <IsTestProject>true</IsTestProject>
     <RootNamespace>RTL_Persian.Tests</RootNamespace>
@@ -15,7 +13,6 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
     <PackageReference Include="xunit" Version="2.9.2" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="All" />
-    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" PrivateAssets="All" />
   </ItemGroup>
 
   <ItemGroup>
@@ -25,6 +22,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Include="..\Stubs\WaylithCiStubs.cs" Link="Stubs\WaylithCiStubs.cs" />
     <Compile Include="..\Source\ArabicSupport.cs" Link="Source\ArabicSupport.cs" />
     <Compile Include="..\Source\PersianFixer.cs" Link="Source\PersianFixer.cs" />
     <Compile Include="..\Source\PersianWordLookupHelper.cs" Link="Source\PersianWordLookupHelper.cs" />
@@ -32,7 +30,9 @@
     <Compile Include="..\Source\Text\ManagedImGuiBackend.cs" Link="Source\Text\ManagedImGuiBackend.cs" />
     <Compile Include="..\Source\Text\NativeShaperInterop.cs" Link="Source\Text\NativeShaperInterop.cs" />
     <Compile Include="..\Source\Text\PersianShaper.cs" Link="Source\Text\PersianShaper.cs" />
+    <Compile Include="..\Source\Text\PersianTextNormalizer.cs" Link="Source\Text\PersianTextNormalizer.cs" />
     <Compile Include="..\Source\Text\RichTextTokenizer.cs" Link="Source\Text\RichTextTokenizer.cs" />
+    <Compile Include="..\Source\Text\RtlTextLayout.cs" Link="Source\Text\RtlTextLayout.cs" />
     <Compile Include="..\Source\Text\Uax9Bidi.cs" Link="Source\Text\Uax9Bidi.cs" />
   </ItemGroup>
 

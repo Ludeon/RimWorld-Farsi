@@ -1,11 +1,63 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Text;
 
 namespace RTL_Persian.TextRendering
 {
+    public readonly struct ResolvedTextStyle : IEquatable<ResolvedTextStyle>
+    {
+        public readonly float FontSize;
+        public readonly byte R;
+        public readonly byte G;
+        public readonly byte B;
+        public readonly byte A;
+        public readonly bool IsBold;
+        public readonly bool IsItalic;
+        public readonly bool HasExplicitColor;
+
+        public ResolvedTextStyle(float fontSize, byte r, byte g, byte b, byte a, bool isBold, bool isItalic, bool hasExplicitColor = false)
+        {
+            FontSize = fontSize;
+            R = r;
+            G = g;
+            B = b;
+            A = a;
+            IsBold = isBold;
+            IsItalic = isItalic;
+            HasExplicitColor = hasExplicitColor;
+        }
+
+        public bool Equals(ResolvedTextStyle other)
+        {
+            return FontSize.Equals(other.FontSize)
+                && R == other.R
+                && G == other.G
+                && B == other.B
+                && A == other.A
+                && IsBold == other.IsBold
+                && IsItalic == other.IsItalic
+                && HasExplicitColor == other.HasExplicitColor;
+        }
+
+        public override bool Equals(object obj) => obj is ResolvedTextStyle other && Equals(other);
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                int hash = FontSize.GetHashCode();
+                hash = (hash * 397) ^ ((R << 24) | (G << 16) | (B << 8) | A);
+                hash = (hash * 397) ^ (IsBold ? 1 : 0);
+                hash = (hash * 397) ^ (IsItalic ? 2 : 0);
+                hash = (hash * 397) ^ (HasExplicitColor ? 4 : 0);
+                return hash;
+            }
+        }
+    }
+
     /// <summary>
-    /// Single-pass stack-based Unity IMGUI RichText tokenizer and re-emitter.
+    /// Single-pass stack-based Unity IMGUI RichText tokenizer, style resolver, and re-emitter.
     /// Eliminates nested-tag regex bugs and PUA sentinel collisions so contextual
     /// shaping and BiDi reordering flow seamlessly across &lt;color&gt;, &lt;b&gt;, &lt;i&gt;,
     /// &lt;size&gt;, and &lt;material&gt; boundaries.
@@ -154,6 +206,217 @@ namespace RTL_Persian.TextRendering
 
             plainText = sb.ToString();
             stackByPlainChar = perCharStacks.ToArray();
+        }
+
+        /// <summary>
+        /// Parses RichText tags into plain characters plus resolved per-character visual styles
+        /// (&lt;color&gt;, &lt;b&gt;, &lt;i&gt;, &lt;size=N&gt;, &lt;material&gt;) in a single pass.
+        /// </summary>
+        public static void ParseStyled(
+            string input,
+            bool parseRichText,
+            float baseFontSize,
+            byte baseR,
+            byte baseG,
+            byte baseB,
+            byte baseA,
+            out string plainText,
+            out ResolvedTextStyle[] styleByPlainChar)
+        {
+            var baseStyle = new ResolvedTextStyle(baseFontSize, baseR, baseG, baseB, baseA, false, false);
+            if (string.IsNullOrEmpty(input))
+            {
+                plainText = input ?? string.Empty;
+                styleByPlainChar = Array.Empty<ResolvedTextStyle>();
+                return;
+            }
+
+            if (!parseRichText || input.IndexOf('<') < 0)
+            {
+                plainText = input;
+                styleByPlainChar = new ResolvedTextStyle[input.Length];
+                Array.Fill(styleByPlainChar, baseStyle);
+                return;
+            }
+
+            var sb = new StringBuilder(input.Length);
+            var activeStack = new List<TagEntry>(4);
+            var perCharStyles = new List<ResolvedTextStyle>(input.Length);
+            ResolvedTextStyle currentStyle = baseStyle;
+
+            for (int i = 0; i < input.Length;)
+            {
+                if (input[i] == '<' && TryReadRichTag(input, i, out bool isClosing, out TagEntry tag, out int nextIdx))
+                {
+                    if (isClosing)
+                    {
+                        for (int s = activeStack.Count - 1; s >= 0; s--)
+                        {
+                            if (activeStack[s].Name == tag.Name)
+                            {
+                                activeStack.RemoveAt(s);
+                                break;
+                            }
+                        }
+                    }
+                    else
+                    {
+                        activeStack.Add(tag);
+                    }
+
+                    currentStyle = ResolveStyleStack(activeStack, baseStyle);
+                    i = nextIdx;
+                    continue;
+                }
+
+                sb.Append(input[i]);
+                perCharStyles.Add(currentStyle);
+                i++;
+            }
+
+            plainText = sb.ToString();
+            styleByPlainChar = perCharStyles.ToArray();
+        }
+
+        private static ResolvedTextStyle ResolveStyleStack(List<TagEntry> stack, ResolvedTextStyle baseStyle)
+        {
+            if (stack.Count == 0)
+                return baseStyle;
+
+            float size = baseStyle.FontSize;
+            byte r = baseStyle.R;
+            byte g = baseStyle.G;
+            byte b = baseStyle.B;
+            byte a = baseStyle.A;
+            bool bold = baseStyle.IsBold;
+            bool italic = baseStyle.IsItalic;
+            bool hasColor = baseStyle.HasExplicitColor;
+
+            for (int i = 0; i < stack.Count; i++)
+            {
+                TagEntry entry = stack[i];
+                switch (entry.Name)
+                {
+                    case "b":
+                        bold = true;
+                        break;
+                    case "i":
+                        italic = true;
+                        break;
+                    case "size":
+                        if (TryExtractTagArg(entry.OpenTag, out string sizeArg)
+                            && float.TryParse(sizeArg, NumberStyles.Float, CultureInfo.InvariantCulture, out float parsedSize)
+                            && parsedSize > 0f)
+                        {
+                            size = parsedSize;
+                        }
+                        break;
+                    case "color":
+                        if (TryExtractTagArg(entry.OpenTag, out string colorArg)
+                            && TryParseRichColor(colorArg, baseStyle.A, out byte cr, out byte cg, out byte cb, out byte ca))
+                        {
+                            r = cr;
+                            g = cg;
+                            b = cb;
+                            hasColor = true;
+                            // Multiply explicitly specified tag alpha by base alpha cleanly when transparent,
+                            // matching Unity IMGUI text tinting semantics.
+                            a = ca == 255 ? baseStyle.A : (byte)((ca * baseStyle.A) / 255);
+                        }
+                        break;
+                }
+            }
+
+            return new ResolvedTextStyle(size, r, g, b, a, bold, italic, hasColor);
+        }
+
+        private static bool TryExtractTagArg(string openTag, out string arg)
+        {
+            arg = null;
+            if (string.IsNullOrEmpty(openTag))
+                return false;
+
+            int eq = openTag.IndexOf('=');
+            int end = openTag.LastIndexOf('>');
+            if (eq < 0 || end <= eq + 1)
+                return false;
+
+            arg = openTag.Substring(eq + 1, end - eq - 1).Trim().Trim('"', '\'');
+            return arg.Length > 0;
+        }
+
+        private static bool TryParseRichColor(string raw, byte defaultAlpha, out byte r, out byte g, out byte b, out byte a)
+        {
+            r = g = b = 255;
+            a = defaultAlpha;
+            if (string.IsNullOrEmpty(raw))
+                return false;
+
+            if (raw[0] == '#')
+            {
+                string hex = raw.Substring(1);
+                if (hex.Length == 6 && uint.TryParse(hex, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out uint rgb))
+                {
+                    r = (byte)((rgb >> 16) & 0xFF);
+                    g = (byte)((rgb >> 8) & 0xFF);
+                    b = (byte)(rgb & 0xFF);
+                    a = 255;
+                    return true;
+                }
+                if (hex.Length == 8 && uint.TryParse(hex, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out uint rgba))
+                {
+                    r = (byte)((rgba >> 24) & 0xFF);
+                    g = (byte)((rgba >> 16) & 0xFF);
+                    b = (byte)((rgba >> 8) & 0xFF);
+                    a = (byte)(rgba & 0xFF);
+                    return true;
+                }
+                if (hex.Length == 3 && uint.TryParse(hex, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out uint srgb))
+                {
+                    r = (byte)(((srgb >> 8) & 0xF) * 17);
+                    g = (byte)(((srgb >> 4) & 0xF) * 17);
+                    b = (byte)((srgb & 0xF) * 17);
+                    a = 255;
+                    return true;
+                }
+                if (hex.Length == 4 && uint.TryParse(hex, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out uint srgba))
+                {
+                    r = (byte)(((srgba >> 12) & 0xF) * 17);
+                    g = (byte)(((srgba >> 8) & 0xF) * 17);
+                    b = (byte)(((srgba >> 4) & 0xF) * 17);
+                    a = (byte)((srgba & 0xF) * 17);
+                    return true;
+                }
+                return false;
+            }
+
+            switch (raw.ToLowerInvariant())
+            {
+                case "aqua":
+                case "cyan": r = 0; g = 255; b = 255; a = 255; return true;
+                case "black": r = 0; g = 0; b = 0; a = 255; return true;
+                case "blue": r = 0; g = 0; b = 255; a = 255; return true;
+                case "brown": r = 165; g = 42; b = 42; a = 255; return true;
+                case "darkblue": r = 0; g = 0; b = 160; a = 255; return true;
+                case "fuchsia":
+                case "magenta": r = 255; g = 0; b = 255; a = 255; return true;
+                case "green": r = 0; g = 128; b = 0; a = 255; return true;
+                case "grey":
+                case "gray": r = 128; g = 128; b = 128; a = 255; return true;
+                case "lightblue": r = 173; g = 216; b = 230; a = 255; return true;
+                case "lime": r = 0; g = 255; b = 0; a = 255; return true;
+                case "maroon": r = 128; g = 0; b = 0; a = 255; return true;
+                case "navy": r = 0; g = 0; b = 128; a = 255; return true;
+                case "olive": r = 128; g = 128; b = 0; a = 255; return true;
+                case "orange": r = 255; g = 165; b = 0; a = 255; return true;
+                case "purple": r = 128; g = 0; b = 128; a = 255; return true;
+                case "red": r = 255; g = 0; b = 0; a = 255; return true;
+                case "silver": r = 192; g = 192; b = 192; a = 255; return true;
+                case "teal": r = 0; g = 128; b = 128; a = 255; return true;
+                case "white": r = 255; g = 255; b = 255; a = 255; return true;
+                case "yellow": r = 255; g = 255; b = 0; a = 255; return true;
+                default: return false;
+            }
         }
 
         public static string StripRichTags(string input)

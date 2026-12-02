@@ -1,39 +1,36 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
-using System.Text.RegularExpressions;
-using UnityEngine;
 
 namespace RTL_Persian.TextRendering
 {
     /// <summary>
-    /// Managed Unity IMGUI backend for Milestone 1:
-    /// thread-safe normalization, Presentation Forms shaping, UAX #9 BiDi reordering,
-    /// stack-based RichText tag preservation, width-aware wrapping, and dual-edition
-    /// pass-through (zero invisible \u200B sentinel characters).
+    /// Pure-C# Presentation-Forms fallback RTL backend (zero UnityEngine dependency).
+    /// Used when native HarfBuzz/FreeType shaper libraries are unavailable and for
+    /// legacy single-line shaping paths such as WorldFeatureTextMesh_TextMeshPro.
     /// </summary>
     internal sealed class ManagedImGuiBackend : IRtlTextBackend
     {
         private readonly struct StyleWrapCacheKey : IEquatable<StyleWrapCacheKey>
         {
             public readonly string Text;
-            public readonly int StyleKey;
+            public readonly int SizeKey;
             public readonly int WidthKey;
-            public readonly bool SingleLineClip;
+            public readonly bool ParseRichText;
 
-            public StyleWrapCacheKey(string text, int styleKey, int widthKey, bool singleLineClip)
+            public StyleWrapCacheKey(string text, int sizeKey, int widthKey, bool parseRichText)
             {
                 Text = text;
-                StyleKey = styleKey;
+                SizeKey = sizeKey;
                 WidthKey = widthKey;
-                SingleLineClip = singleLineClip;
+                ParseRichText = parseRichText;
             }
 
             public bool Equals(StyleWrapCacheKey other)
             {
-                return StyleKey == other.StyleKey
+                return SizeKey == other.SizeKey
                     && WidthKey == other.WidthKey
-                    && SingleLineClip == other.SingleLineClip
+                    && ParseRichText == other.ParseRichText
                     && string.Equals(Text, other.Text, StringComparison.Ordinal);
             }
 
@@ -44,9 +41,9 @@ namespace RTL_Persian.TextRendering
                 unchecked
                 {
                     int hash = Text != null ? Text.GetHashCode() : 0;
-                    hash = (hash * 397) ^ StyleKey;
+                    hash = (hash * 397) ^ SizeKey;
                     hash = (hash * 397) ^ WidthKey;
-                    hash = (hash * 397) ^ (SingleLineClip ? 1 : 0);
+                    hash = (hash * 397) ^ (ParseRichText ? 1 : 0);
                     return hash;
                 }
             }
@@ -54,11 +51,6 @@ namespace RTL_Persian.TextRendering
 
         private const int MaxSingleCacheSize = 8000;
         private const int MaxWrapCacheSize = 4000;
-
-        private static readonly Regex GluedTimeUnitRegex = new Regex(
-            @"(\d)(ساعت|روز|دقیقه|ثانیه|سال)(?![\u0600-\u06FF\uFB50-\uFEFC])",
-            RegexOptions.Compiled
-        );
 
         private readonly Dictionary<string, string> _singleCache = new Dictionary<string, string>(StringComparer.Ordinal);
         private readonly Queue<string> _singleCacheOrder = new Queue<string>();
@@ -68,9 +60,6 @@ namespace RTL_Persian.TextRendering
 
         private readonly Dictionary<string, bool> _rtlDirCache = new Dictionary<string, bool>(StringComparer.Ordinal);
         private readonly Queue<string> _rtlDirOrder = new Queue<string>();
-
-        [ThreadStatic]
-        private static GUIContent _measureContent;
 
         public string Name => "ManagedImGuiBackend";
 
@@ -177,7 +166,7 @@ namespace RTL_Persian.TextRendering
             return result;
         }
 
-        public string ShapeForStyle(string text, float width, GUIStyle style, float height = -1f)
+        public string ShapeForWidth(string text, float width, float fontSize, bool parseRichText = true)
         {
             if (string.IsNullOrEmpty(text))
                 return text;
@@ -185,19 +174,13 @@ namespace RTL_Persian.TextRendering
             if (!NeedsShaping(text, out bool isPreShapedOnly) || isPreShapedOnly)
                 return text;
 
-            bool parseRichText = style == null || style.richText;
-            if (style == null || !style.wordWrap || width <= 4f || float.IsInfinity(width) || float.IsNaN(width))
+            if (width <= 4f || float.IsInfinity(width) || float.IsNaN(width))
                 return ShapeSingleLine(text, parseRichText);
 
-            float lineHeight = style.lineHeight;
-            bool singleLineClip = height >= 0f && lineHeight > 0f && height < lineHeight * 1.45f;
-            if (singleLineClip)
-                return ShapeSingleLine(text, parseRichText);
-
-            int fontId = style.font != null ? style.font.GetInstanceID() : 0;
-            int styleKey = unchecked((fontId * 397) ^ (style.fontSize << 4) ^ ((int)style.fontStyle << 1) ^ (parseRichText ? 1 : 0));
-            int widthKey = Mathf.RoundToInt(width * 2f);
-            var key = new StyleWrapCacheKey(text, styleKey, widthKey, singleLineClip);
+            float approxCharWidth = Math.Max(4f, (fontSize > 0f ? fontSize : 14f) * 0.55f);
+            int sizeKey = (int)Math.Round(fontSize * 10f);
+            int widthKey = (int)Math.Round(width * 2f);
+            var key = new StyleWrapCacheKey(text, sizeKey, widthKey, parseRichText);
 
             lock (_wrapCache)
             {
@@ -205,15 +188,11 @@ namespace RTL_Persian.TextRendering
                     return cached;
             }
 
-            float oneLineMaxHeight = Math.Max(lineHeight * 1.45f, MeasureHeightWithStyle("A", style, 10000f) * 1.45f);
-            bool Fits(string visualCandidate)
-            {
-                if (MeasureWidthWithStyle(visualCandidate, style) <= width - 0.5f)
-                    return true;
-                return MeasureHeightWithStyle(visualCandidate, style, width) <= oneLineMaxHeight;
-            }
-
-            string wrapped = WrapAndShape(text, parseRichText, Fits);
+            string wrapped = WrapAndShape(
+                text,
+                parseRichText,
+                candidate => (parseRichText ? RichTextTokenizer.StripRichTags(candidate).Length : candidate.Length) * approxCharWidth <= width - 0.5f
+            );
 
             lock (_wrapCache)
             {
@@ -234,7 +213,7 @@ namespace RTL_Persian.TextRendering
         }
 
         /// <summary>
-        /// Deterministic wrapping overload for unit tests (without invoking Unity internal calls).
+        /// Deterministic wrapping overload for unit tests (without invoking Unity/Waylith calls).
         /// </summary>
         public string ShapeForWidthCustomMeasure(
             string text,
@@ -250,41 +229,6 @@ namespace RTL_Persian.TextRendering
                 return ShapeSingleLine(text, parseRichText);
 
             return WrapAndShape(text, parseRichText, candidate => measureSingleLineWidth(candidate) <= width - 0.5f);
-        }
-
-        public string TruncateWithEllipsis(string text, float maxWidth, GUIStyle style, string ellipsis = "...")
-        {
-            if (string.IsNullOrEmpty(text) || style == null || maxWidth <= 4f)
-                return text;
-
-            bool parseRichText = style.richText;
-            string shapedFull = ShapeSingleLine(text, parseRichText);
-            if (MeasureWidthWithStyle(shapedFull, style) <= maxWidth)
-                return text;
-
-            string plain = parseRichText ? RichTextTokenizer.StripRichTags(text) : text;
-            int lo = 0;
-            int hi = plain.Length;
-            string best = RichTextTokenizer.TruncateLogicalBalanced(text, 0, ellipsis);
-
-            while (lo <= hi)
-            {
-                int mid = lo + ((hi - lo) >> 1);
-                string logicalCandidate = RichTextTokenizer.TruncateLogicalBalanced(text, mid, ellipsis);
-                string shapedCandidate = ShapeSingleLine(logicalCandidate, parseRichText);
-
-                if (MeasureWidthWithStyle(shapedCandidate, style) <= maxWidth)
-                {
-                    best = logicalCandidate;
-                    lo = mid + 1;
-                }
-                else
-                {
-                    hi = mid - 1;
-                }
-            }
-
-            return best;
         }
 
         private string WrapAndShape(string rawText, bool parseRichText, Func<string, bool> fitsOnOneLine)
@@ -424,11 +368,9 @@ namespace RTL_Persian.TextRendering
         private static string PreprocessText(string text)
         {
             string s = text.Replace("\r\n", "\n").Replace('\r', '\n');
-            s = PersianShaper.NormalizePersianCharacters(s);
             if (s.IndexOf('\u200B') >= 0)
                 s = s.Replace("\u200B", "");
-            s = GluedTimeUnitRegex.Replace(s, "$1 $2");
-            return s;
+            return PersianTextNormalizer.NormalizeDisplayText(s);
         }
 
         private static string ShapeMultiLineNormalized(string normalized, bool parseRichText)
@@ -486,38 +428,6 @@ namespace RTL_Persian.TextRendering
         }
 
         private static bool IsPresentationFormChar(char c) => c >= '\uFB50' && c <= '\uFEFC';
-
-        private static float MeasureWidthWithStyle(string visualText, GUIStyle style)
-        {
-            if (_measureContent == null) _measureContent = new GUIContent();
-            _measureContent.text = visualText;
-
-            ImGuiTextGuard.EnterMeasure();
-            try
-            {
-                return style.CalcSize(_measureContent).x;
-            }
-            finally
-            {
-                ImGuiTextGuard.ExitMeasure();
-            }
-        }
-
-        private static float MeasureHeightWithStyle(string visualText, GUIStyle style, float width)
-        {
-            if (_measureContent == null) _measureContent = new GUIContent();
-            _measureContent.text = visualText;
-
-            ImGuiTextGuard.EnterMeasure();
-            try
-            {
-                return style.CalcHeight(_measureContent, width);
-            }
-            finally
-            {
-                ImGuiTextGuard.ExitMeasure();
-            }
-        }
 
         private static bool NeedsShaping(string text, out bool isPreShapedOnly)
         {
