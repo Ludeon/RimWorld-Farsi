@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Mechanitors -->
@@ -163,13 +163,13 @@
   <!-- EN: Of the following genes, only one will apply and the others will be suppressed -->
   <GeneOneActive>از ژن‌های زیر، فقط یکی اعمال می‌شود و بقیه سرکوب می‌شوند</GeneOneActive>
   <!-- EN: Changing xenotype will randomize this colonist.\n\nContinue anyway? -->
-  <WarnChangingXenotypeWillRandomizePawn>تغییر گونه ژنتیکی این مستعمره‌نشین را تصادفی می‌کند.\n\nبا این حال ادامه می‌دهید؟</WarnChangingXenotypeWillRandomizePawn>
+  <WarnChangingXenotypeWillRandomizePawn>تغییر گونه ژنتیکی، این استعمارگر را به‌صورت تصادفی بازسازی می‌کند.\n\nبا این حال ادامه می‌دهید؟</WarnChangingXenotypeWillRandomizePawn>
   <!-- EN: Delete this xenotype. -->
   <DeleteThisXenotype>حذف این گونه ژنتیکی.</DeleteThisXenotype>
   <!-- EN: Ignore restrictions -->
   <IgnoreRestrictions>نادیده گرفتن محدودیت‌ها</IgnoreRestrictions>
   <!-- EN: Created xenotypes have no biostat limits. Genes requiring archite capsules can be added. -->
-  <IgnoreRestrictionsDesc>گونه ژنتیکی‌های ایجاد شده محدودیت بیواستات ندارند. ژن‌هایی که به کپسول‌های آرکایت نیاز دارند می‌توانند اضافه شوند.</IgnoreRestrictionsDesc>
+  <IgnoreRestrictionsDesc>گونه‌های ژنتیکی ایجادشده محدودیت بیواستات ندارند. ژن‌هایی که به کپسول‌های آرکایت نیاز دارند می‌توانند اضافه شوند.</IgnoreRestrictionsDesc>
   <!-- EN: This xenotype breaks normal gameplay limits -->
   <XenotypeBreaksLimits>این گونه ژنتیکی محدودیت‌های عادی گیم‌پلی را می‌شکند</XenotypeBreaksLimits>
   <!-- EN: It contains archite genes and is inheritable, but archite genes are usually never inheritable. -->
@@ -183,15 +183,15 @@
   <!-- EN: Ignoring restrictions allows you to create impossible gene combinations by exceeding biostat limits. It also gives you access to powerful archite genes, which can make the game very easy.\n\nAre you sure you want to ignore restrictions? -->
   <IgnoreRestrictionsConfirmation>نادیده گرفتن محدودیت‌ها به شما امکان می‌دهد با تجاوز از محدودیت‌های بیواستات، ترکیب‌های ژنی غیرممکن ایجاد کنید. همچنین به شما دسترسی به ژن‌های قدرتمند آرکایت می‌دهد که می‌تواند بازی را بسیار آسان کند.\n\nآیا مطمئن هستید که می‌خواهید محدودیت‌ها را نادیده بگیرید؟</IgnoreRestrictionsConfirmation>
   <!-- EN: Colonists will always be within this developmental stage's age range when generated. -->
-  <DevelopmentalAgeSelectionDesc>مستعمره‌نشینان هنگام تولید همیشه در محدوده سنی این مرحله رشد خواهند بود.</DevelopmentalAgeSelectionDesc>
+  <DevelopmentalAgeSelectionDesc>استعمارگران هنگام ایجاد همیشه در بازه سنی این مرحله رشد خواهند بود.</DevelopmentalAgeSelectionDesc>
   <!-- EN: Colonists will always carry the genes defined by this xenotype. -->
-  <XenotypeSelectionDesc>مستعمره‌نشینان همیشه ژن‌های تعریف شده توسط این گونه ژنتیکی را حمل خواهند کرد.</XenotypeSelectionDesc>
+  <XenotypeSelectionDesc>استعمارگران همیشه ژن‌های تعریف‌شده توسط این گونه ژنتیکی را خواهند داشت.</XenotypeSelectionDesc>
   <!-- EN: Save and apply -->
   <SaveAndApply>ذخیره و اعمال</SaveAndApply>
   <!-- EN: Load custom -->
-  <LoadCustom>بارگیری سفارشی</LoadCustom>
+  <LoadCustom>بارگذاری سفارشی</LoadCustom>
   <!-- EN: Load premade -->
-  <LoadPremade>بارگیری پیش‌ساخته</LoadPremade>
+  <LoadPremade>بارگذاری پیش‌ساخته</LoadPremade>
   <!-- EN: Genes conflict -->
   <GenesConflict>ژن‌ها متضاد هستند</GenesConflict>
   <!-- EN: {FIRST_label}, {SECOND_label} -->

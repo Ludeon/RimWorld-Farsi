@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Misc -->
@@ -18,9 +18,9 @@
   <NoStylesAvailable>هیچ تنوع سبکی در دسترس نیست</NoStylesAvailable>
 
   <!-- EN: Choose the symbolic structure of your ideoligion. This only affects symbols - it does not affect gameplay. -->
-  <ChooseStructureMemesInfo>ساختار نمادین ایدئولوژی خود را انتخاب کنید. این فقط بر نمادها تأثیر می‌گذارد - بر گیم‌پلی تأثیری ندارد.</ChooseStructureMemesInfo>
+  <ChooseStructureMemesInfo>ساختار نمادین آیین خود را انتخاب کنید. این مورد فقط بر نمادها تأثیر می‌گذارد و اثری بر گیم‌پلی ندارد.</ChooseStructureMemesInfo>
   <!-- EN: Choose {0}-{1} memes to form the foundational ideas of this ideoligion. -->
-  <ChooseNormalMemesInfo>{0}-{1} میم را برای تشکیل ایده‌های بنیادی این ایدئولوژی انتخاب کنید.</ChooseNormalMemesInfo>
+  <ChooseNormalMemesInfo>{0}-{1} میم را برای شکل‌دهی ایده‌های بنیادی این آیین انتخاب کنید.</ChooseNormalMemesInfo>
   <!-- EN: Choose at least {0} meme. -->
   <NotEnoughMemes>حداقل {0} میم انتخاب کنید.</NotEnoughMemes>
   <!-- EN: Choose at most {0} memes. -->
@@ -32,7 +32,7 @@
   <!-- EN: Some of these have much more gameplay impact than others. -->
   <SomeMemesHaveMoreImpact>برخی از این‌ها تأثیر گیم‌پلی بسیار بیشتری نسبت به دیگران دارند.</SomeMemesHaveMoreImpact>
   <!-- EN: Choose one meme to form the initial idea of this ideoligion. You will add more memes as the ideoligion develops over time. -->
-  <ChooseNormalMemesFluidIdeoInfo>یک میم را برای تشکیل ایده اولیه این ایدئولوژی انتخاب کنید. با گذشت زمان و توسعه ایدئولوژی، میم‌های بیشتری اضافه خواهید کرد.</ChooseNormalMemesFluidIdeoInfo>
+  <ChooseNormalMemesFluidIdeoInfo>یک میم را برای شکل‌دهی ایده اولیه این آیین انتخاب کنید. با گذشت زمان و تکامل آیین، میم‌های بیشتری اضافه خواهید کرد.</ChooseNormalMemesFluidIdeoInfo>
   <!-- EN: Choose a meme or remove a meme. -->
   <ChooseOrRemoveMeme>یک میم انتخاب کنید یا یک میم را حذف کنید.</ChooseOrRemoveMeme>
   <!-- EN: Reset changes -->
@@ -48,7 +48,7 @@
   <!-- EN: Room requirements -->
   <RoomRequirements>الزامات اتاق</RoomRequirements>
   <!-- EN: The ideoligion you are loading has memes that are incompatible with a new fluid ideoligion and its memes will need to be chosen again (fluid ideoligions may only start with one low-impact meme). -->
-  <ConfirmChangeMemesForFluidIdeo>ایدئولوژی که در حال بارگذاری آن هستید دارای میم‌هایی است که با یک ایدئولوژی سیال جدید ناسازگار هستند و میم‌های آن باید دوباره انتخاب شوند (ایدئولوژی‌های سیال ممکن است فقط با یک میم کم‌تأثیر شروع شوند).</ConfirmChangeMemesForFluidIdeo>
+  <ConfirmChangeMemesForFluidIdeo>آیینی که در حال بارگذاری آن هستید دارای میم‌هایی است که با یک آیین سیال جدید ناسازگار هستند و میم‌های آن باید دوباره انتخاب شوند (آیین‌های سیال ممکن است فقط با یک میم کم‌اثر شروع شوند).</ConfirmChangeMemesForFluidIdeo>
   <!-- EN: The following memes are incompatible -->
   <ConfirmIncompatibleMemes>میم‌های زیر ناسازگار هستند</ConfirmIncompatibleMemes>
   <!-- EN: Would you like to continue? -->
@@ -209,9 +209,9 @@
   <!-- EN: {IDEO_memberNamePlural} will be happy if they notice buildings, floors, and art matching this style. -->
   <StyleCategoryDescStyleDominance>{IDEO_memberNamePlural} اگر متوجه ساختمان‌ها، کف‌ها و هنری مطابق با این سبک شوند، خوشحال خواهند شد.</StyleCategoryDescStyleDominance>
   <!-- EN: Ideoligion members will be happy if they notice buildings, floors, and art matching this style. -->
-  <StyleCategoryDescStyleDominanceAbstract>اعضای ایدئولوژی اگر متوجه ساختمان‌ها، کف‌ها و هنری مطابق با این سبک شوند، خوشحال خواهند شد.</StyleCategoryDescStyleDominanceAbstract>
+  <StyleCategoryDescStyleDominanceAbstract>پیروان آیین اگر متوجه ساختمان‌ها، کف‌ها و آثار هنری مطابق با این سبک شوند، خوشحال خواهند شد.</StyleCategoryDescStyleDominanceAbstract>
   <!-- EN: {0} style category affects -->
-  <StyleCategoryDetails>دسته سبک {0} بر تأثیر می‌گذارد</StyleCategoryDetails>
+  <StyleCategoryDetails>دسته سبک {0} بر این موارد تأثیر می‌گذارد</StyleCategoryDetails>
   <!-- EN: Overriden by {0} -->
   <OverriddenByStyle>نادیده گرفته شده توسط {0}</OverriddenByStyle>
   <!-- EN: New buildables -->
@@ -221,11 +221,11 @@
   <!-- EN: Hair and beards -->
   <HairAndBeards>مو و ریش</HairAndBeards>
   <!-- EN: These settings determine how frequently each style appears on members of this ideoligion. -->
-  <HairAndBeardsDesc>این تنظیمات تعیین می‌کنند که هر سبک چند وقت یکبار بر روی اعضای این ایدئولوژی ظاهر شود.</HairAndBeardsDesc>
+  <HairAndBeardsDesc>این تنظیمات تعیین می‌کنند که هر سبک چند وقت یک‌بار روی اعضای این آیین ظاهر شود.</HairAndBeardsDesc>
   <!-- EN: Tattoos -->
   <Tattoos>خالکوبی‌ها</Tattoos>
   <!-- EN: These settings determines how frequently each tattoo appears on members of this ideoligion. -->
-  <TattoosDesc>این تنظیمات تعیین می‌کنند که هر خالکوبی چند وقت یکبار بر روی اعضای این ایدئولوژی ظاهر شود.</TattoosDesc>
+  <TattoosDesc>این تنظیمات تعیین می‌کنند که هر خالکوبی چند وقت یک‌بار روی اعضای این آیین ظاهر شود.</TattoosDesc>
   <!-- EN: Never -->
   <StyleItemFrequencyNever>هرگز</StyleItemFrequencyNever>
   <!-- EN: Rare -->

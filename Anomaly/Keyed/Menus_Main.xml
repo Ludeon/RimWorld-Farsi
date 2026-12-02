@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Anomaly -->
@@ -16,9 +16,9 @@
   <!-- EN: Adjust the percentage of major threats that will be Anomaly-related when the monolith is active. With the current settings:\n  - {0} of major threats will be Anomaly-related at monolith level 1 and 5\n  - {1} of major threats will be Anomaly-related at monolith levels 2-4 -->
   <Difficulty_AnomalyThreatsActive_Info>درصد تهدیدات اصلی که مربوط به ناهنجاری خواهند بود را زمانی که مونولیت فعال است تنظیم کنید. با تنظیمات فعلی:\n - {0} از تهدیدات اصلی در سطح مونولیت ۱ و ۵ مربوط به ناهنجاری خواهند بود\n - {1} از تهدیدات اصلی در سطح مونولیت ۲-۴ مربوط به ناهنجاری خواهند بود</Difficulty_AnomalyThreatsActive_Info>
   <!-- EN: Study efficiency -->
-  <Difficulty_StudyEfficiency_Label>کارایی مطالعه</Difficulty_StudyEfficiency_Label>
+  <Difficulty_StudyEfficiency_Label>کارایی پژوهش</Difficulty_StudyEfficiency_Label>
   <!-- EN: Add a multiplier to how much research is gained when studying unnatural entities. -->
-  <Difficulty_StudyEfficiency_Info>یک ضریب برای میزان تحقیقاتی که هنگام مطالعه موجودات غیرطبیعی به دست می‌آید اضافه کنید.</Difficulty_StudyEfficiency_Info>
+  <Difficulty_StudyEfficiency_Info>ضریبی برای میزان پژوهشی که هنگام مطالعه موجودات غیرطبیعی به دست می‌آید اضافه کنید.</Difficulty_StudyEfficiency_Info>
 
   <!-- EN: Child shamblers -->
   <Difficulty_ChildShamblersAllowed_Label>شَمبلرهای کودک</Difficulty_ChildShamblersAllowed_Label>
@@ -30,7 +30,7 @@
   <!-- EN: Choose how you'd like to integrate Anomaly horror into your game: -->
   <ChooseAnomalyPlaystyle>انتخاب کنید چگونه می‌خواهید وحشت ناهنجاری را در بازی خود ادغام کنید:</ChooseAnomalyPlaystyle>
   <!-- EN: Update Anomaly storyteller settings. These can be modified during the game -->
-  <CanBeEditedInStorytellerSettings>تنظیمات داستان‌گو ناهنجاری را به‌روزرسانی کنید. این‌ها می‌توانند در طول بازی تغییر داده شوند</CanBeEditedInStorytellerSettings>
+  <CanBeEditedInStorytellerSettings>تنظیمات راوی داستان ناهنجاری را به‌روزرسانی کنید. این موارد در طول بازی قابل تغییر هستند</CanBeEditedInStorytellerSettings>
   <!-- EN: Set to standard playstyle -->
   <SetToStandardPlaystyle>تنظیم به سبک بازی استاندارد</SetToStandardPlaystyle>
 

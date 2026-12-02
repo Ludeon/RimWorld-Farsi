@@ -2,9 +2,9 @@
 
 <div align="center">
 
-[![RimWorld Version](https://img.shields.io/badge/RimWorld-1.5%20%7C%201.6-blue.svg?logo=steam)](https://rimworldgame.com/)
+[![RimWorld Version](https://img.shields.io/badge/RimWorld-1.7%20(Waylith)-blue.svg?logo=steam)](https://rimworldgame.com/)
 [![Latest Release](https://img.shields.io/github/v/release/Ludeon/RimWorld-Farsi?color=success&logo=github)](https://github.com/Ludeon/RimWorld-Farsi/releases)
-[![CI/CD Pipeline](https://img.shields.io/github/actions/workflow/status/Ludeon/RimWorld-Farsi/persianCorrectionPythonBeta.yml?branch=master&label=CI%2FCD&logo=githubactions)](https://github.com/Ludeon/RimWorld-Farsi/actions)
+[![CI/CD Pipeline](https://img.shields.io/github/actions/workflow/status/Ludeon/RimWorld-Farsi/ci.yml?branch=rimworld-1.7&label=CI%20Validation&logo=githubactions)](https://github.com/Ludeon/RimWorld-Farsi/actions/workflows/ci.yml)
 [![Python Version](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Code Style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Type Checked: Mypy](https://img.shields.io/badge/type%20checked-mypy-blue.svg)](https://mypy-lang.org/)
@@ -24,6 +24,9 @@
 <div dir="rtl">
 
 این مخزن شامل **بسته رسمی ترجمه فارسی بازی RimWorld** است که با پشتیبانی استودیوی **Ludeon** ایجاد شده و توسط جامعه بازیکنان و مترجمان فارسی‌زبان به‌طور مداوم نگهداری و توسعه داده می‌شود.
+
+> [!NOTE]
+> این شاخه (`rimworld-1.7`) ویژه نسخه **RimWorld 1.7 (موتور Waylith / .NET 10.0)** با رندرینگ بومی FreeType و HarfBuzz طراحی شده است. برای نسخه‌های `1.5` و `1.6` از شاخه‌های `master` یا `beta` استفاده کنید.
 
 ---
 
@@ -57,22 +60,22 @@
 ### روش ۲: بسته‌های آفلاین و نصب دستی
 
 ۱. آرشیو متناسب با سیستم‌عامل و نسخه دلخواه خود را از [Releases](https://github.com/Ludeon/RimWorld-Farsi/releases/latest) دریافت کنید:
-- `RimWorld-Farsi-With-RTL-Mod-<version>-windows.zip` / `-linux.zip` — متن فارسی خام UTF-8 + پوشه `Strings/` انگلیسی + ماد `RTL_Persian_Support` با فونت وزیرمتن و موتور BiDi
+- `RimWorld-Farsi-With-RTL-Mod-<version>-windows.zip` / `-linux.zip` — متن فارسی خام UTF-8 + پوشه `Strings/` انگلیسی + ماد `RTL_Persian_Support` با قلم وزیرمتن و موتور بومی Waylith (FreeType/HarfBuzz)
 - `RimWorld-Farsi-Essential-<version>-windows.zip` / `-linux.zip` — نسخه پیش‌پردازش‌شده آفلاین برای منوها + `Strings/` انگلیسی (بدون نیاز به ماد)
 - `RimWorld-Farsi-Full-<version>-windows.zip` / `-linux.zip` — ترجمه کامل پیش‌پردازش‌شده (بدون نیاز به ماد)
 
 ۲. فایل فشرده را استخراج کرده و `install-windows.bat` یا `./install-linux.sh` را اجرا کنید، یا هر ماژول (`Core`, `Royalty`, `Ideology`, `Biotech`, `Anomaly`, `Odyssey`) را به مسیر زیر منتقل نمایید:  
 `<RimWorld>/Data/<DLC>/Languages/Persian (فارسی)`
 
-۳. در نسخه همراه با ماد، پوشه `mods/RTL_Persian_Support` را در `<RimWorld>/Mods/RTL_Persian_Support` کپی کرده و در منوی **Mods** بازی فعال نمایید؛ همچنین فایل‌های کش `Persian (فارسی).tar` موجود در پوشه `Languages/` را پاک کنید.
+۳. در نسخه همراه با ماد، پیش‌نیاز **[Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)** (`brrainz.harmony`) را نصب کنید، پوشه `mods/RTL_Persian_Support` را در `<RimWorld>/Mods/RTL_Persian_Support` کپی کرده و در منوی **Mods** بازی ماد **Persian RTL Support** را **پس از Harmony** فعال نمایید؛ همچنین فایل‌های کش `Persian (فارسی).tar` موجود در پوشه `Languages/` را پاک کنید.
 
 ---
 
 ## فعال‌سازی درون بازی
 
-۱. بازی **RimWorld** را اجرا کنید.
-۲. در منوی اصلی، وارد **Options** شوید یا روی آیکون **پرچم زبان** کلیک کنید.
-۳. زبان **Persian (فارسی)** را انتخاب کنید؛ در صورت استفاده از نسخه ماد، در منوی **Mods** ماد `RTL Persian Support` را نیز فعال نمایید.
+۱. بازی **RimWorld 1.7** را اجرا کنید.
+۲. در صورت استفاده از نسخه ماد، در منوی **Mods** مطمئن شوید **Harmony** و **Persian RTL Support** (به همین ترتیب) فعال هستند.
+۳. در منوی اصلی، وارد **Options** شوید یا روی آیکون **پرچم زبان** کلیک کنید و زبان **Persian (فارسی)** را انتخاب نمایید. رابط کاربری بلافاصله بارگذاری می‌شود.
 
 > [!TIP]
 > **سازگاری ۱۰۰٪ با فایل‌های ذخیره (Save Game):** نصب یا حذف این بسته زبان هیچ تغییری در منطق گیم‌پلی ایجاد نمی‌کند و به سیوهای قبلی آسیب نمی‌رساند.
@@ -95,18 +98,30 @@
 ## پیش‌نمایش محیط بازی
 
 <div align="center">
-  <img src="docs/assets/preview.jpg" alt="RimWorld Persian Translation Screenshot" width="586" />
+  <img src="docs/assets/preview.jpg" alt="نمایش محیط فارسی RimWorld 1.7" width="569" />
 </div>
 
 ---
 
 ## نکات معماری و موتور راست‌به‌چپ
 
-رابط کاربری ریم‌ورلد روی **Unity IMGUI** بنا شده و فاقد پشتیبانی بومی از چیدمان راست‌به‌چپ و اتصال حروف است. پروژه برای حل کامل این موضوع از **معماری دولایه** استفاده می‌کند:
-۱. **پیش‌پردازش استاتیک فرم‌های یونی‌کد (`tools/rtl-processor/`):** تبدیل متون خام به اشکال متصل و ترتیب نمایشی برای اجرای بدون ماد.
-۲. **ماد زمان اجرا هارمونی (`mods/RTL_Persian_Support/`):** پردازش بلادرنگ با الگوریتم استاندارد `UAX #9`، شکستن صحیح سطرها (`FixForWidth`) و تزریق قلم **وزیرمتن (`Vazirmatn.ttf`)** به عنوان فونت پیش‌فرض (و `IranianSans.ttf` به عنوان گزینه کلاسیک).
+در **RimWorld 1.7** رندرینگ رابط کاربری بازی به موتور جدید **Waylith** (`.NET 10.0`) مهاجرت کرده است، اما برای نمایش و ویرایش صحیح متون فارسی همچنان شکل‌دهی راست‌به‌چپ و مدیریت مکان‌نمای دوجهته لازم است. پروژه برای پوشش هم‌زمان نسخه‌های با ماد و بدون ماد از **معماری دولایه** استفاده می‌کند:
 
-جزئیات فنی بیشتر در **[docs/TECHNICAL_CHALLENGES.md](docs/TECHNICAL_CHALLENGES.md)** موجود است.
+۱. **پیش‌پردازش استاتیک فرم‌های یونی‌کد (`tools/rtl-processor/`):** تبدیل متون خام به اشکال متصل (Presentation Forms-B) و مرتب‌سازی خطوط برای اجرای آفلاین بدون نیاز به ماد.
+۲. **ماد بومی Waylith (`mods/RTL_Persian_Support/`):** اتصال مستقیم به `IGuiBackend` موتور Waylith با اطلس حروف **FreeType 2.15** و پایپ‌لاین **HarfBuzz / SheenBidi** (`UAX #9`) در `RtlTextLayoutEngine`، همراه با قلم **وزیرمتن (`Vazirmatn.ttf`)** و پشتیبانی خودکار از نمادهای رابط کاربری، ویرایشگر کامل متن دوجهته (جعبه‌های متن راست‌چین، انتخاب متن و تشخیص مرز نیم‌فاصله)، شکل‌دهی TMP نقشه جهان، تنظیم اندازه قلم درون بازی، بازخوانی زنده با `Ctrl+F5` و موتور دستوری `LanguageWorker_Persian` (اضافه و جمع خودکار).
+
+راهنمای ساخت ماد نسخه ۱.۷ در **[mods/RTL_Persian_Support/README.txt](mods/RTL_Persian_Support/README.txt)** و پیشینه فنی معماری قبلی (Unity IMGUI) در **[docs/TECHNICAL_CHALLENGES.md](docs/TECHNICAL_CHALLENGES.md)** موجود است.
+
+---
+
+## موارد باقی‌مانده به انگلیسی برای پایداری
+
+برای حفظ سازگاری با ماد‌ها و جلوگیری از خطاهای درون بازی:
+- **نام شخصیت‌ها و القاب ازپیش‌تعیین‌شده:** در بخش‌هایی که کلید بومی‌سازی داخلی در بازی وجود ندارد دست‌نخورده مانده‌اند.
+- **حالت توسعه‌دهنده و گزارش‌های خطا (Dev Mode / Logs):** برای عیب‌یابی فنی به انگلیسی اصلی باقی مانده‌اند.
+- **شناسه‌های کلیدهای میانبر:** برای تطابق با کلیدهای فیزیکی صفحه‌کلید حفظ شده‌اند.
+- **اسامی در تیتراژ سازندگان:** عناوین و نقش‌ها در `Core/Keyed/Credits.xml` به فارسی ترجمه شده‌اند و نام سازندگان و مترجمان به شکل اصلی باقی می‌ماند.
+- **مرجع انگلیسی (`src/english/`):** فایل‌های زبان اصلی انگلیسی برای مقایسه تغییرات نسخه‌های جدید و ابزارهای ترجمه در این پوشه نگهداری می‌شوند.
 
 ---
 

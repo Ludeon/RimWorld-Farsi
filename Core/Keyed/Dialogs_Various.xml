@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Confirm -->
@@ -34,21 +34,21 @@
   <!-- EN: RimWorld has been updated from version {0} to version {1}. -->
   <GameUpdatedToNewVersionInitial>RimWorld از نسخه {0} به نسخه {1} به‌روزرسانی شده است.</GameUpdatedToNewVersionInitial>
   <!-- EN: This may cause saved games and mods from the old version to stop working. -->
-  <GameUpdatedToNewVersionSavesIncompatible>این ممکن است باعث شود بازی‌های ذخیره شده و مودها از نسخه قدیمی کار نکنند.</GameUpdatedToNewVersionSavesIncompatible>
+  <GameUpdatedToNewVersionSavesIncompatible>این ممکن است باعث شود بازی‌های ذخیره‌شده و ماد‌های نسخه قدیمی از کار بیفتند.</GameUpdatedToNewVersionSavesIncompatible>
   <!-- EN: Saved games from the old version should be compatible, however some mods may stop working. -->
-  <GameUpdatedToNewVersionSavesCompatible>بازی‌های ذخیره شده از نسخه قدیمی باید سازگار باشند، با این حال برخی از مودها ممکن است کار نکنند.</GameUpdatedToNewVersionSavesCompatible>
+  <GameUpdatedToNewVersionSavesCompatible>بازی‌های ذخیره‌شده نسخه قدیمی باید سازگار باشند، با این حال ممکن است برخی ماد‌ها از کار بیفتند.</GameUpdatedToNewVersionSavesCompatible>
   <!-- EN: Since this is a DRM-free copy, you can install the game twice in two different folders, to be able to play both old and new versions. -->
   <GameUpdatedToNewVersionNonSteam>از آنجایی که این یک نسخه بدون DRM است، می‌توانید بازی را دو بار در دو پوشه مختلف نصب کنید تا بتوانید هم نسخه‌های قدیمی و هم نسخه‌های جدید را بازی کنید.</GameUpdatedToNewVersionNonSteam>
   <!-- EN: If you wish to continue with the old version, you can opt in using Steam's "Betas" feature.\n\n  1. In the Steam library, right-click RimWorld.\n  2. Click Properties.\n  3. Click the Betas tab.\n  4. Select the version you want from the drop-down menu. -->
-  <GameUpdatedToNewVersionSteam>اگر می‌خواهید با نسخه قدیمی ادامه دهید، می‌توانید با استفاده از ویژگی "Betas" استیم این کار را انجام دهید.\n\n  1. در کتابخانه استیم، روی RimWorld کلیک راست کنید.\n  2. روی Properties کلیک کنید.\n  3. روی تب Betas کلیک کنید.\n  4. نسخه مورد نظر خود را از منوی کشویی انتخاب کنید.</GameUpdatedToNewVersionSteam>
+  <GameUpdatedToNewVersionSteam>اگر می‌خواهید با نسخه قدیمی ادامه دهید، می‌توانید از ویژگی «Betas» در Steam استفاده کنید.\n\n  1. در کتابخانه Steam، روی RimWorld کلیک راست کنید.\n  2. روی Properties کلیک کنید.\n  3. به زبانه Betas بروید.\n  4. نسخه مورد نظر خود را از فهرست کشویی انتخاب کنید.</GameUpdatedToNewVersionSteam>
   <!-- EN: If you wish to continue with the old version, you can opt in using Steam's "Betas" feature. -->
-  <GameUpdatedToNewVersionSteamController>اگر می‌خواهید با نسخه قدیمی ادامه دهید، می‌توانید با استفاده از ویژگی "Betas" استیم این کار را انجام دهید.</GameUpdatedToNewVersionSteamController>
+  <GameUpdatedToNewVersionSteamController>اگر می‌خواهید با نسخه قدیمی ادامه دهید، می‌توانید از ویژگی «Betas» در Steam استفاده کنید.</GameUpdatedToNewVersionSteamController>
   
   <!-- Recovered from errors caused by mods -->
   <!-- EN: Recovered from incompatible or corrupted mods errors -->
-  <RecoveredFromErrorsDialogTitle>بازیابی از خطاهای مودهای ناسازگار یا خراب</RecoveredFromErrorsDialogTitle>
+  <RecoveredFromErrorsDialogTitle>بازیابی از خطاهای ماد‌های ناسازگار یا خراب</RecoveredFromErrorsDialogTitle>
   <!-- EN: It seems that some of the active mods were causing errors.\n\nThey were incompatible with each other, designed for a different version of RimWorld, or corrupted.\n\nAll mods have been disabled and can be activated again in the mods dialog. -->
-  <RecoveredFromErrorsText>به نظر می‌رسد برخی از مودهای فعال باعث خطا شده‌اند.\n\nآنها با یکدیگر ناسازگار بودند، برای نسخه دیگری از RimWorld طراحی شده بودند یا خراب بودند.\n\nتمام مودها غیرفعال شده‌اند و می‌توانند دوباره در پنجره مودها فعال شوند.</RecoveredFromErrorsText>
+  <RecoveredFromErrorsText>به نظر می‌رسد برخی از ماد‌های فعال باعث بروز خطا شده‌اند.\n\nاین ماد‌ها با یکدیگر ناسازگار بوده‌اند، برای نسخه دیگری از RimWorld ساخته شده‌اند، یا خراب هستند.\n\nهمه ماد‌ها غیرفعال شده‌اند و می‌توانید دوباره در پنجره ماد‌ها آن‌ها را فعال کنید.</RecoveredFromErrorsText>
   
   <!-- Errors during loading -->
   <!-- EN: Error while loading assets -->
@@ -56,7 +56,7 @@
   <!-- EN: An error occurred while loading game assets. See error log for more information. -->
   <ErrorWhileLoadingAssets>هنگام بارگیری دارایی‌های بازی خطایی رخ داد. برای اطلاعات بیشتر به گزارش خطا مراجعه کنید.</ErrorWhileLoadingAssets>
   <!-- EN: The game is currently running with custom mods - they may or may not cause these problems. -->
-  <ErrorWhileLoadingAssets_ModsInfo>بازی در حال حاضر با مودهای سفارشی اجرا می‌شود - ممکن است این مشکلات را ایجاد کنند یا نکنند.</ErrorWhileLoadingAssets_ModsInfo>
+  <ErrorWhileLoadingAssets_ModsInfo>بازی در حال حاضر با ماد‌های سفارشی اجرا می‌شود؛ ممکن است عامل این مشکلات همین ماد‌ها باشند یا نباشند.</ErrorWhileLoadingAssets_ModsInfo>
   <!-- EN: Error while generating a map -->
   <ErrorWhileGeneratingMapTitle>خطا هنگام تولید نقشه</ErrorWhileGeneratingMapTitle>
   <!-- EN: An error occurred while generating a new map. See error log for more information. -->
@@ -68,15 +68,15 @@
   
   <!-- Unloaded mod with an assembly -->
   <!-- EN: The mod list has changed. The game will now restart automatically. -->
-  <ModsChanged>لیست مودها تغییر کرده است. بازی اکنون به طور خودکار راه‌اندازی مجدد خواهد شد.</ModsChanged>
+  <ModsChanged>فهرست ماد‌ها تغییر کرده است. بازی اکنون به‌طور خودکار راه‌اندازی مجدد می‌شود.</ModsChanged>
   <!-- EN: Something went wrong while restarting the game. The game can't fully unload modified code from deactivated mods, so code from deactivated mods may still be active.\n\nIt's recommended that you quit and restart the game now to load all mods cleanly. -->
-  <FailedToRestart>هنگام راه‌اندازی مجدد بازی مشکلی پیش آمد. بازی نمی‌تواند کد اصلاح شده از مودهای غیرفعال شده را به طور کامل تخلیه کند، بنابراین کد از مودهای غیرفعال شده ممکن است همچنان فعال باشد.\n\nتوصیه می‌شود اکنون بازی را ترک کرده و دوباره راه‌اندازی کنید تا همه مودها به طور تمیز بارگیری شوند.</FailedToRestart>
+  <FailedToRestart>هنگام راه‌اندازی مجدد بازی مشکلی پیش آمد. بازی نمی‌تواند کدهای تغییریافته ماد‌های غیرفعال‌شده را به‌طور کامل تخلیه کند؛ بنابراین ممکن است کد برخی از ماد‌های غیرفعال همچنان فعال مانده باشد.\n\nتوصیه می‌شود اکنون بازی را ببندید و دوباره راه‌اندازی کنید تا همه ماد‌ها به‌درستی بارگذاری شوند.</FailedToRestart>
   <!-- EN: Restarting -->
-  <Restarting>راه اندازی مجدد</Restarting>
+  <Restarting>در حال راه‌اندازی مجدد</Restarting>
   
   <!-- Missing Steam -->
   <!-- EN: Could not initialize Steam API. Possible causes:\n\n-Steam is not running.\n-Launched from outside Steam without steam_appid.txt in place.\n-Running with different privileges than Steam client (e.g. "as administrator").\n\nIn most cases, rebooting your computer will fix this problem.\n\nYou can play anyway, but no Steam stats will be recorded and Steam features won't be available. -->
-  <SteamClientMissing>API استیم قابل راه‌اندازی نبود. دلایل احتمالی:\n\n-استیم در حال اجرا نیست.\n-از خارج از استیم بدون فایل steam_appid.txt در محل اجرا شده است.\n-با امتیازات متفاوتی نسبت به کلاینت استیم اجرا می‌شود (مثلاً "به عنوان مدیر").\n\nدر بیشتر موارد، راه‌اندازی مجدد کامپیوتر شما این مشکل را حل خواهد کرد.\n\nمی‌توانید به هر حال بازی کنید، اما آمار استیم ثبت نخواهد شد و ویژگی‌های استیم در دسترس نخواهند بود.</SteamClientMissing>
+  <SteamClientMissing>امکان راه‌اندازی Steam API وجود نداشت. دلایل احتمالی:\n\n- Steam در حال اجرا نیست.\n- بازی از خارج Steam و بدون وجود فایل steam_appid.txt اجرا شده است.\n- بازی با سطح دسترسی متفاوتی نسبت به کلاینت Steam اجرا می‌شود (مثلاً «به عنوان مدیر»).\n\nدر بیشتر موارد، راه‌اندازی مجدد رایانه این مشکل را برطرف می‌کند.\n\nبه هر حال می‌توانید بازی کنید، اما آمار Steam ثبت نخواهد شد و ویژگی‌های Steam در دسترس نخواهند بود.</SteamClientMissing>
   
   <!-- Long events -->
   <!-- EN: Initializing interface -->
@@ -84,7 +84,7 @@
   <!-- EN: Unloading unused assets -->
   <UnloadingUnusedAssets>در حال تخلیه دارایی‌های استفاده نشده</UnloadingUnusedAssets>
   <!-- EN: Loading all active mods -->
-  <LoadingAllActiveMods>در حال بارگیری تمام مودهای فعال</LoadingAllActiveMods>
+  <LoadingAllActiveMods>در حال بارگذاری همه ماد‌های فعال</LoadingAllActiveMods>
   <!-- EN: Loading defs -->
   <LoadingDefs>در حال بارگیری تعاریف</LoadingDefs>
   <!-- EN: Loading assets -->
@@ -100,7 +100,7 @@
   <!-- EN: Spawning things -->
   <SpawningAllThings>در حال تولید اشیاء</SpawningAllThings>
   <!-- EN: Spawning colonists -->
-  <SpawningColonists>در حال تولید مهاجران</SpawningColonists>
+  <SpawningColonists>در حال ایجاد استعمارگران</SpawningColonists>
   
   <!-- Save/load -->
   <!-- EN: Save -->
@@ -136,9 +136,9 @@
   <!-- EN: Load anyway -->
   <LoadAnyway>به هر حال بارگیری کن</LoadAnyway>
   <!-- EN: Load mod list from save -->
-  <ChangeLoadedMods>بارگیری لیست مودها از ذخیره</ChangeLoadedMods>
+  <ChangeLoadedMods>بارگذاری فهرست ماد‌ها از فایل ذخیره</ChangeLoadedMods>
   <!-- EN: Some mods are unavailable, and need to be installed -->
-  <MissingMods>برخی از مودها در دسترس نیستند و باید نصب شوند</MissingMods>
+  <MissingMods>برخی از ماد‌ها در دسترس نیستند و باید نصب شوند</MissingMods>
   <!-- EN: Official content -->
   <OfficialContent>محتوای رسمی</OfficialContent>
   <!-- EN: Active -->
@@ -216,13 +216,13 @@
   <!-- EN: This file was saved with game version {0}\nWe are running game version {1}\n\nLoading this file may cause bugs and crashes. -->
   <FileIncompatibleWarning>این فایل با نسخه {0} بازی ذخیره شده است.\nما در حال اجرای نسخه {1} بازی هستیم.\n\nبارگیری این فایل ممکن است باعث باگ و کرش شود.</FileIncompatibleWarning>
   <!-- EN: Mods mismatch -->
-  <ModsMismatchWarningTitle>عدم تطابق مودها</ModsMismatchWarningTitle>
+  <ModsMismatchWarningTitle>عدم تطابق ماد‌ها</ModsMismatchWarningTitle>
   <!-- EN: This file was saved with a different set of mods active than those we are currently running. This may or may not cause problems, depending on exactly what these mods do. -->
-  <ModsMismatchWarningText>این فایل با مجموعه‌ای متفاوت از مودهای فعال نسبت به آنچه در حال حاضر اجرا می‌کنیم ذخیره شده است. این ممکن است باعث مشکل شود یا نشود، بسته به اینکه این مودها دقیقاً چه کاری انجام می‌دهند.</ModsMismatchWarningText>
+  <ModsMismatchWarningText>این فایل با مجموعه‌ای متفاوت از ماد‌های فعال نسبت به ماد‌های فعلی ذخیره شده است. بسته به عملکرد دقیق این ماد‌ها، ممکن است باعث بروز مشکل شود یا نشود.</ModsMismatchWarningText>
   <!-- EN: No mods have been added or removed, but the order of your mod list has changed. -->
-  <ModsMismatchOrderChanged>هیچ مودی اضافه یا حذف نشده است، اما ترتیب لیست مودهای شما تغییر کرده است.</ModsMismatchOrderChanged>
+  <ModsMismatchOrderChanged>هیچ مادی اضافه یا حذف نشده است، اما ترتیب فهرست ماد‌های شما تغییر کرده است.</ModsMismatchOrderChanged>
   <!-- EN: Are you sure you want to load the mod list from this save file? -->
-  <ConfirmLoadSaveList>آیا مطمئن هستید که می‌خواهید لیست مودها را از این فایل ذخیره بارگیری کنید؟</ConfirmLoadSaveList>
+  <ConfirmLoadSaveList>آیا مطمئن هستید که می‌خواهید فهرست ماد‌ها را از این فایل ذخیره بارگذاری کنید؟</ConfirmLoadSaveList>
 
   <!-- Resolution change dialog -->
   <!-- EN: You've changed your screen settings. Do the new ones work okay?\n\nAuto-reverting in {0}... -->
@@ -238,7 +238,7 @@
 
   <!-- Confirm reset learning helper -->
   <!-- EN: Are you sure you want to reset the learning helper?\n\nAll records of which concepts have been learned will be erased and the system will teach everything from scratch. -->
-  <ConfirmResetLearningHelper>آیا مطمئن هستید که می‌خواهید کمک‌کننده یادگیری را بازنشانی کنید؟\n\nتمام سوابق مفاهیم یاد گرفته شده پاک خواهند شد و سیستم همه چیز را از ابتدا آموزش خواهد داد.</ConfirmResetLearningHelper>
+  <ConfirmResetLearningHelper>آیا مطمئن هستید که می‌خواهید راهنمای آموزشی را بازنشانی کنید؟\n\nتمام سوابق مفاهیم آموخته‌شده پاک خواهند شد و سیستم همه چیز را از ابتدا آموزش خواهد داد.</ConfirmResetLearningHelper>
 
   <!-- Backstory translation restart dialog -->
   <!-- EN: Backstories are now implemented as a def and all legacy backstory translations have been imported into def translations. The file {0} has been imported and moved to {1}. It can now be deleted.\n\nRestart the game for changes to take effect. -->
@@ -248,9 +248,9 @@
   <!-- EN: Must include exactly {SUMMARY} -->
   <SelectedCharactersMustInclude>باید دقیقاً شامل {SUMMARY} باشد</SelectedCharactersMustInclude>
   <!-- EN: All colonists must be {0} -->
-  <SelectedCharactersMustBeOfAllowedDevelopmentalStages>تمام مهاجران باید {0} باشند</SelectedCharactersMustBeOfAllowedDevelopmentalStages>
+  <SelectedCharactersMustBeOfAllowedDevelopmentalStages>همه استعمارگران باید {0} باشند</SelectedCharactersMustBeOfAllowedDevelopmentalStages>
   <!-- EN: At least one colonist must be capable of {0} -->
-  <SelectedCharacterMustBeCapableOf>حداقل یک مهاجر باید قادر به {0} باشد</SelectedCharacterMustBeCapableOf>
+  <SelectedCharacterMustBeCapableOf>حداقل یک استعمارگر باید توانایی {0} را داشته باشد</SelectedCharacterMustBeCapableOf>
 
   <!-- Advanced game start options -->
   <!-- EN: Warning: You will be landing in winter. It may be hard or nearly impossible to survive. If you are not intending to face an extreme challenge, choose a different season. -->
@@ -937,7 +937,7 @@
   <!-- EN: Allow uploading gameplay data -->
   <HistoryUploadYes>اجازه آپلود داده‌های گیم‌پلی</HistoryUploadYes>
   <!-- EN: Do not allow uploading gameplay data -->
-  <HistoryUploadNo>اجازه آپلود داده‌های گیم‌پلی را ندهید</HistoryUploadNo>
+  <HistoryUploadNo>عدم اجازه آپلود داده‌های گیم‌پلی</HistoryUploadNo>
   <!-- EN: Upload only this time -->
   <HistoryUploadYesOnce>فقط این بار آپلود کن</HistoryUploadYesOnce>
   <!-- EN: Do not upload this time, ask me later -->
@@ -1163,7 +1163,7 @@
   
   <!-- Cleanup translation files -->
   <!-- EN: Are you sure you want to cleanup all translation files for language {0}?\n\nThis will:\n  - Add placeholders for missing keyed translations, def-injected translations, and backstories\n  - Add or update comments containing the original, untranslated text\n  - Move all keyed and def-injected translations to the appropriate XML files\n  - Apply automatic formatting to all XML files\n  - Update back-compatible def names\n  - Remove all existing XML comments (except in full-list injections)\n\nNon-XML files will not be removed or modified.\n\nRemember to restart the game after modifying the language files before running this tool in order to reload all data.\n\nMake sure to back up all translation files before using this tool. -->
-  <ConfirmCleanupTranslationFiles>آیا مطمئن هستید که می‌خواهید همه فایل‌های ترجمه را برای زبان {0} پاک کنید؟\n\nبا این کار:\n - نگه‌دارنده‌هایی برای ترجمه‌های کلیدی از دست رفته، ترجمه‌های تزریق‌شده و داستان‌های پس‌زمینه اضافه می‌شود\n - نظرات حاوی متن اصلی و ترجمه‌نشده اضافه یا به‌روزرسانی می‌شوند\n - همه ترجمه‌های کلیددار و تزریق‌شده به صورت مستقیم به همه فایل‌های XML با فرمت مناسب XML-up منتقل می‌شوند. نام‌های باز سازگار\n - تمام نظرات XML موجود را حذف کنید (به جز در تزریق‌های فهرست کامل)\n\nفایل‌های غیر XML حذف یا اصلاح نخواهند شد.\n\nبه یاد داشته باشید که بازی را پس از اصلاح فایل‌های زبان، قبل از اجرای این ابزار مجدداً راه‌اندازی کنید تا همه داده‌ها دوباره بارگیری شوند.\n\nحتماً قبل از استفاده از این ابزار، از همه فایل‌های ترجمه نسخه پشتیبان تهیه کنید.</ConfirmCleanupTranslationFiles>
+  <ConfirmCleanupTranslationFiles>آیا مطمئن هستید که می‌خواهید تمام فایل‌های ترجمه برای زبان {0} را پاک‌سازی کنید؟\n\nاین کار:\n  - برای ترجمه‌های کلیددار، تزریق‌تعاریف (Def-injected) و پیشینه‌های جاافتاده، جای‌نگهدار اضافه می‌کند\n  - توضیحات حاوی متن اصلی و ترجمه‌نشده را اضافه یا به‌روزرسانی می‌کند\n  - تمام ترجمه‌های کلیددار و تزریق‌تعاریف را به فایل‌های XML مناسب منتقل می‌کند\n  - قالب‌بندی خودکار را روی تمام فایل‌های XML اعمال می‌کند\n  - نام تعاریف (Def) سازگار با نسخه‌های قبل را به‌روزرسانی می‌کند\n  - تمام توضیحات XML موجود را حذف می‌کند (به‌جز در تزریق‌های فهرست کامل)\n\nفایل‌های غیر XML حذف یا تغییر داده نخواهند شد.\n\nفراموش نکنید که پس از ویرایش فایل‌های زبان، پیش از اجرای این ابزار بازی را دوباره راه‌اندازی کنید تا تمام داده‌ها بازخوانی شوند.\n\nحتماً پیش از استفاده از این ابزار، از تمام فایل‌های ترجمه نسخه پشتیبان تهیه کنید.</ConfirmCleanupTranslationFiles>
   <!-- EN: Yes, I have a backup -->
   <ConfirmCleanupTranslationFiles_Confirm>بله، من یک نسخه پشتیبان دارم</ConfirmCleanupTranslationFiles_Confirm>
 

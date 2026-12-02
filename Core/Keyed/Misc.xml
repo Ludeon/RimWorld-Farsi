@@ -1,29 +1,29 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Autosaving -->
   <Autosaving>ذخیره خودکار</Autosaving>
   <!-- EN: The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart.\n\nSome time later, you land on this unknown rimworld.\n\nAs pieces of the shredded starship fall around you, you start making plans to survive. -->
-  <GameStartDialog>شما سه نفر در تابوت‌های کریپتوسلیپ خود با صدای آژیر و پاره شدن فلز بیدار می‌شوید. به سختی قبل از پاره شدن کشتی به کپسول‌های فرار می‌رسید.\n\nمدتی بعد، در این ریم‌ورلد ناشناخته فرود می‌آیید.\n\nدر حالی که قطعات کشتی ستاره‌ای پاره شده در اطراف شما سقوط می‌کنند، شروع به برنامه‌ریزی برای بقا می‌کنید.</GameStartDialog>
+  <GameStartDialog>شما سه نفر با صدای آژیر و پاره شدن فلز، در تابوت‌های کریپتوخواب خود بیدار می‌شوید. پیش از متلاشی شدن سفینه، به‌سختی خود را به کپسول‌های فرار می‌رسانید.\n\nمدتی بعد، در این دنیای حاشیه‌ای ناشناخته فرود می‌آیید.\n\nدر حالی که قطعات متلاشی‌شده سفینه در اطراف شما سقوط می‌کنند، برنامه‌ریزی برای بقا را آغاز می‌کنید.</GameStartDialog>
   <!-- EN: Colony -->
-  <Colony>کلونی</Colony>
+  <Colony>مستعمره</Colony>
   <!-- EN: You can only change language from the options screen on the main menu. -->
   <ChangeLanguageFromMainMenu>فقط می‌توانید زبان را از صفحه گزینه‌ها در منوی اصلی تغییر دهید.</ChangeLanguageFromMainMenu>
   <!-- EN: and -->
   <AndLower>و</AndLower>
   <!-- EN: disabled -->
-  <DisabledLower>غیرفعال شد</DisabledLower>
+  <DisabledLower>غیرفعال</DisabledLower>
 
   <!-- EN: Version {0} -->
   <VersionIndicator>نسخه {0}</VersionIndicator>
   <!-- EN: Game version -->
   <GameVersionIndicator>نسخه بازی</GameVersionIndicator>
   <!-- EN: development build -->
-  <DevelopmentBuildLower>ساخت توسعه</DevelopmentBuildLower>
+  <DevelopmentBuildLower>نسخه آزمایشی</DevelopmentBuildLower>
   <!-- EN: Compiled {0} -->
   <CompiledOn>کامپایل شده در {0}</CompiledOn>
   <!-- EN: Logged into Steam as {0} -->
-  <LoggedIntoSteamAs>وارد شده به استیم به عنوان {0}</LoggedIntoSteamAs>
+  <LoggedIntoSteamAs>واردشده به Steam با نام {0}</LoggedIntoSteamAs>
   
   <!-- ToCommaList() -->
   <!-- EN: {0} and {1} -->
@@ -212,6 +212,6 @@
   
   <!-- Legal status -->
   <!-- EN: colonist -->
-  <Colonist>مهاجر</Colonist>
+  <Colonist>استعمارگر</Colonist>
 
 </LanguageData>
