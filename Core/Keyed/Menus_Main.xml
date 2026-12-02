@@ -336,6 +336,24 @@
   <Incompatible>ناسازگار</Incompatible>
   <!-- EN: Tag as translation -->
   <TagAsTranslation>برچسب‌گذاری به عنوان ترجمه</TagAsTranslation>
+  <!-- EN: Build asset pack -->
+  <UploadBuildAssetPack>TODO</UploadBuildAssetPack>
+  <!-- EN: Packs textures and sounds into an asset pack in each load folder before uploading, to improve download and load times. Untick this to upload the mod folder as it is. -->
+  <UploadBuildAssetPackTip>TODO</UploadBuildAssetPackTip>
+  <!-- EN: Don't upload source textures -->
+  <UploadSkipSourceTextures>TODO</UploadSkipSourceTextures>
+  <!-- EN: Skips uploading the original image and sound files that were included in asset packs. Leave this unticked if you need compatibility with RimWorld 1.6 or earlier. -->
+  <UploadSkipSourceTexturesTip>TODO</UploadSkipSourceTexturesTip>
+  <!-- EN: Baking asset packs -->
+  <BakingModAssetPacks>TODO</BakingModAssetPacks>
+  <!-- EN: Baking asset packs for {0} -->
+  <BakingModAssetPacksFor>TODO</BakingModAssetPacksFor>
+  <!-- EN: Baking the asset packs for {0} failed, the mod was not uploaded: -->
+  <ModAssetPackBakeFailed>TODO</ModAssetPackBakeFailed>
+  <!-- EN: Preparing upload -->
+  <PreparingWorkshopUpload>TODO</PreparingWorkshopUpload>
+  <!-- EN: Preparing {0} for upload failed, the mod was not uploaded: -->
+  <WorkshopUploadStagingFailed>TODO</WorkshopUploadStagingFailed>
   <!-- EN: Too many (max {0}):  -->
   <TooMany>بیش از حد (حداکثر {0}): </TooMany>
   <!-- EN: Can be updated on Workshop, since you are the author. -->

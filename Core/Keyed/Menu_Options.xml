@@ -52,6 +52,10 @@
   <HatsShownOnlyOnMap>پنهان کردن کلاه‌ها در رابط کاربری</HatsShownOnlyOnMap>
   <!-- EN: UI scale -->
   <UIScale>مقیاس رابط کاربری</UIScale>
+  <!-- EN: Respect system display scaling -->
+  <RespectSystemScaling>TODO</RespectSystemScaling>
+  <!-- EN: When enabled, the UI scale is multiplied by the operating system's display scaling. Disable to apply the UI scale as-is. -->
+  <RespectSystemScaling_Tooltip>TODO</RespectSystemScaling_Tooltip>
   <!-- EN: Keyboard configuration -->
   <KeyboardConfig>پیکربندی صفحه کلید</KeyboardConfig>
   <!-- EN: Controller configuration -->
@@ -138,6 +142,8 @@
   <TextureCompression>فشرده سازی بافت</TextureCompression>
   <!-- EN: Turning off texture compression will use much more video memory, but makes textures look slightly better in detailed areas. Only turn this off if you know you have lots of extra video memory.\n\nNote that using certain mods will often consume much more video memory, so you may need to turn this on if you add certain mods. -->
   <TextureCompression_Tooltip>خاموش کردن فشرده‌سازی بافت، حافظه ویدیویی بسیار بیشتری مصرف می‌کند، اما باعث می‌شود بافت‌ها در مناطق با جزئیات کمی بهتر به نظر برسند. فقط در صورتی این را خاموش کنید که بدانید حافظه ویدیویی اضافی زیادی دارید.\n\nتوجه داشته باشید که استفاده از حالت‌های خاص معمولاً حافظه ویدیویی بسیار بیشتری مصرف می‌کند، بنابراین اگر حالت‌های خاصی را اضافه کنید، ممکن است لازم باشد آن را روشن کنید.</TextureCompression_Tooltip>
+  <!-- EN: Texture compression in the Waylith engine is higher quality and always enabled. -->
+  <TextureCompressionAlwaysOn_Tooltip>TODO</TextureCompressionAlwaysOn_Tooltip>
   <!-- EN: Smooth camera jumps -->
   <SmoothCameraJumps>پرش های روان دوربین</SmoothCameraJumps>
   <!-- EN: When enabled, the camera will quickly pan when focusing on a new location. When disabled, the camera will jump instantly. -->
@@ -154,6 +160,24 @@
   <Fullscreen>تمام صفحه</Fullscreen>
   <!-- EN: Borderless fullscreen -->
   <BorderlessFullscreen>تمام صفحه بدون حاشیه</BorderlessFullscreen>
+  <!-- EN: Display mode -->
+  <DisplayMode>TODO</DisplayMode>
+  <!-- EN: Windowed -->
+  <DisplayMode_Windowed>TODO</DisplayMode_Windowed>
+  <!-- EN: Exclusive fullscreen -->
+  <DisplayMode_ExclusiveFullscreen>TODO</DisplayMode_ExclusiveFullscreen>
+  <!-- EN: Monitor -->
+  <Monitor>TODO</Monitor>
+  <!-- EN: Automatic -->
+  <Monitor_Automatic>TODO</Monitor_Automatic>
+  <!-- EN: Graphics card -->
+  <Gpu>TODO</Gpu>
+  <!-- EN: Automatic -->
+  <Gpu_Automatic>TODO</Gpu_Automatic>
+  <!-- EN: {0} (in use) -->
+  <Gpu_InUse>TODO</Gpu_InUse>
+  <!-- EN: Changing the graphics card requires a restart. Unsaved progress will be lost.\n\nRestart now? -->
+  <GpuChangedRestart>TODO</GpuChangedRestart>
   <!-- EN: To run RimWorld in borderless fullscreen mode:\n\n1) Open Steam\n2) Go to the "Library" tab at the top\n3) Find RimWorld on the list and right-click it\n4) Choose "Properties..."\n5) Add "-popupwindow" without quotes to "Launch options" in the "General" tab\n6) Restart game\n7) If done correctly, you won't see this window\n\nHint: Use Windows Key + Shift + Left/Right to move the window between your monitors. -->
   <BorderlessFullscreenInstructions>برای اجرای RimWorld در حالت تمام صفحه بدون حاشیه:\n\n1) Steam را باز کنید\n2) به برگه "Library" در بالا بروید\n3) RimWorld را در لیست پیدا کنید و روی آن کلیک راست کنید\n4) "Properties..." را انتخاب کنید\n5) "-popupwindow" را بدون نقل قول به "Launch options" در تب "راه اندازی\n) ift. اگر به درستی انجام شود، این پنجره را نخواهید دید\n\nنکته: از Windows Key + Shift + Left/Right برای جابجایی پنجره بین نمایشگرهای خود استفاده کنید.</BorderlessFullscreenInstructions>
 
