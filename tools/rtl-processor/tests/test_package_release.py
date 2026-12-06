@@ -38,16 +38,23 @@ def _create_fake_repo(root: Path) -> None:
         en_strings.mkdir(parents=True)
         (en_strings / "Nouns.txt").write_text("apple\n", encoding="utf-8")
 
-    # Compiled RTL mod fixture
+    # Compiled RTL mod fixture (1.7 Waylith native + managed)
     mod_dir = root / "mods" / "RTL_Persian_Support"
     (mod_dir / "Assemblies").mkdir(parents=True)
+    (mod_dir / "Native" / "linux-x64").mkdir(parents=True)
+    (mod_dir / "Native" / "win-x64").mkdir(parents=True)
     (mod_dir / "About").mkdir(parents=True)
     (mod_dir / "Source").mkdir(parents=True)
+    (mod_dir / "Stubs").mkdir(parents=True)
+    (mod_dir / "Tests").mkdir(parents=True)
     (mod_dir / "Assemblies" / "RTL_Persian_Support.dll").write_bytes(b"DLL")
     (mod_dir / "Assemblies" / "0Harmony.dll").write_bytes(b"HARMONY")
+    (mod_dir / "Native" / "linux-x64" / "librtl_shaper.so").write_bytes(b"SO")
+    (mod_dir / "Native" / "win-x64" / "rtl_shaper.dll").write_bytes(b"NATDLL")
     (mod_dir / "Vazirmatn.ttf").write_bytes(b"TTF1")
-    (mod_dir / "IranianSans.ttf").write_bytes(b"TTF2")
     (mod_dir / "Source" / "RTL_Support.cs").write_text("// src", encoding="utf-8")
+    (mod_dir / "Stubs" / "WaylithCiStubs.cs").write_text("// stub", encoding="utf-8")
+    (mod_dir / "Tests" / "Tests.cs").write_text("// test", encoding="utf-8")
     (mod_dir / "About" / "About.xml").write_text(
         "<ModMetaData>\n"
         "    <name>Persian RTL Support</name>\n"
@@ -129,7 +136,11 @@ def test_package_all_releases_structure_and_permissions(tmp_path: Path) -> None:
         assert "Core/Core/Keyed/Menus.xml" not in names
         assert "mods/RTL_Persian_Support/Vazirmatn.ttf" in names
         assert "mods/RTL_Persian_Support/Assemblies/RTL_Persian_Support.dll" in names
+        assert "mods/RTL_Persian_Support/Native/linux-x64/librtl_shaper.so" in names
+        assert "mods/RTL_Persian_Support/Native/win-x64/rtl_shaper.dll" in names
         assert "mods/RTL_Persian_Support/Source/RTL_Support.cs" not in names
+        assert "mods/RTL_Persian_Support/Stubs/WaylithCiStubs.cs" not in names
+        assert "mods/RTL_Persian_Support/Tests/Tests.cs" not in names
         about_text = zf.read("mods/RTL_Persian_Support/About/About.xml").decode("utf-8")
         assert "<modDependencies>" not in about_text
         assert "<loadAfter>" in about_text

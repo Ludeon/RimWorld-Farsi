@@ -25,12 +25,13 @@ from pathlib import Path
 
 MODULES = ("Core", "Royalty", "Ideology", "Biotech", "Anomaly", "Odyssey")
 SUPPORTED_OS = ("windows", "linux")
-MOD_SKIP_NAMES = {"Source", "bin", "obj", ".vs"}
+MOD_SKIP_NAMES = {"Source", "Stubs", "Tests", "bin", "obj", ".vs"}
 MOD_REQUIRED_ASSETS = (
     Path("Assemblies") / "RTL_Persian_Support.dll",
     Path("Assemblies") / "0Harmony.dll",
+    Path("Native") / "linux-x64" / "librtl_shaper.so",
+    Path("Native") / "win-x64" / "rtl_shaper.dll",
     Path("Vazirmatn.ttf"),
-    Path("IranianSans.ttf"),
     Path("About") / "About.xml",
 )
 MOD_DEPENDENCIES_BLOCK_RE = re.compile(

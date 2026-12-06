@@ -2,7 +2,7 @@ name: Persian Translation CI/CD
 
 on:
   push:
-    branches: [master, beta]
+    branches: [rimworld-1.7, master]
     paths:
       - 'tools/**'
       - 'src/english/**'
@@ -20,7 +20,7 @@ on:
       - '.github/workflows/persianCorrectionPythonBeta.yml'
       - '.github/workflows/reusable-*.yml'
   pull_request:
-    branches: [master, beta]
+    branches: [rimworld-1.7, master]
     paths:
       - 'tools/**'
       - 'src/english/**'
@@ -267,7 +267,7 @@ jobs:
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: '10.0.x'
 
       - name: Build & test RTL_Persian_Support mod from C# source
         run: |
@@ -275,11 +275,12 @@ jobs:
           dotnet test mods/RTL_Persian_Support/Tests/RTL_Persian_Support.Tests.csproj -c Release
           test -f mods/RTL_Persian_Support/Assemblies/RTL_Persian_Support.dll || { echo "Missing RTL_Persian_Support.dll"; exit 1; }
           test -f mods/RTL_Persian_Support/Assemblies/0Harmony.dll || { echo "Missing 0Harmony.dll"; exit 1; }
+          test -f mods/RTL_Persian_Support/Native/linux-x64/librtl_shaper.so || { echo "Missing librtl_shaper.so"; exit 1; }
+          test -f mods/RTL_Persian_Support/Native/win-x64/rtl_shaper.dll || { echo "Missing rtl_shaper.dll"; exit 1; }
           test -f mods/RTL_Persian_Support/Vazirmatn.ttf || { echo "Missing Vazirmatn.ttf"; exit 1; }
-          test -f mods/RTL_Persian_Support/IranianSans.ttf || { echo "Missing IranianSans.ttf"; exit 1; }
           test -f mods/RTL_Persian_Support/About/About.xml || { echo "Missing About.xml"; exit 1; }
           bash -n install.sh
-          echo "✅ RTL Support mod compiled cleanly and installer assets verified"
+          echo "✅ RTL Support mod (RimWorld 1.7 Waylith) compiled cleanly and installer assets verified"
 
       - name: Determine release version tag
         id: version
@@ -288,7 +289,7 @@ jobs:
           INPUT_RELEASE_VERSION: ${{ github.event.inputs.release_version }}
         run: |
           IS_PRE="false"
-          if [ "${GITHUB_REF}" = "refs/heads/beta" ] || [ "${INPUT_IS_PRERELEASE}" = "true" ]; then
+          if [ "${GITHUB_REF}" = "refs/heads/beta" ] || [ "${GITHUB_REF}" = "refs/heads/rimworld-1.7" ] || [ "${INPUT_IS_PRERELEASE}" = "true" ]; then
             IS_PRE="true"
           fi
 
@@ -636,7 +637,7 @@ jobs:
           )
 
           body = textwrap.dedent("""\
-          **Compatibility:** RimWorld 1.6 (`Core`, `Royalty`, `Ideology`, `Biotech`, `Anomaly`, `Odyssey`)
+          **Compatibility:** RimWorld 1.7 (Waylith / .NET 10) (`Core`, `Royalty`, `Ideology`, `Biotech`, `Anomaly`, `Odyssey`)
 
           <div dir="rtl">
 
