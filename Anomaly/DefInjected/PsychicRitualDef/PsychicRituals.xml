@@ -9,7 +9,7 @@
   <BloodRain.outcomeDescription>با کیفیت فعلی آیین، باران خون برای {0} طول خواهد کشید.</BloodRain.outcomeDescription>
   
   <!-- EN: brainwipe -->
-  <Brainwipe.label>پاکسازی ذهن</Brainwipe.label>
+  <Brainwipe.label>پاک‌سازی ذهن</Brainwipe.label>
   <!-- EN: Erase a person's memories. Traumatic events will be forgotten. Prisoners will forget their allegiance and become easier to recruit, even if they were unwavering before. Inhumanized individuals will forget their connection to the void. Unfortunately, the disruptive effect of the ritual will induce a coma that could last a long time, especially if the ritual is of poor quality. -->
   <Brainwipe.description>پاک کردن خاطرات یک فرد. رویدادهای آسیب‌زا فراموش خواهند شد. زندانیان وفاداری خود را فراموش کرده و استخدام آن‌ها آسان‌تر می‌شود، حتی اگر قبلاً سرسخت بودند. افراد غیرانسانی شده ارتباط خود با خلأ را فراموش خواهند کرد. متأسفانه، اثر مخرب این آیین باعث کما می‌شود که ممکن است طولانی باشد، به خصوص اگر کیفیت آیین پایین باشد.</Brainwipe.description>
   <!-- EN: The target will be brainwiped.\n\nWith the current ritual quality, the target will also enter a coma for {0}. -->
@@ -30,14 +30,14 @@
   <ImbueDeathRefusal.outcomeDescription>هدف مقاومت در برابر مرگ را به دست خواهد آورد.\n\nبا کیفیت فعلی، تمام مهارت‌های هدف نیز به میزان {0} کاهش می‌یابد.</ImbueDeathRefusal.outcomeDescription>
   
   <!-- EN: neurosis pulse -->
-  <NeurosisPulse.label>پالس روان‌رنجوری</NeurosisPulse.label>
+  <NeurosisPulse.label>پالس عصبی</NeurosisPulse.label>
   <!-- EN: Emit an intense psychic pulse that makes any psychically sensitive individual in the region work faster but become more irritable. Those affected will feel less need for recreation but will be unhappier and more likely to have a mental break. This will replace the effect of other active pulses. -->
   <NeurosisPulse.description>انتشار یک پالس روانی شدید که باعث می‌شود هر فرد حساس به روان در منطقه سریع‌تر کار کند اما تحریک‌پذیرتر شود. افراد تحت تأثیر نیاز کمتری به تفریح خواهند داشت اما ناراضی‌تر بوده و احتمال بیشتری برای دچار شدن به فروپاشی روانی دارند. این اثر پالس‌های فعال دیگر را جایگزین خواهد کرد.</NeurosisPulse.description>
   <!-- EN: At the current ritual quality, the effect will last for {0}. -->
   <NeurosisPulse.outcomeDescription>با کیفیت فعلی آیین، این اثر برای {0} طول خواهد کشید.</NeurosisPulse.outcomeDescription>
   
   <!-- EN: philophagy -->
-  <Philophagy.label>تجربه‌خواری</Philophagy.label>
+  <Philophagy.label>دانش‌خواری</Philophagy.label>
   <!-- EN: Psychically draw experiences from the victim's mind and transfer them to the invoker, targeting the victim's highest skill. The target will suffer brain damage, causing them to fall into a coma for several days. -->
   <Philophagy.description>به صورت روانی تجربیات را از ذهن قربانی جذب کرده و به احضارکننده منتقل می‌کند، با هدف قرار دادن بالاترین مهارت قربانی. هدف دچار آسیب مغزی شده و برای چندین روز به کما می‌رود.</Philophagy.description>
   <!-- EN: With the current ritual quality, the invoker will steal {0} of the target's XP in their best skill.\n\nThe target will suffer brain damage and fall into a coma. -->
@@ -58,20 +58,20 @@
   <Psychophagy.outcomeDescription>با کیفیت فعلی آیین، احضارکننده حساسیت روانی خود را برای {0} افزایش خواهد داد.\n\nهدف دچار آسیب مغزی شده و به کما خواهد رفت.</Psychophagy.outcomeDescription>
   
   <!-- EN: skip abduction -->
-  <SkipAbduction.label>ربایش با پرش</SkipAbduction.label>
+  <SkipAbduction.label>ربایش پرشی</SkipAbduction.label>
   <!-- EN: Teleport a random hostile person to the ritual location and place them in a coma. -->
   <SkipAbduction.description>تله‌پورت کردن یک فرد متخاصم تصادفی به محل آیین و قرار دادن او در کما.</SkipAbduction.description>
   <!-- EN: They intend to use a psychic ritual to abduct a colonist via teleportation. -->
   <SkipAbduction.letterAIArrivedText>آن‌ها قصد دارند با استفاده از یک آیین روانی، یک مستعمره‌نشین را از طریق تله‌پورت بربایند.</SkipAbduction.letterAIArrivedText>
   <!-- EN: Skip abduction -->
-  <SkipAbduction.letterAICompleteLabel>ربایش با پرش</SkipAbduction.letterAICompleteLabel>
+  <SkipAbduction.letterAICompleteLabel>ربایش پرشی</SkipAbduction.letterAICompleteLabel>
   <!-- EN: {PAWN_nameDef} has been abducted by the cultists! -->
   <SkipAbduction.letterAICompleteText>{PAWN_nameDef} توسط فرقه‌گرایان ربوده شده است!</SkipAbduction.letterAICompleteText>
   <!-- EN: The target will be teleported to the invoker's location and fall into a coma. -->
   <SkipAbduction.outcomeDescription>هدف به محل احضارکننده تله‌پورت شده و به کما خواهد رفت.</SkipAbduction.outcomeDescription>
   
   <!-- EN: skip abduction -->
-  <SkipAbductionPlayer.label>ربایش با پرش</SkipAbductionPlayer.label>
+  <SkipAbductionPlayer.label>ربایش پرشی</SkipAbductionPlayer.label>
   <!-- EN: Abduct a random hostile person from anywhere in the world, prioritizing those nearby. The ritual induces a dark archotech to warp space, teleporting a distant person to the center of the ritual circle. The process causes the target to fall into a short coma. -->
   <SkipAbductionPlayer.description>ربودن یک فرد متخاصم تصادفی از هر کجای جهان، با اولویت دادن به افراد نزدیک. این آیین یک آرکوتک تاریک را القا می‌کند تا فضا را منحرف کرده و یک فرد دوردست را به مرکز دایره آیین تله‌پورت کند. این فرآیند باعث می‌شود هدف برای مدت کوتاهی به کما برود.</SkipAbductionPlayer.description>
   <!-- EN: At the current ritual quality, the target will remain in a coma for {0}. -->

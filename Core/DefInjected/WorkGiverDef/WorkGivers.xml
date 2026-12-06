@@ -23,11 +23,11 @@
   <ChatWithPrisoner.verb>گفت‌وگو کن</ChatWithPrisoner.verb>
   
   <!-- EN: clear snow -->
-  <CleanClearSnow.label>پاک‌سازی برف</CleanClearSnow.label>
+  <CleanClearSnow.label>پاک کردن برف</CleanClearSnow.label>
   <!-- EN: clearing snow -->
   <CleanClearSnow.gerund>در حال پاک‌سازی برف</CleanClearSnow.gerund>
   <!-- EN: clear snow -->
-  <CleanClearSnow.verb>پاک کن</CleanClearSnow.verb>
+  <CleanClearSnow.verb>پاک‌سازی</CleanClearSnow.verb>
   
   <!-- EN: clean filth -->
   <CleanFilth.label>کثیفی پاک</CleanFilth.label>
@@ -58,7 +58,7 @@
   <ConstructFinishFrames.verb>ساخت</ConstructFinishFrames.verb>
   
   <!-- EN: remove floors -->
-  <ConstructRemoveFloors.label>طبقات را بردارید</ConstructRemoveFloors.label>
+  <ConstructRemoveFloors.label>برداشتن کف</ConstructRemoveFloors.label>
   <!-- EN: removing floor -->
   <ConstructRemoveFloors.gerund>برداشتن کف</ConstructRemoveFloors.gerund>
   <!-- EN: remove floor -->
@@ -93,7 +93,7 @@
   <CookFillHopper.verb>پر کردن</CookFillHopper.verb>
   
   <!-- EN: deconstruct structures -->
-  <Deconstruct.label>ساختار شکنی</Deconstruct.label>
+  <Deconstruct.label>تخریب سازه‌ها</Deconstruct.label>
   <!-- EN: deconstructing -->
   <Deconstruct.gerund>ساختارشکنی</Deconstruct.gerund>
   <!-- EN: deconstruct -->
@@ -114,7 +114,7 @@
   <DeliverFoodToPrisoner.verb>تحویل غذا برای</DeliverFoodToPrisoner.verb>
   
   <!-- EN: deliver resources to blueprints -->
-  <DeliverResourcesToBlueprints.label>ارائه منابع به نقشه‌ها</DeliverResourcesToBlueprints.label>
+  <DeliverResourcesToBlueprints.label>ارسال منابع به نقشه‌ها</DeliverResourcesToBlueprints.label>
   <!-- EN: delivering to -->
   <DeliverResourcesToBlueprints.gerund>تحویل به</DeliverResourcesToBlueprints.gerund>
   <!-- EN: deliver to -->
@@ -135,7 +135,7 @@
   <DoBillsBrew.verb>دم کردن در</DoBillsBrew.verb>
   
   <!-- EN: butcher creatures -->
-  <DoBillsButcherFlesh.label>موجودات قصاب</DoBillsButcherFlesh.label>
+  <DoBillsButcherFlesh.label>ذبح موجودات</DoBillsButcherFlesh.label>
   <!-- EN: butchering at -->
   <DoBillsButcherFlesh.gerund>قصابی در</DoBillsButcherFlesh.gerund>
   <!-- EN: butcher at -->
@@ -156,7 +156,7 @@
   <DoBillsCookCampfire.verb>طبخ در</DoBillsCookCampfire.verb>
   
   <!-- EN: do cremation bills -->
-  <DoBillsCremate.label>انجام صورتحساب سوزاندن</DoBillsCremate.label>
+  <DoBillsCremate.label>انجام کارهای سوزاندن</DoBillsCremate.label>
   <!-- EN: cremating at -->
   <DoBillsCremate.gerund>سوزاندن در</DoBillsCremate.gerund>
   <!-- EN: cremate at -->
@@ -172,7 +172,7 @@
   <!-- EN: do bills at campfire -->
   <DoBillsHaulCampfire.label>صورت حساب را در آتش کمپ انجام دهید</DoBillsHaulCampfire.label>
   <!-- EN: working at -->
-  <DoBillsHaulCampfire.gerund>کار در</DoBillsHaulCampfire.gerund>
+  <DoBillsHaulCampfire.gerund>در حال کار</DoBillsHaulCampfire.gerund>
   <!-- EN: work at -->
   <DoBillsHaulCampfire.verb>کار در</DoBillsHaulCampfire.verb>
   
@@ -195,17 +195,17 @@
   <!-- EN: smithing at -->
   <DoBillsMakeWeapons.gerund>آهنگری در</DoBillsMakeWeapons.gerund>
   <!-- EN: smith at -->
-  <DoBillsMakeWeapons.verb>اسمیت در</DoBillsMakeWeapons.verb>
+  <DoBillsMakeWeapons.verb>آهنگری در</DoBillsMakeWeapons.verb>
   
   <!-- EN: operate on animals -->
-  <DoBillsMedicalAnimalOperation.label>روی حیوانات عمل کنند</DoBillsMedicalAnimalOperation.label>
+  <DoBillsMedicalAnimalOperation.label>عمل جراحی روی حیوانات</DoBillsMedicalAnimalOperation.label>
   <!-- EN: operating on -->
   <DoBillsMedicalAnimalOperation.gerund>عمل بر روی</DoBillsMedicalAnimalOperation.gerund>
   <!-- EN: operate on -->
   <DoBillsMedicalAnimalOperation.verb>عمل کنند</DoBillsMedicalAnimalOperation.verb>
   
   <!-- EN: operate on humanlikes -->
-  <DoBillsMedicalHumanOperation.label>روی افراد شبیه به انسان عمل کنید</DoBillsMedicalHumanOperation.label>
+  <DoBillsMedicalHumanOperation.label>عمل جراحی روی انسان‌نماها</DoBillsMedicalHumanOperation.label>
   <!-- EN: operating on -->
   <DoBillsMedicalHumanOperation.gerund>عمل بر روی</DoBillsMedicalHumanOperation.gerund>
   <!-- EN: operate on -->
@@ -233,7 +233,7 @@
   <DoBillsSculpt.verb>مجسمه سازی در</DoBillsSculpt.verb>
   
   <!-- EN: smelt items -->
-  <DoBillsSmelter.label>اقلام بو داده</DoBillsSmelter.label>
+  <DoBillsSmelter.label>ذوب کردن اقلام</DoBillsSmelter.label>
   <!-- EN: refining at -->
   <DoBillsSmelter.gerund>پالایش در</DoBillsSmelter.gerund>
   <!-- EN: refine at -->
@@ -249,9 +249,9 @@
   <!-- EN: make things at crafting spot -->
   <DoBillsUseCraftingSpot.label>چیزهایی را در محل کاردستی بسازید</DoBillsUseCraftingSpot.label>
   <!-- EN: crafting at -->
-  <DoBillsUseCraftingSpot.gerund>صنایع دستی در</DoBillsUseCraftingSpot.gerund>
+  <DoBillsUseCraftingSpot.gerund>ساخت و ساز در</DoBillsUseCraftingSpot.gerund>
   <!-- EN: craft at -->
-  <DoBillsUseCraftingSpot.verb>صنایع دستی در</DoBillsUseCraftingSpot.verb>
+  <DoBillsUseCraftingSpot.verb>ساخت و ساز در</DoBillsUseCraftingSpot.verb>
   
   <!-- EN: feed animals -->
   <DoctorFeedAnimals.label>غذا دادن به حیوانات</DoctorFeedAnimals.label>
@@ -277,51 +277,51 @@
   <!-- EN: tend to patients with urgent needs -->
   <DoctorTendEmergency.label>به بیمارانی که نیازهای فوری دارند مراجعه کنند</DoctorTendEmergency.label>
   <!-- EN: tending to -->
-  <DoctorTendEmergency.gerund>تمایل به</DoctorTendEmergency.gerund>
+  <DoctorTendEmergency.gerund>درمان</DoctorTendEmergency.gerund>
   <!-- EN: tend to -->
-  <DoctorTendEmergency.verb>تمایل به</DoctorTendEmergency.verb>
+  <DoctorTendEmergency.verb>درمان</DoctorTendEmergency.verb>
   
   <!-- EN: tend to animals -->
   <DoctorTendToAnimals.label>به حیوانات گرایش دارند</DoctorTendToAnimals.label>
   <!-- EN: tending to -->
-  <DoctorTendToAnimals.gerund>تمایل به</DoctorTendToAnimals.gerund>
+  <DoctorTendToAnimals.gerund>درمان</DoctorTendToAnimals.gerund>
   <!-- EN: tend to -->
-  <DoctorTendToAnimals.verb>تمایل به</DoctorTendToAnimals.verb>
+  <DoctorTendToAnimals.verb>درمان</DoctorTendToAnimals.verb>
   
   <!-- EN: tend to patients -->
-  <DoctorTendToHumanlikes.label>به بیماران تمایل دارند</DoctorTendToHumanlikes.label>
+  <DoctorTendToHumanlikes.label>درمان بیماران</DoctorTendToHumanlikes.label>
   <!-- EN: tending to -->
-  <DoctorTendToHumanlikes.gerund>تمایل به</DoctorTendToHumanlikes.gerund>
+  <DoctorTendToHumanlikes.gerund>درمان</DoctorTendToHumanlikes.gerund>
   <!-- EN: tend to -->
-  <DoctorTendToHumanlikes.verb>تمایل به</DoctorTendToHumanlikes.verb>
+  <DoctorTendToHumanlikes.verb>درمان</DoctorTendToHumanlikes.verb>
   
   <!-- EN: tend to self -->
-  <DoctorTendToSelf.label>تمایل به خود</DoctorTendToSelf.label>
+  <DoctorTendToSelf.label>مراقبت از خود</DoctorTendToSelf.label>
   <!-- EN: tending to -->
-  <DoctorTendToSelf.gerund>تمایل به</DoctorTendToSelf.gerund>
+  <DoctorTendToSelf.gerund>در حال مراقبت</DoctorTendToSelf.gerund>
   <!-- EN: tend to -->
-  <DoctorTendToSelf.verb>تمایل به</DoctorTendToSelf.verb>
+  <DoctorTendToSelf.verb>درمان</DoctorTendToSelf.verb>
   
   <!-- EN: tend to self -->
-  <DoctorTendToSelfEmergency.label>تمایل به خود</DoctorTendToSelfEmergency.label>
+  <DoctorTendToSelfEmergency.label>مراقبت از خود</DoctorTendToSelfEmergency.label>
   <!-- EN: tending to -->
-  <DoctorTendToSelfEmergency.gerund>تمایل به</DoctorTendToSelfEmergency.gerund>
+  <DoctorTendToSelfEmergency.gerund>درمان</DoctorTendToSelfEmergency.gerund>
   <!-- EN: tend to -->
-  <DoctorTendToSelfEmergency.verb>تمایل به</DoctorTendToSelfEmergency.verb>
+  <DoctorTendToSelfEmergency.verb>درمان</DoctorTendToSelfEmergency.verb>
   
   <!-- EN: execute prisoners -->
   <DoExecution.label>اعدام زندانیان</DoExecution.label>
   <!-- EN: executing -->
   <DoExecution.gerund>اجرا کردن</DoExecution.gerund>
   <!-- EN: execute -->
-  <DoExecution.verb>اجرا کنند</DoExecution.verb>
+  <DoExecution.verb>اعدام</DoExecution.verb>
   
   <!-- EN: drill at deep drill -->
-  <Drill.label>مته در عمیق مته</Drill.label>
+  <Drill.label>حفاری عمیق</Drill.label>
   <!-- EN: drilling -->
   <Drill.gerund>حفاری</Drill.gerund>
   <!-- EN: drill -->
-  <Drill.verb>مته</Drill.verb>
+  <Drill.verb>حفاری</Drill.verb>
   
   <!-- EN: eject fuel -->
   <EjectFuel.label>پرتاب سوخت</EjectFuel.label>
@@ -338,18 +338,18 @@
   <EmptyEggBox.verb>خالی</EmptyEggBox.verb>
   
   <!-- EN: execute guilty colonists -->
-  <ExecuteGuiltyColonist.label>استعمارگران مجرم را اعدام کنید</ExecuteGuiltyColonist.label>
+  <ExecuteGuiltyColonist.label>اعدام استعمارگران مجرم</ExecuteGuiltyColonist.label>
   <!-- EN: executing -->
   <ExecuteGuiltyColonist.gerund>اجرا کردن</ExecuteGuiltyColonist.gerund>
   <!-- EN: execute -->
-  <ExecuteGuiltyColonist.verb>اجرا کنند</ExecuteGuiltyColonist.verb>
+  <ExecuteGuiltyColonist.verb>اعدام کردن</ExecuteGuiltyColonist.verb>
   
   <!-- EN: extract skull -->
   <ExtractSkull.label>استخراج جمجمه</ExtractSkull.label>
   <!-- EN: extracting skull of -->
   <ExtractSkull.gerund>استخراج جمجمه از</ExtractSkull.gerund>
   <!-- EN: extract -->
-  <ExtractSkull.verb>استخراج کنید</ExtractSkull.verb>
+  <ExtractSkull.verb>استخراج</ExtractSkull.verb>
   
   <!-- EN: extract trees -->
   <ExtractTree.label>استخراج درختان</ExtractTree.label>
@@ -363,7 +363,7 @@
   <!-- EN: feeding -->
   <FeedPrisoner.gerund>تغذیه</FeedPrisoner.gerund>
   <!-- EN: feed -->
-  <FeedPrisoner.verb>خوراک</FeedPrisoner.verb>
+  <FeedPrisoner.verb>خوراک دادن</FeedPrisoner.verb>
   
   <!-- EN: fight fires -->
   <FightFires.label>مبارزه با آتش</FightFires.label>
@@ -394,21 +394,21 @@
   <FixBrokenDownBuilding.verb>قطعات شکسته را جایگزین کنید</FixBrokenDownBuilding.verb>
   
   <!-- EN: flick switches -->
-  <Flick.label>سوئیچ های تلنگر</Flick.label>
+  <Flick.label>کلید زدن سوئیچ‌ها</Flick.label>
   <!-- EN: flicking switch on -->
   <Flick.gerund>سوئیچ تلنگر روشن</Flick.gerund>
   <!-- EN: flick switch on -->
   <Flick.verb>سوئیچ تلنگر روشن</Flick.verb>
   
   <!-- EN: operate ground penetrating scanner -->
-  <GroundPenetratingScan.label>اسکنر نفوذی زمین</GroundPenetratingScan.label>
+  <GroundPenetratingScan.label>کار با اسکنر نفوذگر زمین</GroundPenetratingScan.label>
   <!-- EN: scanning at -->
   <GroundPenetratingScan.gerund>اسکن در</GroundPenetratingScan.gerund>
   <!-- EN: scan at -->
   <GroundPenetratingScan.verb>اسکن در</GroundPenetratingScan.verb>
   
   <!-- EN: harvest crops -->
-  <GrowerHarvest.label>برداشت محصولات</GrowerHarvest.label>
+  <GrowerHarvest.label>برداشت محصول</GrowerHarvest.label>
   <!-- EN: harvesting -->
   <GrowerHarvest.gerund>برداشت</GrowerHarvest.gerund>
   <!-- EN: harvest -->
@@ -419,7 +419,7 @@
   <!-- EN: sowing -->
   <GrowerSow.gerund>کاشت</GrowerSow.gerund>
   <!-- EN: sow -->
-  <GrowerSow.verb>بکار</GrowerSow.verb>
+  <GrowerSow.verb>کاشت</GrowerSow.verb>
   
   <!-- EN: hack buildings -->
   <Hack.label>هک ساختمان‌ها</Hack.label>
@@ -433,7 +433,7 @@
   <!-- EN: feeding -->
   <HandlingFeedPatientAnimals.gerund>تغذیه</HandlingFeedPatientAnimals.gerund>
   <!-- EN: feed -->
-  <HandlingFeedPatientAnimals.verb>خوراک</HandlingFeedPatientAnimals.verb>
+  <HandlingFeedPatientAnimals.verb>تغذیه کردن</HandlingFeedPatientAnimals.verb>
   
   <!-- EN: haul corpses -->
   <HaulCorpses.label>حمل اجساد</HaulCorpses.label>
@@ -461,7 +461,7 @@
   <!-- EN: loading -->
   <HaulToPortal.gerund>در حال بارگذاری</HaulToPortal.gerund>
   <!-- EN: load -->
-  <HaulToPortal.verb>بار</HaulToPortal.verb>
+  <HaulToPortal.verb>بارگیری</HaulToPortal.verb>
   
   <!-- EN: load caravan -->
   <HelpGatheringItemsForCaravan.label>کاروان بارگیری</HelpGatheringItemsForCaravan.label>
@@ -478,7 +478,7 @@
   <HunterHunt.verb>شکار</HunterHunt.verb>
   
   <!-- EN: load transporters -->
-  <LoadTransporters.label>حمل کننده های بار</LoadTransporters.label>
+  <LoadTransporters.label>بار کردن وسایل حمل‌بار</LoadTransporters.label>
   <!-- EN: loading -->
   <LoadTransporters.gerund>در حال بارگذاری</LoadTransporters.gerund>
   <!-- EN: load -->
@@ -499,11 +499,11 @@
   <Milk.verb>شیر</Milk.verb>
   
   <!-- EN: mine -->
-  <Mine.label>مال من</Mine.label>
+  <Mine.label>استخراج</Mine.label>
   <!-- EN: mining -->
   <Mine.gerund>معدن</Mine.gerund>
   <!-- EN: mine -->
-  <Mine.verb>مال من</Mine.verb>
+  <Mine.verb>استخراج</Mine.verb>
   
   <!-- EN: open containers -->
   <Open.label>ظروف باز</Open.label>
@@ -527,11 +527,11 @@
   <PaintFloor.verb>رنگ کردن</PaintFloor.verb>
   
   <!-- EN: go to bed for emergency treatment -->
-  <PatientGoToBedEmergencyTreatment.label>برای درمان اضطراری به رختخواب بروید</PatientGoToBedEmergencyTreatment.label>
+  <PatientGoToBedEmergencyTreatment.label>برای درمان اورژانسی به رختخواب بروید</PatientGoToBedEmergencyTreatment.label>
   <!-- EN: receiving treatment in -->
-  <PatientGoToBedEmergencyTreatment.gerund>دریافت درمان در</PatientGoToBedEmergencyTreatment.gerund>
+  <PatientGoToBedEmergencyTreatment.gerund>دریافت درمان</PatientGoToBedEmergencyTreatment.gerund>
   <!-- EN: receive treatment in -->
-  <PatientGoToBedEmergencyTreatment.verb>دریافت درمان در</PatientGoToBedEmergencyTreatment.verb>
+  <PatientGoToBedEmergencyTreatment.verb>دریافت درمان</PatientGoToBedEmergencyTreatment.verb>
   
   <!-- EN: recuperate in bed -->
   <PatientGoToBedRecuperate.label>بهبودی در رختخواب</PatientGoToBedRecuperate.label>
@@ -555,11 +555,11 @@
   <PlantsCut.verb>برش دادن</PlantsCut.verb>
   
   <!-- EN: plant seeds -->
-  <PlantSeed.label>دانه های گیاهی</PlantSeed.label>
+  <PlantSeed.label>کاشت بذر</PlantSeed.label>
   <!-- EN: planting -->
   <PlantSeed.gerund>کاشت</PlantSeed.gerund>
   <!-- EN: plant -->
-  <PlantSeed.verb>گیاه</PlantSeed.verb>
+  <PlantSeed.verb>کاشت</PlantSeed.verb>
   
   <!-- EN: rearm turrets -->
   <RearmTurrets.label>برجک های عقب نشینی</RearmTurrets.label>
@@ -569,9 +569,9 @@
   <RearmTurrets.verb>دوباره مسلح کردن</RearmTurrets.verb>
   
   <!-- EN: rebalance penned animals -->
-  <RebalanceAnimalsInPens.label>تعادل مجدد حیوانات قلم خورده</RebalanceAnimalsInPens.label>
+  <RebalanceAnimalsInPens.label>تنظیم تعادل حیوانات در آغل‌ها</RebalanceAnimalsInPens.label>
   <!-- EN: roping -->
-  <RebalanceAnimalsInPens.gerund>طناب زدن</RebalanceAnimalsInPens.gerund>
+  <RebalanceAnimalsInPens.gerund>طناب‌زنی</RebalanceAnimalsInPens.gerund>
   <!-- EN: rope -->
   <RebalanceAnimalsInPens.verb>طناب</RebalanceAnimalsInPens.verb>
   
@@ -597,14 +597,14 @@
   <ReleaseToWild.verb>آزاد کردن</ReleaseToWild.verb>
   
   <!-- EN: remove paint -->
-  <RemovePaintBuilding.label>رنگ را حذف کنید</RemovePaintBuilding.label>
+  <RemovePaintBuilding.label>حذف رنگ</RemovePaintBuilding.label>
   <!-- EN: removing paint from -->
   <RemovePaintBuilding.gerund>حذف رنگ از</RemovePaintBuilding.gerund>
   <!-- EN: remove paint -->
-  <RemovePaintBuilding.verb>رنگ را حذف کنید</RemovePaintBuilding.verb>
+  <RemovePaintBuilding.verb>حذف رنگ</RemovePaintBuilding.verb>
   
   <!-- EN: remove floor paint -->
-  <RemovePaintFloor.label>رنگ کف را پاک کنید</RemovePaintFloor.label>
+  <RemovePaintFloor.label>پاک کردن رنگ کف</RemovePaintFloor.label>
   <!-- EN: removing paint from -->
   <RemovePaintFloor.gerund>حذف رنگ از</RemovePaintFloor.gerund>
   <!-- EN: remove paint -->
@@ -625,11 +625,11 @@
   <Repair.verb>تعمیر</Repair.verb>
   
   <!-- EN: replant tree -->
-  <Replant.label>درخت را دوباره بکارید</Replant.label>
+  <Replant.label>کاشت مجدد درخت</Replant.label>
   <!-- EN: replanting -->
   <Replant.gerund>کاشت مجدد</Replant.gerund>
   <!-- EN: replant -->
-  <Replant.verb>دوباره کاشت</Replant.verb>
+  <Replant.verb>کاشت مجدد</Replant.verb>
   
   <!-- EN: do research -->
   <Research.label>تحقیق کنید</Research.label>
@@ -639,11 +639,11 @@
   <Research.verb>تحقیق در</Research.verb>
   
   <!-- EN: shear animals -->
-  <Shear.label>حیوانات قیچی</Shear.label>
+  <Shear.label>پشم‌چینی حیوانات</Shear.label>
   <!-- EN: shearing -->
   <Shear.gerund>برش دادن</Shear.gerund>
   <!-- EN: shear -->
-  <Shear.verb>برشی</Shear.verb>
+  <Shear.verb>پشم‌چینی</Shear.verb>
   
   <!-- EN: slaughter animals -->
   <Slaughter.label>سلاخی حیوانات</Slaughter.label>
@@ -657,7 +657,7 @@
   <!-- EN: stripping -->
   <Strip.gerund>برهنه کردن</Strip.gerund>
   <!-- EN: strip -->
-  <Strip.verb>نوار</Strip.verb>
+  <Strip.verb>لخت کردن</Strip.verb>
   
   <!-- EN: study archotech structures -->
   <StudyArchotechStructures.label>مطالعه ساختارهای آرکوتک</StudyArchotechStructures.label>
@@ -669,7 +669,7 @@
   <!-- EN: take beer out of fermenting barrels -->
   <TakeBeerOutOfFermentingBarrel.label>آبجو را از بشکه های تخمیر خارج کنید</TakeBeerOutOfFermentingBarrel.label>
   <!-- EN: taking beer from -->
-  <TakeBeerOutOfFermentingBarrel.gerund>آبجو گرفتن از</TakeBeerOutOfFermentingBarrel.gerund>
+  <TakeBeerOutOfFermentingBarrel.gerund>برداشتن آبجو از</TakeBeerOutOfFermentingBarrel.gerund>
   <!-- EN: take beer -->
   <TakeBeerOutOfFermentingBarrel.verb>آبجو بگیر</TakeBeerOutOfFermentingBarrel.verb>
   
@@ -681,7 +681,7 @@
   <TakePrisonerToBed.verb>به رختخواب ببر</TakePrisonerToBed.verb>
   
   <!-- EN: rope roaming animals -->
-  <TakeRoamingAnimalsToPen.label>طناب پرسه زدن حیوانات</TakeRoamingAnimalsToPen.label>
+  <TakeRoamingAnimalsToPen.label>طناب‌زدن حیوانات سرگردان</TakeRoamingAnimalsToPen.label>
   <!-- EN: roping -->
   <TakeRoamingAnimalsToPen.gerund>طناب زدن</TakeRoamingAnimalsToPen.gerund>
   <!-- EN: rope -->
@@ -695,9 +695,9 @@
   <TakeToBedToOperate.verb>را به عمل آورد</TakeToBedToOperate.verb>
   
   <!-- EN: rope animals -->
-  <TakeToPen.label>حیوانات طناب</TakeToPen.label>
+  <TakeToPen.label>طناب‌زدن حیوانات</TakeToPen.label>
   <!-- EN: roping -->
-  <TakeToPen.gerund>طناب زدن</TakeToPen.gerund>
+  <TakeToPen.gerund>طناب‌زدن</TakeToPen.gerund>
   <!-- EN: rope -->
   <TakeToPen.verb>طناب</TakeToPen.verb>
   
@@ -713,7 +713,7 @@
   <!-- EN: training -->
   <Train.gerund>آموزش</Train.gerund>
   <!-- EN: train -->
-  <Train.verb>قطار</Train.verb>
+  <Train.verb>آموزش دادن</Train.verb>
   
   <!-- EN: uninstall structures -->
   <Uninstall.label>حذف نصب سازه‌ها</Uninstall.label>

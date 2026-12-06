@@ -17,12 +17,12 @@
   <ImmunityGainSpeedFactor.description>سرعت افزایش ایمنی در این مقدار ضرب می‌شود.</ImmunityGainSpeedFactor.description>
   
   <!-- EN: recreation power -->
-  <JoyGainFactor.label>قدرت تفریح</JoyGainFactor.label>
+  <JoyGainFactor.label>قدرت تفریحی</JoyGainFactor.label>
   <!-- EN: How effectively this item entertains people and fulfills the need for recreation. -->
   <JoyGainFactor.description>چقدر این آیتم مردم را سرگرم می‌کند و نیاز به تفریح ​​را برطرف می‌کند.</JoyGainFactor.description>
   
   <!-- EN: medical tend quality offset -->
-  <MedicalTendQualityOffset.label>افست کیفیت گرایش پزشکی</MedicalTendQualityOffset.label>
+  <MedicalTendQualityOffset.label>تأثیر کیفیت درمان</MedicalTendQualityOffset.label>
   <!-- EN: Medical tend quality is offset by this value. -->
   <MedicalTendQualityOffset.description>کیفیت تمایل پزشکی با این مقدار جبران می‌شود.</MedicalTendQualityOffset.description>
   
@@ -34,27 +34,27 @@
   <PowerPlantMaxPowerOuput.formatString>{0} W</PowerPlantMaxPowerOuput.formatString>
   
   <!-- EN: research speed factor -->
-  <ResearchSpeedFactor.label>عامل سرعت تحقیق</ResearchSpeedFactor.label>
+  <ResearchSpeedFactor.label>ضریب سرعت پژوهش</ResearchSpeedFactor.label>
   <!-- EN: The speed at which people do research is multiplied by this value. -->
   <ResearchSpeedFactor.description>سرعت انجام تحقیقات توسط افراد در این مقدار ضرب می‌شود.</ResearchSpeedFactor.description>
   <!-- EN: Room cleanliness -->
-  <ResearchSpeedFactor.parts.Room_cleanliness.customLabel>تمیزی اتاق</ResearchSpeedFactor.parts.Room_cleanliness.customLabel>
+  <ResearchSpeedFactor.parts.Room_cleanliness.customLabel>نظافت اتاق</ResearchSpeedFactor.parts.Room_cleanliness.customLabel>
   <!-- EN: Reading bonus -->
-  <ResearchSpeedFactor.parts.Reading_bonus.customLabel>پاداش خواندن</ResearchSpeedFactor.parts.Reading_bonus.customLabel>
+  <ResearchSpeedFactor.parts.Reading_bonus.customLabel>پاداش مطالعه</ResearchSpeedFactor.parts.Reading_bonus.customLabel>
   
   <!-- EN: reading bonus -->
-  <RoomReadingBonus.label>پاداش خواندن</RoomReadingBonus.label>
+  <RoomReadingBonus.label>پاداش مطالعه</RoomReadingBonus.label>
   <!-- EN: Provides a bonus to research speed, XP gained from reading, and recreation gained from reading in the same room as the bookcase. This is increased by placing more and higher quality books in the bookcase. -->
   <RoomReadingBonus.description>امتیازی برای سرعت تحقیق، XP به دست آمده از مطالعه، و تفریحی که از مطالعه در همان اتاقی که قفسه کتاب به دست می‌آید، ارائه می‌دهد. این امر با قرار دادن کتاب های بیشتر و با کیفیت بالاتر در قفسه کتاب افزایش می‌یابد.</RoomReadingBonus.description>
   <!-- EN: Reading bonus -->
-  <RoomReadingBonus.parts.Reading_bonus.customLabel>پاداش خواندن</RoomReadingBonus.parts.Reading_bonus.customLabel>
+  <RoomReadingBonus.parts.Reading_bonus.customLabel>پاداش مطالعه</RoomReadingBonus.parts.Reading_bonus.customLabel>
   
   <!-- EN: surgery success chance factor -->
   <SurgerySuccessChanceFactor.label>عامل شانس موفقیت جراحی</SurgerySuccessChanceFactor.label>
   <!-- EN: A multiplier to the chance that a surgery will succeed when performed here.\n\nSurgery success chances are also affected by many other factors, including the surgeon's ability and medicine used. -->
   <SurgerySuccessChanceFactor.description>افزایش شانس موفقیت یک عمل جراحی در صورت انجام در اینجا.\n\nشانس موفقیت جراحی نیز تحت تأثیر بسیاری از عوامل دیگر، از جمله توانایی جراح و داروهای مورد استفاده قرار می‌گیرد.</SurgerySuccessChanceFactor.description>
   <!-- EN: Room cleanliness -->
-  <SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>تمیزی اتاق</SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>
+  <SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>نظافت اتاق</SurgerySuccessChanceFactor.parts.Room_cleanliness.customLabel>
   
   <!-- EN: trap melee damage -->
   <TrapMeleeDamage.label>تله غوغا آسیب</TrapMeleeDamage.label>
@@ -62,7 +62,7 @@
   <TrapMeleeDamage.description>این تله به طور متوسط ​​در هر ضربه چقدر آسیب می‌زند. هر تله چندین بار برخورد می‌کند.\n\nآسیب واقعی در هر نمونه به طور تصادفی متفاوت خواهد بود.</TrapMeleeDamage.description>
   
   <!-- EN: trap spring chance -->
-  <TrapSpringChance.label>تله بهار شانس</TrapSpringChance.label>
+  <TrapSpringChance.label>احتمال فعال‌سازی تله</TrapSpringChance.label>
   <!-- EN: The likelihood that the trap will spring when an unaware creature passes over it. -->
   <TrapSpringChance.description>این احتمال وجود دارد که وقتی موجودی ناآگاه از روی آن عبور کند، تله پدیدار شود.</TrapSpringChance.description>
   
@@ -77,7 +77,7 @@
   <WorkTableWorkSpeedFactor.description>سرعت کار در این مقدار ضرب می‌شود.</WorkTableWorkSpeedFactor.description>
   
   <!-- EN: work to build -->
-  <WorkToBuild.label>کار برای ساختن</WorkToBuild.label>
+  <WorkToBuild.label>کار ساخت</WorkToBuild.label>
   <!-- EN: The base amount of work it takes to build a structure, once all materials are gathered.\n\nThe work required to deconstruct the structure is also based on this. -->
   <WorkToBuild.description>میزان اولیه کاری که برای ساخت یک سازه نیاز است، پس از جمع آوری تمام مواد.\n\nکار مورد نیاز برای ساختارشکنی سازه نیز بر این اساس است.</WorkToBuild.description>
   

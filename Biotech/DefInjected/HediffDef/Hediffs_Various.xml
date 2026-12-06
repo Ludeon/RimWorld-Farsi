@@ -7,7 +7,7 @@
   <BioStarvation.description>این فرد در یک خمره رشد بود که به دلیل کمبود نیرو یا مواد اولیه تغذیه درست کار نمی‌کرد. این باعث شده است که بدن آنها در حالت گرسنگی زیستی قرار گیرد.</BioStarvation.description>
   
   <!-- EN: deathresting -->
-  <Deathrest.label>در حال مرگ</Deathrest.label>
+  <Deathrest.label>خواب مرگ</Deathrest.label>
   <!-- EN: A deep coma-like sleep that lasts several days and restores the body's resources. Certain genes create a need for deathrest. Deathrest can also be enhanced with various support buildings that give special bonuses to the deathrester. -->
   <Deathrest.description>یک خواب عمیق و طولانی که چند روز طول می‌کشد و به بدن کمک می‌کند تا منابع خود را بازیابد. برخی از ژن‌ها نیاز به مرگ‌خواب را ایجاد می‌کنند. مرگ‌خواب همچنین می‌تواند با ساختارهای پشتیبانی مختلف که مزایای خاصی را به فرد در حال مرگ‌خواب می‌دهند، تقویت شود.</Deathrest.description>
   
@@ -30,11 +30,11 @@
   <!-- EN: Due to a lack of hemogen, this person's body is breaking down hemogen reserves in their bone marrow. This causes disorientation and a painful craving for human blood. -->
   <HemogenCraving.description>بدن این فرد به دلیل کمبود هموژن در حال شکستن ذخایر هموژن در مغز استخوان است. این باعث سرگردانی و ولع دردناک خون انسان می‌شود.</HemogenCraving.description>
   <!-- EN: minor -->
-  <HemogenCraving.stages.minor.label>جزئی</HemogenCraving.stages.minor.label>
+  <HemogenCraving.stages.minor.label>خفیف</HemogenCraving.stages.minor.label>
   <!-- EN: moderate -->
   <HemogenCraving.stages.moderate.label>متوسط</HemogenCraving.stages.moderate.label>
   <!-- EN: major -->
-  <HemogenCraving.stages.major.label>اصلی</HemogenCraving.stages.major.label>
+  <HemogenCraving.stages.major.label>شدید</HemogenCraving.stages.major.label>
   
   <!-- EN: interrupted deathrest -->
   <InterruptedDeathrest.label>توقف مرگ قطع شد</InterruptedDeathrest.label>
@@ -70,17 +70,17 @@
   <ScanningSickness.description>این شخص توسط یک اسکنر نرم اسکن شد تا یک زیرهسته مکانیکی تولید کند. دستگاه اسکن پرانرژی باعث ایجاد اختلالاتی در شیمی مغز آنها شده است که حل آنها به زمان نیاز دارد. هیچ آسیب طولانی مدتی وجود نخواهد داشت.</ScanningSickness.description>
   
   <!-- EN: vat growing -->
-  <VatGrowing.label>رشد vat</VatGrowing.label>
+  <VatGrowing.label>رشد در مخزن</VatGrowing.label>
   <!-- EN: The growth vat is stimulating this person's body to increase the rate of cell division and aging. -->
   <VatGrowing.description>خمره رشد بدن این فرد را تحریک می‌کند تا سرعت تقسیم سلولی و پیری را افزایش دهد.</VatGrowing.description>
   
   <!-- EN: vat learning -->
-  <VatLearning.label>یادگیری vat</VatLearning.label>
+  <VatLearning.label>یادگیری در مخزن</VatLearning.label>
   <!-- EN: The growth vat is electrically stimulating this person's brain to induce skill development. This process is not very effective, and will only partially replace the skills missed from not growing in the outside world. -->
   <VatLearning.description>مخزن رشد مغز این فرد را به صورت الکتریکی تحریک می‌کند تا باعث رشد مهارت شود. این فرآیند چندان مؤثر نیست و تنها تا حدی جایگزین مهارت‌های از دست رفته از عدم رشد در دنیای بیرون می‌شود.</VatLearning.description>
   
   <!-- EN: xenogermination coma -->
-  <XenogerminationComa.label>کما جوانه زن</XenogerminationComa.label>
+  <XenogerminationComa.label>کما جوانه زدن</XenogerminationComa.label>
   <!-- EN: A xenogerm was implanted in this person. The xenogerm needs time to integrate itself into the host and modify the genes and chemistry of various tissues throughout the body. During this time, the person cannot safely wake up, so the xenogerm keeps them in a coma.\n\nThe duration of this coma can be reduced by implanting a xenogerm with better medical facilities and more skilled doctors. -->
   <XenogerminationComa.description>یک زنوژرم در این فرد کاشته شد. زنوژرم برای ادغام خود با میزبان و اصلاح ژن‌ها و شیمی بافت های مختلف در سراسر بدن به زمان نیاز دارد. در این مدت، فرد نمی‌تواند با خیال راحت از خواب بیدار شود، بنابراین زنوژرم او را در کما نگه می‌دارد.\n\nمدت این کما را می‌توان با کاشت زنوژرم با امکانات پزشکی بهتر و پزشکان ماهرتر کاهش داد.</XenogerminationComa.description>
   

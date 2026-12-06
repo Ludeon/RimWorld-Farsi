@@ -22,7 +22,7 @@
   <ConstructionSpeed.description>سرعتی که این شخص با آن ساختمان‌ها را می‌سازد و تعمیر می‌کند.</ConstructionSpeed.description>
   
   <!-- EN: construct success chance -->
-  <ConstructSuccessChance.label>ایجاد شانس موفقیت</ConstructSuccessChance.label>
+  <ConstructSuccessChance.label>احتمال موفقیت ساخت</ConstructSuccessChance.label>
   <!-- EN: The chance that this person will succeed in constructing something.\nFailing means wasting time and resources. -->
   <ConstructSuccessChance.description>شانس موفقیت این شخص در ساختن چیزی.\nشکست به معنای هدر دادن زمان و منابع است.</ConstructSuccessChance.description>
   
@@ -72,7 +72,7 @@
   <PlantHarvestYield.description>محصولی که این فرد هنگام برداشت گیاهان به دست می‌آورد.\n\nبازده کم این احتمال را می‌دهد که این فرد به طور تصادفی محصول را هدر دهد.</PlantHarvestYield.description>
   
   <!-- EN: plant work speed -->
-  <PlantWorkSpeed.label>سرعت کار کارخانه</PlantWorkSpeed.label>
+  <PlantWorkSpeed.label>سرعت کاشت</PlantWorkSpeed.label>
   <!-- EN: The speed at which this person sows and harvests plants. -->
   <PlantWorkSpeed.description>سرعت کاشت و برداشت گیاهان توسط این شخص.</PlantWorkSpeed.description>
   

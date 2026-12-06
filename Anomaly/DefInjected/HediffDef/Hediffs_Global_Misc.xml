@@ -11,17 +11,17 @@
   <AgonyPulse.stages.lingering.label>مزمن</AgonyPulse.stages.lingering.label>
   
   <!-- EN: awoken hypnosis -->
-  <AwokenHypnosis.label>هیپنوتیزم بیدار</AwokenHypnosis.label>
+  <AwokenHypnosis.label>هیپنوتیزم بیداری</AwokenHypnosis.label>
   <!-- EN: This person has been hypnotized by an awoken unnatural corpse. The trance is absolute, but if the awoken corpse breaks its gaze then the hypnosis will end. -->
   <AwokenHypnosis.description>این شخص توسط جسد غیرطبیعی بیدار شده هیپنوتیزم شده است. خلسه مطلق است، اما اگر جسد بیدار شده نگاهش را برگرداند، هیپنوتیزم پایان خواهد یافت.</AwokenHypnosis.description>
   
   <!-- EN: bioferrite extracted -->
-  <BioferriteExtracted.label>بیوفریت استخراج شده</BioferriteExtracted.label>
+  <BioferriteExtracted.label>بیوفریت استخراج‌شده</BioferriteExtracted.label>
   <!-- EN: Bioferrite has been surgically removed from this entity. It will regenerate, but the process takes days. -->
   <BioferriteExtracted.description>بیوفریت به صورت جراحی از این موجود خارج شده است. دوباره رشد خواهد کرد، اما این فرآیند چندین روز طول می‌کشد.</BioferriteExtracted.description>
   
   <!-- EN: bliss lobotomy -->
-  <BlissLobotomy.label>لوبوتومی خوشی</BlissLobotomy.label>
+  <BlissLobotomy.label>لوبوتومی سرخوشی</BlissLobotomy.label>
   <!-- EN: This person has been psychically lobotomized, placing them in a state of bliss but limiting their cognitive function. -->
   <BlissLobotomy.description>این شخص به صورت روانی لوبوتومی شده و در حالت خوشی قرار گرفته است، اما عملکرد شناختی‌اش محدود شده است.</BlissLobotomy.description>
   
@@ -64,7 +64,7 @@
   <!-- EN: {PAWN_nameDef}'s cognitive condition has become permanent. -->
   <CrumblingMind.comps.HediffComp_ReplaceHediff.message>وضعیت شناختی {PAWN_nameDef} دائمی شده است.</CrumblingMind.comps.HediffComp_ReplaceHediff.message>
   <!-- EN: mild -->
-  <CrumblingMind.stages.mild.label>ملایم</CrumblingMind.stages.mild.label>
+  <CrumblingMind.stages.mild.label>خفیف</CrumblingMind.stages.mild.label>
   <!-- EN: moderate -->
   <CrumblingMind.stages.moderate.label>متوسط</CrumblingMind.stages.moderate.label>
   <!-- EN: extreme -->
@@ -99,12 +99,12 @@
   <CrumblingMindUndiagnosedDuplication.stages.diagnosed.label>تشخیص داده شده</CrumblingMindUndiagnosedDuplication.stages.diagnosed.label>
   
   <!-- EN: cube coma -->
-  <CubeComa.label>کومای مکعب</CubeComa.label>
+  <CubeComa.label>کومای مکعبی</CubeComa.label>
   <!-- EN: This person was connected to a golden cube and then separated from it. Severing the link this way has put them in a coma. -->
   <CubeComa.description>این شخص به مکعب طلایی متصل شد و سپس از آن جدا گردید. قطع کردن اتصال این گونه او را در کوما قرار داده است.</CubeComa.description>
   
   <!-- EN: cube interest -->
-  <CubeInterest.label>جذبیت مکعب</CubeInterest.label>
+  <CubeInterest.label>علاقه به مکعب</CubeInterest.label>
   <!-- EN: This person is drawn to the golden cube. If separated from the cube for too long, they'll start to experience negative effects. -->
   <CubeInterest.description>این شخص به مکعب طلایی جذب شده است. اگر برای مدت طولانی از مکعب جدا باشد، شروع به تجربه افکت های منفی خواهد کرد.</CubeInterest.description>
   <!-- EN: Wandering and thinking about the cube. -->
@@ -159,12 +159,12 @@
   <DarkPsychicShock.description>بخشی از الگوی عصبی این شخص توسط نیروی روانی تاریکی مختل شده است. شوک از این فرآیند او را در کومای موقت قرار داده است.</DarkPsychicShock.description>
   
   <!-- EN: death refusal -->
-  <DeathRefusal.label>امتناع مرگ</DeathRefusal.label>
+  <DeathRefusal.label>امتناع از مرگ</DeathRefusal.label>
   <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
   <DeathRefusal.description>این شخص با هسته‌ای از ماشین‌های معمارتکی نانومتری تزریق شده است که می‌توانند زندگی را بازسازی کنند. پس از مرگشان، معمارتک‌ها ذهن را حفظ خواهند کرد و، هنگامی که انتخاب کنند، بدن را بازسازی خواهند کرد. گوشت به کندی بازسازی خواهد شد، اندام‌های گم‌شده را جایگزین می‌کند و زخم‌ها را درمان می‌کند. فرآیند کامل نیست و ممکن است جای زخم یا مشکلات سلامت دیگر ایجاد کند. این فقط برای تعداد محدودی قابل انجام است.</DeathRefusal.description>
   
   <!-- EN: death refusal -->
-  <DeathRefusalCreepJoiner.label>امتناع مرگ</DeathRefusalCreepJoiner.label>
+  <DeathRefusalCreepJoiner.label>امتناع از مرگ</DeathRefusalCreepJoiner.label>
   <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
   <DeathRefusalCreepJoiner.description>این شخص با هسته‌ای از ماشین‌های معمارتکی نانومتری تزریق شده است که می‌توانند زندگی را بازسازی کنند. پس از مرگشان، معمارتک‌ها ذهن را حفظ خواهند کرد و، هنگامی که انتخاب کنند، بدن را بازسازی خواهند کرد. گوشت به کندی بازسازی خواهد شد، اندام‌های گم‌شده را جایگزین می‌کند و زخم‌ها را درمان می‌کند. فرآیند کامل نیست و ممکن است جای زخم یا مشکلات سلامت دیگر ایجاد کند. این فقط برای تعداد محدودی قابل انجام است.</DeathRefusalCreepJoiner.description>
   
@@ -174,7 +174,7 @@
   <DeathRefusalSickness.description>عوارض جانبی امتناع مرگ. این شخص از مرگ برگشته است.</DeathRefusalSickness.description>
   
   <!-- EN: disruptor flash -->
-  <DisruptorFlash.label>فلاش مختل‌کننده</DisruptorFlash.label>
+  <DisruptorFlash.label>فلاش دستگاه مختل‌کننده</DisruptorFlash.label>
   <!-- EN: The initial psychic burst from a disruptor flare has left this creature dazed. -->
   <DisruptorFlash.description>انفجار روانی اولیه نورافکن مختل‌کننده این موجود را گیج کرده است.</DisruptorFlash.description>
   
@@ -221,7 +221,7 @@
   <Inhumanized.description>ذهن این شخص تحت الگوی روانی خلاء تسخیر شده است. آنان کاملاً از نگرانی‌های انسانی خانواده، دوستی و عشق منقطع شده‌اند. تجربیات واقعیت‌شان دور و بی‌صدا است، راهنمایی شده توسط ریتم روانی ابرذریاره تاریکی.</Inhumanized.description>
   
   <!-- EN: juggernaut serum -->
-  <JuggernautSerum.label>سرم جوگرنوت</JuggernautSerum.label>
+  <JuggernautSerum.label>سرم جاگرنات</JuggernautSerum.label>
   <!-- EN: A serum is super-powering this person's musculature, making them stronger and faster, but reducing their mood due to discomfort. -->
   <JuggernautSerum.description>سرمی عضلات این شخص را فوق‌العاده قدرت می‌بخشد، او را قوی‌تر و سریع‌تر می‌کند، اما خلقش را به دلیل ناراحتی کاهش می‌دهد.</JuggernautSerum.description>
   
@@ -244,7 +244,7 @@
   <Metalblood.description>این موجود ترکیب خون فلزی در جریان خون دارد. این ماده می‌تواند سریع گوشت را زمانی که ضربه‌ای پیش‌بینی کند سخت کند، که کاربر را نسبت به آسیب مقاوم‌تر کند. با این حال، شیمی مبتنی بر بیوفریت این سرم کاربر را نسبت به آتش به طور خاص آسیب‌پذیر می‌کند.</Metalblood.description>
   
   <!-- EN: metalhorror implantation -->
-  <MetalhorrorImplant.label>کاشت مانفلزی ترس فلزی</MetalhorrorImplant.label>
+  <MetalhorrorImplant.label>کاشت وحشت فلزی</MetalhorrorImplant.label>
   <!-- EN: A gestating creature of metallic horror. Starting from a tiny archometallic seed, it will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to reveal itself. Once discovered, you can use the surgical inspection operation to cause a metalhorror to emerge from its host. Be prepared for a fight. -->
   <MetalhorrorImplant.description>موجود سیالی فلزی شتوس. از هستهتیف کر دولتی معمارتکی شروع می‌کند، به سرعت کنترل سیستم عصبی را به دست می‌گیرد، رشد می‌کند و در بدن میزبان گسترش می‌یابد تا آماده ظاهر شدن شود. هنگامی که کشف شود، می‌توانید عملیات جراحی بازرسی را انجام دهید تا مترسان فلزی از میزبان‌اش بیرون بیاید. برای مبارزه آماده باشید.</MetalhorrorImplant.description>
   <!-- EN: Implanted before arrival at your colony -->
@@ -255,17 +255,17 @@
   <MetalhorrorImplant.possiblePathways.2.explanation>توسط روانگو در حین هیپنوتیزم کاشته شد.</MetalhorrorImplant.possiblePathways.2.explanation>
   
   <!-- EN: machine speed -->
-  <MetalhorrorSpeedBoost.label>تقویت سرعت مترسان فلزی</MetalhorrorSpeedBoost.label>
+  <MetalhorrorSpeedBoost.label>سرعت ماشینی</MetalhorrorSpeedBoost.label>
   <!-- EN: Rapid movement driven by a surge of unnatural archotechnological strength. This burst of speed cannot last long. -->
   <MetalhorrorSpeedBoost.description>حرکت سریع توسط سورژی قدرت معمارتکی غیرطبیعی. این انفجار سرعت نمی‌تواند مدت طولانی دوام بیاورد.</MetalhorrorSpeedBoost.description>
   
   <!-- EN: mind-numb serum -->
-  <MindNumbSerum.label>سرم بی‌حسی ذهن</MindNumbSerum.label>
+  <MindNumbSerum.label>سرم بی‌حس‌کننده ذهن</MindNumbSerum.label>
   <!-- EN: This person's neural patterns are being moderated by an exotic serum. They're unaffected by the highs and lows of human emotion. They will never have a mental break but they will also never feel inspired. -->
   <MindNumbSerum.description>الگوی عصبی این شخص توسط سرمی غیرمعمول تنظیم می‌شود. آنها تحت تاثیر بالا و پایین‌های احساسات انسانی نیستند. هرگز شکست روانی نخواهند داشت اما هرگز الهام نخواهد گرفتند.</MindNumbSerum.description>
   
   <!-- EN: neurosis pulse -->
-  <NeurosisPulse.label>پالس نوروزیس</NeurosisPulse.label>
+  <NeurosisPulse.label>پالس عصبی</NeurosisPulse.label>
   <!-- EN: This person has been affected by a psychic pulse of motivated, neurotic emotions. This makes them irritable, but also motivates them to work faster. -->
   <NeurosisPulse.description>این شخص تحت تاثیر پالس روانی احساسات انگیزشی نوروزیس قرار گرفته است. این کار او را عصبی‌تر می‌کند، اما انگیزه کار سریعتر را به او می‌دهد.</NeurosisPulse.description>
   

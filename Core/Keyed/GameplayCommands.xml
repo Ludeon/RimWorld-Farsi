@@ -36,9 +36,9 @@
   
   <!-- Drafting -->
   <!-- EN: Draft -->
-  <CommandDraftLabel>اماده کردن</CommandDraftLabel>
+  <CommandDraftLabel>آماده‌باش نظامی</CommandDraftLabel>
   <!-- EN: Undraft -->
-  <CommandUndraftLabel>لغو آماده‌سازی</CommandUndraftLabel>
+  <CommandUndraftLabel>لغو آماده‌باش</CommandUndraftLabel>
   <!-- EN: Toggle military draft.\n\nDrafted people take orders and fight. They will not work, eat, or rest. -->
   <CommandToggleDraftDesc>تغییر وضعیت آماده‌باش نظامی.
 
@@ -535,7 +535,7 @@
   <!-- EN: Over mass capacity. -->
   <CommandLaunchGroupFailOverMassCapacity>بیش از ظرفیت جرم.</CommandLaunchGroupFailOverMassCapacity>
   <!-- EN: On cooldown. -->
-  <CommandLaunchGroupCooldown>در حال خنک شدن.</CommandLaunchGroupCooldown>
+  <CommandLaunchGroupCooldown>در حال زمان انتظار.</CommandLaunchGroupCooldown>
   <!-- EN: {0} / {1} kg -->
   <MassUsageString>{0} / {1} کیلوگرم</MassUsageString>
 

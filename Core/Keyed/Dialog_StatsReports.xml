@@ -53,13 +53,13 @@
   <!-- EN: Quality multiplier -->
   <StatsReport_QualityMultiplier>ضریب کیفیت</StatsReport_QualityMultiplier>
   <!-- EN: Quality offset -->
-  <StatsReport_QualityOffset>افست کیفیت</StatsReport_QualityOffset>
+  <StatsReport_QualityOffset>تأثیر کیفیت</StatsReport_QualityOffset>
   <!-- EN: Max gain -->
   <StatsReport_MaxGain>حداکثر افزایش</StatsReport_MaxGain>
   <!-- EN: Multiplier for age {0} -->
   <StatsReport_AgeMultiplier>ضریب برای سن {0}</StatsReport_AgeMultiplier>
   <!-- EN: Offset for age {0} -->
-  <StatsReport_AgeOffset>افست برای سن {0}</StatsReport_AgeOffset>
+  <StatsReport_AgeOffset>تأثیر برای سن {0}</StatsReport_AgeOffset>
   <!-- EN: Multiplier for health {0} -->
   <StatsReport_HealthMultiplier>ضریب برای سلامتی {0}</StatsReport_HealthMultiplier>
   <!-- EN: Cost to reload ({COUNT} {AMMO_label}) -->
@@ -81,13 +81,13 @@
   <!-- EN: Damaged -->
   <StatsReport_HasHediffExplanation>آسیب دیده</StatsReport_HasHediffExplanation>
   <!-- EN: DPS = Melee damage * Melee hit chance / Cooldown in seconds -->
-  <StatsReport_MeleeDPSExplanation>DPS = آسیب تن به تن * شانس برخورد تن به تن / زمان خنک شدن بر حسب ثانیه</StatsReport_MeleeDPSExplanation>
+  <StatsReport_MeleeDPSExplanation>DPS = آسیب تن به تن * شانس برخورد تن به تن / زمان انتظار بر حسب ثانیه</StatsReport_MeleeDPSExplanation>
   <!-- EN: Melee damage -->
   <StatsReport_MeleeDamage>آسیب تن به تن</StatsReport_MeleeDamage>
   <!-- EN: Cooldown -->
-  <StatsReport_Cooldown>زمان خنک شدن</StatsReport_Cooldown>
+  <StatsReport_Cooldown>زمان انتظار</StatsReport_Cooldown>
   <!-- EN: Melee hit chance -->
-  <StatsReport_MeleeHitChance>شانس برخورد تن به تن</StatsReport_MeleeHitChance>
+  <StatsReport_MeleeHitChance>شانس برخورد نبرد نزدیک</StatsReport_MeleeHitChance>
   <!-- EN: {0} s -->
   <StatsReport_CooldownFormat>{0} ثانیه</StatsReport_CooldownFormat>
   <!-- EN: Blocked by fences -->
@@ -146,7 +146,7 @@
   <StatsReport_OptimalRoom>اتاق بهینه</StatsReport_OptimalRoom>
 
   <!-- EN: Possible offsets -->
-  <StatReport_PossibleOffsets>افست‌های ممکن</StatReport_PossibleOffsets>
+  <StatReport_PossibleOffsets>تغییراتی ممکن</StatReport_PossibleOffsets>
   <!-- EN: Room impressiveness -->
   <StatsReport_RoomImpressiveness>تاثیرگذاری اتاق</StatsReport_RoomImpressiveness>
   <!-- EN: Lit -->
@@ -185,7 +185,7 @@
   <!-- EN: Stuff -->
   <Stat_Stuff_Name>ماده</Stat_Stuff_Name>
   <!-- EN: The stuff this thing is made of. This affects many other stats, including weapon damage, apparel armor and insulation, item and building hit points, beauty, market value, and much more. -->
-  <Stat_Stuff_Desc>ماده‌ای که این چیز از آن ساخته شده است. این بر بسیاری از آمار دیگر تأثیر می‌گذارد، از جمله آسیب سلاح، زره و عایق لباس، نقاط ضربه آیتم و ساختمان، زیبایی، ارزش بازار و موارد دیگر.</Stat_Stuff_Desc>
+  <Stat_Stuff_Desc>ماده‌ای که این چیز از آن ساخته شده است. این بر بسیاری از آمار دیگر تأثیر می‌گذارد، از جمله آسیب سلاح، زره و عایق لباس، دوام آیتم و ساختمان، زیبایی، ارزش بازار و موارد دیگر.</Stat_Stuff_Desc>
   <!-- EN: Weapon -->
   <Stat_Weapon_Name>سلاح</Stat_Weapon_Name>
   <!-- EN: The weapon used by this turret. -->
@@ -319,21 +319,21 @@
   <!-- EN: The amount of pain caused by this condition. -->
   <Stat_Hediff_Pain_Desc>مقدار دردی که این وضعیت ایجاد می‌کند.</Stat_Hediff_Pain_Desc>
   <!-- EN: The offset in efficiency applied to body parts affected by this. -->
-  <Stat_Hediff_PartEfficiency_Desc>افست در کارایی اعمال شده بر اعضای بدن تحت تأثیر این.</Stat_Hediff_PartEfficiency_Desc>
+  <Stat_Hediff_PartEfficiency_Desc>تأثیر در کارایی اعمال شده بر اعضای بدن تحت تأثیر این.</Stat_Hediff_PartEfficiency_Desc>
   <!-- EN: How efficiently this functions compared to a natural body part. -->
   <Stat_Hediff_PartEfficiencyAbsolute_Desc>این چقدر در مقایسه با یک عضو بدن طبیعی کارآمد عمل می‌کند.</Stat_Hediff_PartEfficiencyAbsolute_Desc>
   <!-- EN: The mental abilities this affects. -->
   <Stat_Hediff_Affects_Desc>توانایی‌های ذهنی که این تحت تأثیر قرار می‌دهد.</Stat_Hediff_Affects_Desc>
   <!-- EN: Hunger rate offset -->
-  <Stat_Hediff_HungerRateOffset_Name>افست نرخ گرسنگی</Stat_Hediff_HungerRateOffset_Name>
+  <Stat_Hediff_HungerRateOffset_Name>تأثیر نرخ گرسنگی</Stat_Hediff_HungerRateOffset_Name>
   <!-- EN: A multiplier on the rate at which the food need depletes. -->
   <Stat_Hediff_HungerRateFactor_Desc>ضریبی بر نرخی که نیاز به غذا کاهش می‌یابد.</Stat_Hediff_HungerRateFactor_Desc>
   <!-- EN: An offset on the rate at which the food need depletes. -->
-  <Stat_Hediff_HungerRateOffset_Desc>افستی بر نرخی که نیاز به غذا کاهش می‌یابد.</Stat_Hediff_HungerRateOffset_Desc>
+  <Stat_Hediff_HungerRateOffset_Desc>تأثیری بر نرخی که نیاز به غذا کاهش می‌یابد.</Stat_Hediff_HungerRateOffset_Desc>
   <!-- EN: Sleep fall rate -->
   <Stat_Hediff_TirednessOffset_Name>نرخ کاهش استراحت</Stat_Hediff_TirednessOffset_Name>
   <!-- EN: An offset applied to the rate at which the creature's sleep need falls. -->
-  <Stat_Hediff_TirednessOffset_Desc>افستی که بر نرخی که نیاز به خواب موجود کاهش می‌یابد اعمال می‌شود.</Stat_Hediff_TirednessOffset_Desc>
+  <Stat_Hediff_TirednessOffset_Desc>تأثیری که بر نرخی که نیاز به خواب موجود کاهش می‌یابد اعمال می‌شود.</Stat_Hediff_TirednessOffset_Desc>
   <!-- EN: A multiplier applied to the rate at which the creature's sleep need falls. -->
   <Stat_Hediff_TirednessFactor_Desc>ضریبی که بر نرخی که نیاز به خواب موجود کاهش می‌یابد اعمال می‌شود.</Stat_Hediff_TirednessFactor_Desc>
   <!-- EN: Whether or not this will prevent infections. -->

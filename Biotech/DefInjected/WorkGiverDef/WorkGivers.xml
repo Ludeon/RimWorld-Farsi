@@ -6,7 +6,7 @@
   <!-- EN: feeding -->
   <BottleFeedBaby.gerund>تغذیه</BottleFeedBaby.gerund>
   <!-- EN: feed -->
-  <BottleFeedBaby.verb>خوراک</BottleFeedBaby.verb>
+  <BottleFeedBaby.verb>شیر دادن</BottleFeedBaby.verb>
   
   <!-- EN: breastfeed babies -->
   <BreastfeedBaby.label>به نوزادان شیر بدهید</BreastfeedBaby.label>
@@ -37,14 +37,14 @@
   <CarryToGeneExtractor.verb>استخراج ژن</CarryToGeneExtractor.verb>
   
   <!-- EN: carry to growth vat -->
-  <CarryToGrowthVat.label>حمل به vat رشد</CarryToGrowthVat.label>
+  <CarryToGrowthVat.label>حمل به مخزن رشد</CarryToGrowthVat.label>
   <!-- EN: growing -->
   <CarryToGrowthVat.gerund>در حال رشد</CarryToGrowthVat.gerund>
   <!-- EN: grow -->
   <CarryToGrowthVat.verb>رشد کنند</CarryToGrowthVat.verb>
   
   <!-- EN: carry to subcore scanner -->
-  <CarryToSubcoreScanner.label>حمل به اسکنر زیر هسته</CarryToSubcoreScanner.label>
+  <CarryToSubcoreScanner.label>حمل به اسکنر هسته فرعی</CarryToSubcoreScanner.label>
   <!-- EN: carrying -->
   <CarryToSubcoreScanner.gerund>حمل کردن</CarryToSubcoreScanner.gerund>
   <!-- EN: carry -->
@@ -58,7 +58,7 @@
   <ChildcarerTeach.verb>آموزش دهید</ChildcarerTeach.verb>
   
   <!-- EN: clean pollution -->
-  <CleanClearPollution.label>آلودگی پاک</CleanClearPollution.label>
+  <CleanClearPollution.label>پاک کردن آلودگی</CleanClearPollution.label>
   <!-- EN: cleaning pollution -->
   <CleanClearPollution.gerund>پاکسازی آلودگی</CleanClearPollution.gerund>
   <!-- EN: clean pollution -->
@@ -81,7 +81,7 @@
   <!-- EN: make things at mech gestator -->
   <DoBillsMechGestator.label>ایجاد چیزها در مرکز تولید</DoBillsMechGestator.label>
   <!-- EN: working at -->
-  <DoBillsMechGestator.gerund>کار در</DoBillsMechGestator.gerund>
+  <DoBillsMechGestator.gerund>کار کردن در</DoBillsMechGestator.gerund>
   <!-- EN: work at -->
   <DoBillsMechGestator.verb>کار در</DoBillsMechGestator.verb>
   
@@ -107,7 +107,7 @@
   <EnterGeneExtractor.verb>وارد کنید</EnterGeneExtractor.verb>
   
   <!-- EN: enter growth vat -->
-  <EnterGrowthVat.label>مشروب رشد را وارد کنید</EnterGrowthVat.label>
+  <EnterGrowthVat.label>ورود به مخزن رشد</EnterGrowthVat.label>
   <!-- EN: entering -->
   <EnterGrowthVat.gerund>وارد شدن</EnterGrowthVat.gerund>
   <!-- EN: enter -->
@@ -128,11 +128,11 @@
   <FeedHemogen.verb>تجویز هموژن به</FeedHemogen.verb>
   
   <!-- EN: haul mechs to charger -->
-  <HaulMechsToCharger.label>ماشین‌ها را به شارژر حمل کنید</HaulMechsToCharger.label>
+  <HaulMechsToCharger.label>حمل مکانوید به شارژر</HaulMechsToCharger.label>
   <!-- EN: hauling -->
   <HaulMechsToCharger.gerund>حمل و نقل</HaulMechsToCharger.gerund>
   <!-- EN: haul -->
-  <HaulMechsToCharger.verb>حمل و نقل</HaulMechsToCharger.verb>
+  <HaulMechsToCharger.verb>حمل</HaulMechsToCharger.verb>
   
   <!-- EN: haul resources to carrier -->
   <HaulToCarrier.label>حمل و نقل منابع به حامل</HaulToCarrier.label>
@@ -149,14 +149,14 @@
   <HaulToGeneBank.verb>بانک</HaulToGeneBank.verb>
   
   <!-- EN: carry to growth vat -->
-  <HaulToGrowthVat.label>حمل به vat رشد</HaulToGrowthVat.label>
+  <HaulToGrowthVat.label>حمل به مخزن رشد</HaulToGrowthVat.label>
   <!-- EN: filling -->
   <HaulToGrowthVat.gerund>پر کردن</HaulToGrowthVat.gerund>
   <!-- EN: fill -->
   <HaulToGrowthVat.verb>پر کردن</HaulToGrowthVat.verb>
   
   <!-- EN: haul resources to subcore scanner -->
-  <HaulToSubcoreScanner.label>منابع را به اسکنر زیر هسته منتقل کنید</HaulToSubcoreScanner.label>
+  <HaulToSubcoreScanner.label>انتقال منابع به اسکنر زیرهسته</HaulToSubcoreScanner.label>
   <!-- EN: hauling to -->
   <HaulToSubcoreScanner.gerund>حمل به</HaulToSubcoreScanner.gerund>
   <!-- EN: haul to -->

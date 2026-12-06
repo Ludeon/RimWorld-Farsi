@@ -23,7 +23,7 @@
   <!-- EN: burner charge -->
   <BioferriteBurner.abilityProps.chargeNoun>شارژ مشعل</BioferriteBurner.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
-  <BioferriteBurner.abilityProps.cooldownGerund>در خنک شدن</BioferriteBurner.abilityProps.cooldownGerund>
+  <BioferriteBurner.abilityProps.cooldownGerund>در زمان انتظار</BioferriteBurner.abilityProps.cooldownGerund>
   <!-- EN: fiery -->
   <BioferriteBurner.traitAdjectives.0>آتشین</BioferriteBurner.traitAdjectives.0>
   <!-- EN: flame -->
@@ -89,7 +89,7 @@
   <!-- EN: shell -->
   <EMPLauncher.abilityProps.chargeNoun>پوسته</EMPLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
-  <EMPLauncher.abilityProps.cooldownGerund>در خنک شدن</EMPLauncher.abilityProps.cooldownGerund>
+  <EMPLauncher.abilityProps.cooldownGerund>در زمان انتظار</EMPLauncher.abilityProps.cooldownGerund>
   <!-- EN: EMP -->
   <EMPLauncher.traitAdjectives.0>الکترومغناطیسی (EMP)</EMPLauncher.traitAdjectives.0>
   <!-- EN: disabling -->
@@ -104,7 +104,7 @@
   <!-- EN: charge -->
   <EMPPulser.abilityProps.chargeNoun>شارژ</EMPPulser.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
-  <EMPPulser.abilityProps.cooldownGerund>در خنک شدن</EMPPulser.abilityProps.cooldownGerund>
+  <EMPPulser.abilityProps.cooldownGerund>در زمان انتظار</EMPPulser.abilityProps.cooldownGerund>
   <!-- EN: pulse -->
   <EMPPulser.traitAdjectives.0>نبض</EMPPulser.traitAdjectives.0>
   <!-- EN: EMP -->
@@ -166,7 +166,7 @@
   <!-- EN: grenade -->
   <GrenadeLauncher.abilityProps.chargeNoun>نارنجک</GrenadeLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
-  <GrenadeLauncher.abilityProps.cooldownGerund>در خنک شدن</GrenadeLauncher.abilityProps.cooldownGerund>
+  <GrenadeLauncher.abilityProps.cooldownGerund>در زمان انتظار</GrenadeLauncher.abilityProps.cooldownGerund>
   <!-- EN: explosive -->
   <GrenadeLauncher.traitAdjectives.0>مواد منفجره</GrenadeLauncher.traitAdjectives.0>
   
@@ -218,7 +218,7 @@
   <!-- EN: shell -->
   <IncendiaryLauncher.abilityProps.chargeNoun>پوسته</IncendiaryLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
-  <IncendiaryLauncher.abilityProps.cooldownGerund>در خنک شدن</IncendiaryLauncher.abilityProps.cooldownGerund>
+  <IncendiaryLauncher.abilityProps.cooldownGerund>در زمان انتظار</IncendiaryLauncher.abilityProps.cooldownGerund>
   <!-- EN: fiery -->
   <IncendiaryLauncher.traitAdjectives.0>آتشین</IncendiaryLauncher.traitAdjectives.0>
   <!-- EN: flame -->
@@ -278,7 +278,7 @@
   <!-- EN: This weapon is much lighter than normal, lowering its aiming time. -->
   <Lightweight.description>این سلاح بسیار سبک‌تر از حالت عادی است و زمان هدف گیری آن را کاهش می‌دهد.</Lightweight.description>
   <!-- EN: light -->
-  <Lightweight.traitAdjectives.0>نور</Lightweight.traitAdjectives.0>
+  <Lightweight.traitAdjectives.0>سبک</Lightweight.traitAdjectives.0>
   <!-- EN: quickdraw -->
   <Lightweight.traitAdjectives.1>کشیدن سریع</Lightweight.traitAdjectives.1>
   
@@ -287,7 +287,7 @@
   <!-- EN: This bow is adept at firing lightweight arrows. They fly farther but deal less damage. -->
   <LightweightArrows.description>این کمان در پرتاب تیرهای سبک مهارت دارد. آنها دورتر پرواز می‌کنند اما آسیب کمتری وارد می‌کنند.</LightweightArrows.description>
   <!-- EN: light -->
-  <LightweightArrows.traitAdjectives.0>نور</LightweightArrows.traitAdjectives.0>
+  <LightweightArrows.traitAdjectives.0>سبک</LightweightArrows.traitAdjectives.0>
   <!-- EN: longreach -->
   <LightweightArrows.traitAdjectives.1>طولانی مدت</LightweightArrows.traitAdjectives.1>
   
@@ -441,7 +441,7 @@
   <!-- EN: shell -->
   <SmokeLauncher.abilityProps.chargeNoun>پوسته</SmokeLauncher.abilityProps.chargeNoun>
   <!-- EN: on cooldown -->
-  <SmokeLauncher.abilityProps.cooldownGerund>در خنک شدن</SmokeLauncher.abilityProps.cooldownGerund>
+  <SmokeLauncher.abilityProps.cooldownGerund>در زمان انتظار</SmokeLauncher.abilityProps.cooldownGerund>
   <!-- EN: smoke -->
   <SmokeLauncher.traitAdjectives.0>دود</SmokeLauncher.traitAdjectives.0>
   <!-- EN: concealing -->

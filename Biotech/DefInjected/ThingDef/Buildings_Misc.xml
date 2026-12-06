@@ -7,7 +7,7 @@
   <BandNode.description>تقویت کننده سیگنال باند مکانیکی گره های باند باید بر روی یک مکانیتور خاص تنظیم شوند. با این کار، 1 پهنای باند به کل پهنای باند آن مکانیتور اضافه می‌شود و به آن‌ها امکان می‌دهد مکانیسم‌های بیشتری را کنترل کنند.\n\nزمانی که یک گره باند ساخته شد، می‌توان آن را به سرعت روی یک مکانیتور تنظیم کرد. با این حال، تنظیم مجدد یک گره باند به یک مکانیکور متفاوت به میزان قابل توجهی زمان می‌برد.</BandNode.description>
   
   <!-- EN: mechband antenna -->
-  <BurnoutMechlinkBooster.label>آنتن mechband</BurnoutMechlinkBooster.label>
+  <BurnoutMechlinkBooster.label>آنتن باند مکانوید</BurnoutMechlinkBooster.label>
   <!-- EN: A mech-band signaling device. When activated, it puts out a powerful mech signal pulse, which will attract an ultra-heavy feral mechanoid to attack with its escorts. If you can defeat it, you can collect special technologies from its corpse. The signal pulse burns out the transmitter, so this building can only be used once. -->
   <BurnoutMechlinkBooster.description>دستگاه سیگنال دهی باند مکانیکی. هنگامی که فعال می‌شود، یک پالس سیگنال مکانیکی قدرتمند را منتشر می‌کند که یک مکانوید وحشی فوق سنگین را برای حمله با اسکورت خود جذب می‌کند. اگر بتوانید آن را شکست دهید، می‌توانید فناوری‌های خاصی را از جسد آن جمع‌آوری کنید. پالس سیگنال فرستنده را می‌سوزاند، بنابراین این ساختمان فقط یک بار قابل استفاده است.</BurnoutMechlinkBooster.description>
   <!-- EN: Summon warqueen threat -->
@@ -24,7 +24,7 @@
   <GeneBank.description>این ساختمان می‌تواند بسته‌های ژنی را ذخیره کند و در صورت قرار گرفتن در نزدیکی مونتاژکننده ژن، آنها را برای ایجاد زنوژرم‌های جدید قابل استفاده کند. کتابخانه‌های ژنی بزرگ به بانک‌های ژنی زیادی نیاز دارند.\n\nوقتی بانک‌های ژن فعال می‌شوند، از خراب شدن بسته‌های ژنی جلوگیری می‌کنند و به تدریج خرابی را ترمیم می‌کنند.</GeneBank.description>
   
   <!-- EN: gene extractor -->
-  <GeneExtractor.label>استخراج کننده ژن</GeneExtractor.label>
+  <GeneExtractor.label>استخراج‌کننده ژن</GeneExtractor.label>
   <!-- EN: An automated surgery machine that can extract a person's genes and create a genepack from them. The extracted genes will be randomly selected from the person's xenogenes and germline genes. You can force someone into the machine, but they won't like it.\n\nExtracting a person's genes while their genes are currently regrowing will kill them. Otherwise, gene extraction causes no lasting harm.\n\nGenes that require archite capsules are too complex to be extracted. -->
   <GeneExtractor.description>یک دستگاه جراحی خودکار که می‌تواند ژن های فرد را استخراج کرده و از آنها یک بسته ژنی ایجاد کند. ژن‌های استخراج‌شده به‌طور تصادفی از بین ژن‌های زنوژن و ژرملاین فرد انتخاب می‌شوند. می‌توانید فردی را به زور وارد دستگاه کنید، اما او این کار را دوست ندارد.\n\nاستخراج ژن‌های یک فرد در حالی که ژن‌هایش در حال حاضر دوباره رشد می‌کنند، او را می‌کشد. در غیر این صورت، استخراج ژن هیچ آسیب ماندگاری ایجاد نمی‌کند.\n\nژن‌هایی که به کپسول‌های آرشیت نیاز دارند برای استخراج بسیار پیچیده هستند.</GeneExtractor.description>
   
@@ -78,7 +78,7 @@
   <ToxifierGenerator.description>این ژنراتور الکتریکی در حالی که انرژی تولید می‌کند، زمین را در شعاع اطراف خود بسیار آهسته آلوده می‌کند. اگر تمام زمین در شعاع آلوده باشد، ژنراتور خاموش می‌شود.</ToxifierGenerator.description>
   
   <!-- EN: IED tox trap -->
-  <TrapIED_ToxGas.label>تله سموم IED</TrapIED_ToxGas.label>
+  <TrapIED_ToxGas.label>تله گاز سمی</TrapIED_ToxGas.label>
   <!-- EN: A pair of tox gas shells connected to a trigger which detonates on touch or bullet impact. Since it is hidden in the surrounding terrain, it cannot be placed adjacent to other traps. Animals can sense these when calm. -->
   <TrapIED_ToxGas.description>یک جفت گلوله گاز سمی متصل به یک ماشه که در اثر ضربه یا برخورد گلوله منفجر می‌شود. از آنجایی که در زمین های اطراف پنهان است، نمی‌توان آن را در مجاورت سایر تله‌ها قرار داد. حیوانات وقتی آرام باشند می‌توانند اینها را حس کنند.</TrapIED_ToxGas.description>
   

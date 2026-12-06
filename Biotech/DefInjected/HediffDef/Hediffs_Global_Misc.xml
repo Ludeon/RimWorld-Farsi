@@ -10,15 +10,15 @@
   <!-- EN: that are life threatening without exceptional medical care and glitterworld medicine. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>که بدون مراقبت های پزشکی استثنایی و پزشکی دنیای پر زرق و برق تهدید کننده زندگی هستند.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.descriptionExtra>
   <!-- EN: grave -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>قبر</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>جدی</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.0.labelPrefix>
   <!-- EN: that are life threatening without good medical care and standard medicine. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>که بدون مراقبت های پزشکی خوب و داروهای استاندارد تهدید کننده زندگی هستند.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.descriptionExtra>
   <!-- EN: bad -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>بد</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>بدحالت</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.1.labelPrefix>
   <!-- EN: that can be life threatening without basic medicine and tending. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>که بدون دارو و مراقبت اولیه می‌تواند زندگی را تهدید کند.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.descriptionExtra>
   <!-- EN: common -->
-  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>مشترک</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>
+  <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>معمول</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.2.labelPrefix>
   <!-- EN: which make the baby slightly ill but, at this rate, they will recover on their own. -->
   <InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>که نوزاد را کمی بیمار می‌کند، اما با این سرعت، خود به خود بهبود می‌یابند.</InfantIllness.comps.HediffComp_RandomizeSeverityPhases.phases.3.descriptionExtra>
   <!-- EN: mild -->
@@ -26,13 +26,13 @@
   <!-- EN: Effects of various birth complications -->
   <InfantIllness.descriptionShort>اثرات انواع عوارض زایمان</InfantIllness.descriptionShort>
   <!-- EN: minor -->
-  <InfantIllness.stages.minor.label>جزئی</InfantIllness.stages.minor.label>
+  <InfantIllness.stages.minor.label>خفیف</InfantIllness.stages.minor.label>
   <!-- EN: major -->
-  <InfantIllness.stages.major.label>اصلی</InfantIllness.stages.major.label>
+  <InfantIllness.stages.major.label>شدید</InfantIllness.stages.major.label>
   <!-- EN: extreme -->
-  <InfantIllness.stages.extreme-0.label>افراطی</InfantIllness.stages.extreme-0.label>
+  <InfantIllness.stages.extreme-0.label>بحرانی</InfantIllness.stages.extreme-0.label>
   <!-- EN: extreme -->
-  <InfantIllness.stages.extreme-1.label>افراطی</InfantIllness.stages.extreme-1.label>
+  <InfantIllness.stages.extreme-1.label>بحرانی</InfantIllness.stages.extreme-1.label>
   
   <!-- EN: lactating -->
   <Lactating.label>شیردهی</Lactating.label>
@@ -62,7 +62,7 @@
   <!-- EN: This creature has been energized by exposure to pollution. -->
   <PollutionStimulus.descriptionShort>این موجود با قرار گرفتن در معرض آلودگی انرژی گرفته است.</PollutionStimulus.descriptionShort>
   <!-- EN: minor -->
-  <PollutionStimulus.stages.minor.label>جزئی</PollutionStimulus.stages.minor.label>
+  <PollutionStimulus.stages.minor.label>خفیف</PollutionStimulus.stages.minor.label>
   <!-- EN: moderate -->
   <PollutionStimulus.stages.moderate.label>متوسط</PollutionStimulus.stages.moderate.label>
   <!-- EN: maximum -->
@@ -92,7 +92,7 @@
   <PregnancyLaborPushing.description>نوزاد در حال پایین آمدن از کانال زایمان است و مادر میل شدیدی برای هل دادن دارد. تولد نزدیک است.</PregnancyLaborPushing.description>
   
   <!-- EN: pregnancy mood -->
-  <PregnancyMood.label>خلق و خوی بارداری</PregnancyMood.label>
+  <PregnancyMood.label>روحیه بارداری</PregnancyMood.label>
   <!-- EN: This common side effect of pregnancy represents a rising and falling mood caused by unbalanced hormones. -->
   <PregnancyMood.description>این عارضه جانبی رایج بارداری نشان دهنده افزایش و کاهش روحیه ناشی از هورمون‌های نامتعادل است.</PregnancyMood.description>
   

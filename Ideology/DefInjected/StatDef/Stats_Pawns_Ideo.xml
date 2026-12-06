@@ -27,12 +27,12 @@
   <MeleeDodgeChanceIndoorsLitOffset.description>افزایش شانس طفره نزدیک اگر هدف در داخل و روشن باشد.</MeleeDodgeChanceIndoorsLitOffset.description>
   
   <!-- EN: melee dodge chance outdoors night -->
-  <MeleeDodgeChanceOutdoorsDarkOffset.label>شانس طفره نزدیک بیرون شب</MeleeDodgeChanceOutdoorsDarkOffset.label>
+  <MeleeDodgeChanceOutdoorsDarkOffset.label>شانس طفره نزدیک بیرون شبانه</MeleeDodgeChanceOutdoorsDarkOffset.label>
   <!-- EN: An offset on melee dodge chance if the target is outdoors at night. -->
   <MeleeDodgeChanceOutdoorsDarkOffset.description>افزایش شانس طفره نزدیک اگر هدف در بیرون در شب باشد.</MeleeDodgeChanceOutdoorsDarkOffset.description>
   
   <!-- EN: melee dodge chance outdoors day -->
-  <MeleeDodgeChanceOutdoorsLitOffset.label>شانس طفره نزدیک بیرون روز</MeleeDodgeChanceOutdoorsLitOffset.label>
+  <MeleeDodgeChanceOutdoorsLitOffset.label>شانس طفره نزدیک بیرون روزانه</MeleeDodgeChanceOutdoorsLitOffset.label>
   <!-- EN: An offset on melee dodge chance if the target is outdoors during the day. -->
   <MeleeDodgeChanceOutdoorsLitOffset.description>افزایش شانس طفره نزدیک اگر هدف در بیرون در روز باشد.</MeleeDodgeChanceOutdoorsLitOffset.description>
   
@@ -77,7 +77,7 @@
   <ShootingAccuracyOutdoorsLitOffset.description>افزایش دقت تیراندازی اگر هدف در بیرون در روز باشد.</ShootingAccuracyOutdoorsLitOffset.description>
   
   <!-- EN: ideoligion spread chance -->
-  <SocialIdeoSpreadFrequencyFactor.label>شانس گسترش آیین</SocialIdeoSpreadFrequencyFactor.label>
+  <SocialIdeoSpreadFrequencyFactor.label>احتمال گسترش آیین</SocialIdeoSpreadFrequencyFactor.label>
   <!-- EN: A multiplier on the chance that this person will try to convert other people to their own ideoligion. -->
   <SocialIdeoSpreadFrequencyFactor.description>ضریبی برای شانسی که این شخص سعی کند دیگران را به آیین خودش تبدیل کند.</SocialIdeoSpreadFrequencyFactor.description>
   

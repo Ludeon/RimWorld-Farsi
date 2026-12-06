@@ -23,7 +23,7 @@
   <ArmorRating_Sharp.labelForFullStatList>Armor - Sharp (آمار زره)</ArmorRating_Sharp.labelForFullStatList>
   
   <!-- EN: Shield max energy -->
-  <EnergyShieldEnergyMax.label>محافظت از حداکثر انرژی</EnergyShieldEnergyMax.label>
+  <EnergyShieldEnergyMax.label>حداکثر ظرفیت انرژی سپر</EnergyShieldEnergyMax.label>
   <!-- EN: The maximum energy a shield can have at one time.\n\nMore energy absorbs more damage. -->
   <EnergyShieldEnergyMax.description>حداکثر انرژی که یک سپر می‌تواند در یک زمان داشته باشد.\n\nانرژی بیشتر آسیب بیشتری را جذب می‌کند.</EnergyShieldEnergyMax.description>
   
@@ -35,7 +35,7 @@
   <EnergyShieldRechargeRate.formatString>{0}/s</EnergyShieldRechargeRate.formatString>
   
   <!-- EN: equip delay -->
-  <EquipDelay.label>تاخیر تجهیز</EquipDelay.label>
+  <EquipDelay.label>تأخیر در تجهیز</EquipDelay.label>
   <!-- EN: The time it takes to equip and unequip this item. -->
   <EquipDelay.description>زمان لازم برای تجهیز و عدم تجهیز این آیتم.</EquipDelay.description>
   <!-- EN: {0} s -->
@@ -63,12 +63,12 @@
   <PackRadius.formatString>{0} c</PackRadius.formatString>
   
   <!-- EN: Armor - Material effect multiplier -->
-  <StuffEffectMultiplierArmor.label>زره - ضرب کننده اثر مواد</StuffEffectMultiplierArmor.label>
+  <StuffEffectMultiplierArmor.label>زره - ضریب اثر مواد</StuffEffectMultiplierArmor.label>
   
   <!-- EN: Insulation - Cold - Material effect multiplier -->
-  <StuffEffectMultiplierInsulation_Cold.label>عایق - سرما - افزایش اثر مواد</StuffEffectMultiplierInsulation_Cold.label>
+  <StuffEffectMultiplierInsulation_Cold.label>عایق - سرما - ضرب کننده اثر مواد</StuffEffectMultiplierInsulation_Cold.label>
   
   <!-- EN: Insulation - Heat - Material effect multiplier -->
-  <StuffEffectMultiplierInsulation_Heat.label>عایق - گرما - افزایش اثر مواد</StuffEffectMultiplierInsulation_Heat.label>
+  <StuffEffectMultiplierInsulation_Heat.label>عایق - گرما - ضرب کننده اثر مواد</StuffEffectMultiplierInsulation_Heat.label>
   
 </LanguageData>

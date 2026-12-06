@@ -23,7 +23,7 @@
   </AdvancedPsychicRituals.generalRules.rulesStrings>
   
   <!-- EN: atmospheric heater -->
-  <AtmosphericHeater.label>گرم‌کن جوی</AtmosphericHeater.label>
+  <AtmosphericHeater.label>گرم‌کننده اتمسفری</AtmosphericHeater.label>
   <!-- EN: Build bioferrite-powered heaters that produce enough heat to warm an entire region. -->
   <AtmosphericHeater.description>ساخت گرم‌کن‌های بیوفریتی که گرمای کافی برای گرم کردن یک منطقه کامل تولید می‌کنند.</AtmosphericHeater.description>
   <!-- EN:
@@ -46,7 +46,7 @@
   </AtmosphericHeater.generalRules.rulesStrings>
   
   <!-- EN: void provocation -->
-  <BasicPsychicRituals.label>مراسم روانی اولیه</BasicPsychicRituals.label>
+  <BasicPsychicRituals.label>تحریک خلأ</BasicPsychicRituals.label>
   <!-- EN: Build a psychic ritual spot and perform psychic rituals. Use the void provocation ritual to discover new entities. -->
   <BasicPsychicRituals.description>ساخت نقطه مراسم روانی و اجرای مراسم روانی. از مراسم تحریک خلأ برای کشف موجودات جدید استفاده کنید.</BasicPsychicRituals.description>
   <!-- EN:
@@ -94,7 +94,7 @@
   </BioferriteExtraction.generalRules.rulesStrings>
   
   <!-- EN: bioferrite generator -->
-  <BioferriteGenerator.label>مولد بیوفریت</BioferriteGenerator.label>
+  <BioferriteGenerator.label>ژنراتور بیوفریت</BioferriteGenerator.label>
   <!-- EN: Build power generators that burn bioferrite as a fuel. -->
   <BioferriteGenerator.description>ساخت مولدهای برقی که بیوفریت را به عنوان سوخت می‌سوزانند.</BioferriteGenerator.description>
   <!-- EN:
@@ -119,7 +119,7 @@
   </BioferriteGenerator.generalRules.rulesStrings>
   
   <!-- EN: bioferrite harvester -->
-  <BioferriteHarvesting.label>برداشت بیوفریت</BioferriteHarvesting.label>
+  <BioferriteHarvesting.label>برداشت‌گر بیوفریت</BioferriteHarvesting.label>
   <!-- EN: Build bioferrite harvesters that automatically extract bioferrite from captured entities. Produces more bioferrite than manual extraction. -->
   <BioferriteHarvesting.description>ساخت برداشت‌کننده‌های بیوفریت که به طور خودکار بیوفریت از موجودات دستگیر شده استخراج می‌کنند. بیوفریت بیشتری نسبت به استخراج دستی تولید می‌کند.</BioferriteHarvesting.description>
   <!-- EN:
@@ -186,7 +186,7 @@
   </BioferriteShaping.generalRules.rulesStrings>
   
   <!-- EN: bliss lobotomy -->
-  <BlissLobotomy.label>لوبوتومی خوشحال</BlissLobotomy.label>
+  <BlissLobotomy.label>لوبوتومی سرخوشی</BlissLobotomy.label>
   <!-- EN: Perform a surgery that lobotomizes a person, making them happier while rendering them incapable of intellectual and skilled labor. -->
   <BlissLobotomy.description>اجرای جراحی که فردی را لوبوتومی می‌کند و خوشحال‌ترش می‌کند در حالی که او را غیرقادر به کار فکری و ماهر می‌سازد.</BlissLobotomy.description>
   <!-- EN:
@@ -228,7 +228,7 @@
   </BloodRain.generalRules.rulesStrings>
   
   <!-- EN: brainwipe -->
-  <Brainwipe.label>پاکسازی مغز</Brainwipe.label>
+  <Brainwipe.label>پاک‌سازی ذهن</Brainwipe.label>
   <!-- EN: Perform a psychic ritual which erases much of a person's episodic memories. Traumatic events will be forgotten. Resistant prisoners will become easier to recruit. Allows recruiting unwaveringly loyal prisoners. -->
   <Brainwipe.description>اجرای مراسم روانی که بخش زیادی از خاطرات دوره‌ای فرد را پاک می‌کند. رویدادهای تروماتیک فراموش خواهند شد. زندانیان مقاوم راحت‌تر جذب می‌شوند. امکان جذب زندانیان وفادار بی‌دریغ را فراهم می‌کند.</Brainwipe.description>
   <!-- EN:
@@ -276,7 +276,7 @@
   </Chronophagy.generalRules.rulesStrings>
   
   <!-- EN: deadlife dust -->
-  <DeadlifeDust.label>گرد و غبار زندگی مرده</DeadlifeDust.label>
+  <DeadlifeDust.label>غبار زندگی مرده</DeadlifeDust.label>
   <!-- EN: Craft devices that produce clouds of microscopic archites. The archites can reanimate corpses to produce deadly shamblers that will only attack your enemies. -->
   <DeadlifeDust.description>ساخت دستگاه‌هایی که ابرهایی از معماری‌های میکروسکوپی تولید می‌کنند. معماری‌ها می‌توانند اجساد را زنده کنند تا مرگ‌روهای کشنده تولید کنند که فقط به دشمنان شما حمله می‌کنند.</DeadlifeDust.description>
   <!-- EN:
@@ -347,7 +347,7 @@
   </DisruptorFlares.generalRules.rulesStrings>
   
   <!-- EN: electroharvester -->
-  <Electroharvester.label>برداشت‌کننده الکتریکی</Electroharvester.label>
+  <Electroharvester.label>برداشت‌گر الکتریکی</Electroharvester.label>
   <!-- EN: Build a generator that draws electricity from contained entities. This process aggravates entities, making them harder to contain. -->
   <Electroharvester.description>ساخت مولدی که برق را از موجودات محبوس شده می‌گیرد. این فرآیند موجودات را تحریک می‌کند و نگهداری آنها را دشوارتر می‌سازد.</Electroharvester.description>
   <!-- EN:
@@ -542,7 +542,7 @@
   </MetalbloodSerum.generalRules.rulesStrings>
   
   <!-- EN: mind-numb serum -->
-  <MindNumbSerum.label>سرم بی‌حسی ذهن</MindNumbSerum.label>
+  <MindNumbSerum.label>سرم بی‌حس‌کننده ذهن</MindNumbSerum.label>
   <!-- EN: Synthesize a serum that stabilizes a person's mood, preventing mental breaks. -->
   <MindNumbSerum.description>سرمی را سنتز کنید که روحیه فرد را تثبیت می‌کند و از فروپاشی‌های روانی جلوگیری می‌کنه.</MindNumbSerum.description>
   <!-- EN:
@@ -590,7 +590,7 @@
   </MutationWeaponry.generalRules.rulesStrings>
   
   <!-- EN: neurosis pulse -->
-  <NeurosisPulse.label>پالس روان‌نژندی</NeurosisPulse.label>
+  <NeurosisPulse.label>پالس عصبی</NeurosisPulse.label>
   <!-- EN: Perform a psychic ritual that makes everyone in the region work faster but become more irritable. -->
   <NeurosisPulse.description>اجرای مراسم روانی که باعث می‌شود همه در منطقه سریع‌تر کار کنند اما تحریک‌پذیرتر شوند.</NeurosisPulse.description>
   <!-- EN:
@@ -780,7 +780,7 @@
   </SkipAbductionPlayer.generalRules.rulesStrings>
   
   <!-- EN: sleep suppressor -->
-  <SleepSuppressor.label>سرکوب‌کننده خواب</SleepSuppressor.label>
+  <SleepSuppressor.label>سرکوب‌گر خواب</SleepSuppressor.label>
   <!-- EN: Build shard-powered structures that stimulate those nearby to prevent fatigue. The device will irritate anyone nearby. -->
   <SleepSuppressor.description>ساخت سازه‌های نیرو گرفته از تکه که افراد نزدیک را تحریک می‌کنند تا از خستگی جلوگیری کنند. دستگاه هر کسی را در نزدیکی تحریک می‌کند.</SleepSuppressor.description>
   <!-- EN:

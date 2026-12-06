@@ -20,7 +20,7 @@
   <CarryingCapacity.description>مقدار چیزهایی که این موجود می‌تواند در دست‌ها، دهان یا دست‌کاری‌کننده‌های دیگر حمل کند.\n\nاین جدا از توانایی حمل بار در سفرهای بین‌جهانی طولانی است.</CarryingCapacity.description>
   
   <!-- EN: max comfortable temperature -->
-  <ComfyTemperatureMax.label>حداکثر دمای راحت</ComfyTemperatureMax.label>
+  <ComfyTemperatureMax.label>حداکثر دمای مطلوب</ComfyTemperatureMax.label>
   <!-- EN: Above this temperature, characters will be unhappy.\n\nSignificantly above this temperature, they will develop heatstroke and eventually die. -->
   <ComfyTemperatureMax.description>بالاتر از این دما، شخصیت‌ها ناراضی خواهند بود.\n\nبه طور قابل توجهی بالاتر از این دما، دچار گرمازدگی می‌شوند و در نهایت می‌میرند.</ComfyTemperatureMax.description>
   
@@ -52,7 +52,7 @@
   <FilthRate.description>این موجود چقدر کثیف تولید می‌کند.\n\nبهتر است حیوانات مولد کثیفی را در فضای باز یا روی تشک کاهی نگهداری کنید، جایی که کثیفی آنها مشکلی ندارد.</FilthRate.description>
   
   <!-- EN: flight cooldown -->
-  <FlightCooldown.label>خنک شدن پرواز</FlightCooldown.label>
+  <FlightCooldown.label>زمان انتظار پرواز</FlightCooldown.label>
   <!-- EN: The rest time needed before this creature can fly again. -->
   <FlightCooldown.description>زمان استراحت مورد نیاز برای این که این موجود بتواند دوباره پرواز کند.</FlightCooldown.description>
   <!-- EN: {0}s -->
@@ -79,7 +79,7 @@
   <InjuryHealingFactor.description>این ضریب بر میزان بهبودی آسیب یک فرد اعمال می‌شود.</InjuryHealingFactor.description>
   
   <!-- EN: recreation fall rate -->
-  <JoyFallRateFactor.label>نرخ سقوط تفریحی</JoyFallRateFactor.label>
+  <JoyFallRateFactor.label>نرخ کاهش تفریح</JoyFallRateFactor.label>
   <!-- EN: A multiplier on the speed that a person's recreation need falls. -->
   <JoyFallRateFactor.description>ضریب سرعتی که برای تفریح ​​یک فرد نیاز دارد کاهش می‌یابد.</JoyFallRateFactor.description>
   
@@ -130,7 +130,7 @@
   <MinimumHandlingSkill.description>این موجود را نمی‌توان اهلی کرد، آموزش داد یا توسط کسی که کمتر از این مهارت در حیوانات دارد، فرمان داد.</MinimumHandlingSkill.description>
   
   <!-- EN: move speed -->
-  <MoveSpeed.label>سرعت حرکت</MoveSpeed.label>
+  <MoveSpeed.label>سرعت جابجایی</MoveSpeed.label>
   <!-- EN: Speed of movement in cells per second. -->
   <MoveSpeed.description>سرعت حرکت در سلول‌ها در ثانیه</MoveSpeed.description>
   <!-- EN: {0} c/s -->

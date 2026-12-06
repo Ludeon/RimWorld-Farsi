@@ -12,7 +12,7 @@
   <CancerRate.description>ضریب افزایش احتمال ابتلای این فرد به سرطان در هر بازه زمانی معین.</CancerRate.description>
   
   <!-- EN: control taking time -->
-  <ControlTakingTime.label>زمان گرفتن را کنترل کنید</ControlTakingTime.label>
+  <ControlTakingTime.label>زمان تصاحب</ControlTakingTime.label>
   <!-- EN: How many seconds it will take for a mechanitor to take control of this mech. -->
   <ControlTakingTime.description>چند ثانیه طول می‌کشد تا یک مکانیک کنترل این ماشین را به دست بگیرد.</ControlTakingTime.description>
   <!-- EN: {0}s -->
@@ -24,7 +24,7 @@
   <Fertility.description>باروری بر شانس بارداری تأثیر می‌گذارد. شانس بارداری به باروری هر دو طرف بستگی دارد. این همچنین بر شانس کاشت موفقیت آمیز یک جنین در یک جانشین تأثیر می‌گذارد.</Fertility.description>
   
   <!-- EN: growth vat occupant speed -->
-  <GrowthVatOccupantSpeed.label>سرعت رشد ساکنان مالیات بر ارزش افزوده</GrowthVatOccupantSpeed.label>
+  <GrowthVatOccupantSpeed.label>سرعت رشد ساکن مخزن رشد</GrowthVatOccupantSpeed.label>
   <!-- EN: A multiplier on how quickly this person will grow when in a growth vat. -->
   <GrowthVatOccupantSpeed.description>ضریب افزایش سرعت رشد این شخص در زمانی که در یک خمره رشد است.</GrowthVatOccupantSpeed.description>
   
@@ -59,17 +59,17 @@
   <MechEnergyUsageFactor.description>یک ضریب در مورد سرعت مصرف یک مکانوید ذخایر انرژی خود در حین کار.</MechEnergyUsageFactor.description>
   
   <!-- EN: mech gestation speed -->
-  <MechFormingSpeed.label>سرعت حاملگی مکانیکی</MechFormingSpeed.label>
+  <MechFormingSpeed.label>سرعت پرورش مکانوید</MechFormingSpeed.label>
   <!-- EN: A multiplier on the speed at which this mechanitor can form new mechanoids at a gestator. -->
-  <MechFormingSpeed.description>ضریب سرعتی که این مکانیکور می‌تواند مکانیسم‌های جدیدی را در یک ژستور ایجاد کند.</MechFormingSpeed.description>
+  <MechFormingSpeed.description>ضریبی بر سرعت این مکانیتور در پرورش مکانویدهای جدید در دستگاه پرورش.</MechFormingSpeed.description>
   
   <!-- EN: mech remote repair distance -->
-  <MechRemoteRepairDistance.label>فاصله تعمیر از راه دور مکانیکی</MechRemoteRepairDistance.label>
+  <MechRemoteRepairDistance.label>برد تعمیر از راه دور مکانوید</MechRemoteRepairDistance.label>
   <!-- EN: How far away a mech can be during remote repair. -->
-  <MechRemoteRepairDistance.description>یک مکانیک در طول تعمیر از راه دور چقدر می‌تواند دور باشد.</MechRemoteRepairDistance.description>
+  <MechRemoteRepairDistance.description>حداکثر فاصله مجاز یک مکانوید برای تعمیر از راه دور.</MechRemoteRepairDistance.description>
   
   <!-- EN: mech remote shield distance -->
-  <MechRemoteShieldDistance.label>فاصله سپر از راه دور مکانیکی</MechRemoteShieldDistance.label>
+  <MechRemoteShieldDistance.label>برد سپر از راه دور مکانوید</MechRemoteShieldDistance.label>
   <!-- EN: The maximum range at which a mechanitor can place a shield on a mechanoid. -->
   <MechRemoteShieldDistance.description>حداکثر محدوده‌ای که یک [[mechanitor]] می‌تواند یک سپر را روی یک [[mechanoid]] قرار دهد.</MechRemoteShieldDistance.description>
   
@@ -79,7 +79,7 @@
   <MechRemoteShieldEnergy.description>انرژی یک سپر از راه دور هنگامی که توسط مکانیک ایجاد می‌شود خواهد داشت.</MechRemoteShieldEnergy.description>
   
   <!-- EN: mech repair speed -->
-  <MechRepairSpeed.label>سرعت تعمیر مکانیک</MechRepairSpeed.label>
+  <MechRepairSpeed.label>سرعت تعمیر مکانوید</MechRepairSpeed.label>
   <!-- EN: A multiplier on how fast a mechanitor can repair mechanoids. -->
   <MechRepairSpeed.description>ضریب افزایش سرعت مکانیکال که می‌تواند مکانیسم‌ها را تعمیر کند.</MechRepairSpeed.description>
   

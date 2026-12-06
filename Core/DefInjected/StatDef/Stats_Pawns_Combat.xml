@@ -17,7 +17,7 @@
   <MeleeArmorPenetration.description>میانگین نفوذ زره در تمام حملات در نبرد غوغا.\n\nاین آمار شامل سلاح‌هایی است که در حال حاضر استفاده می‌شوند.</MeleeArmorPenetration.description>
   
   <!-- EN: melee cooldown -->
-  <MeleeCooldownFactor.label>سرد شدن غوغا</MeleeCooldownFactor.label>
+  <MeleeCooldownFactor.label>زمان انتظار نبرد نزدیک</MeleeCooldownFactor.label>
   <!-- EN: A multiplier on the time this creature takes to recover after making a melee attack. -->
   <MeleeCooldownFactor.description>یک ضرب کننده در مدت زمانی که این موجود پس از انجام یک حمله غوغا به خود می‌گیرد.</MeleeCooldownFactor.description>
   
@@ -37,26 +37,26 @@
   <MeleeDPS.description>میانگین آسیب در ثانیه در نبرد غوغا.\n\nاین آمار دفاع از هدف مانند جاخالی دادن و زره را نادیده می‌گیرد.</MeleeDPS.description>
   
   <!-- EN: melee hit chance -->
-  <MeleeHitChance.label>غوغا شانس ضربه</MeleeHitChance.label>
+  <MeleeHitChance.label>شانس برخورد نبرد نزدیک</MeleeHitChance.label>
   <!-- EN: Chance to hit a target in melee.\n\nThe target can still dodge even if we would've hit. -->
   <MeleeHitChance.description>شانس ضربه زدن به یک هدف در غوغا.\n\nهدف همچنان می‌تواند طفره برود حتی اگر ما ضربه می‌زدیم.</MeleeHitChance.description>
   
   <!-- EN: Mortar miss radius multiplier -->
-  <MortarMissRadiusFactor.label>ضرب شعاع خمپاره</MortarMissRadiusFactor.label>
+  <MortarMissRadiusFactor.label>ضریب شعاع خطای خمپاره</MortarMissRadiusFactor.label>
   <!-- EN: A multiplier on the miss radius of a mortar used by this person. Smaller numbers means more accurate mortar shells. -->
   <MortarMissRadiusFactor.description>ضریب شعاع خطای خمپاره‌ای که این شخص استفاده می‌کند. اعداد کوچکتر به معنی گلوله های خمپاره دقیق‌تر است.</MortarMissRadiusFactor.description>
   <!-- EN: Mortar miss radius multiplier -->
-  <MortarMissRadiusFactor.labelForFullStatList>ضرب شعاع خمپاره</MortarMissRadiusFactor.labelForFullStatList>
+  <MortarMissRadiusFactor.labelForFullStatList>ضریب شعاع خطای خمپاره</MortarMissRadiusFactor.labelForFullStatList>
   
   <!-- EN: trap spring chance -->
-  <PawnTrapSpringChance.label>تله بهار شانس</PawnTrapSpringChance.label>
+  <PawnTrapSpringChance.label>احتمال فعال‌سازی تله</PawnTrapSpringChance.label>
   <!-- EN: Chance to spring a trap the character is unaware of. -->
   <PawnTrapSpringChance.description>شانس به وجود آمدن تله‌ای که شخصیت از آن بی خبر است.</PawnTrapSpringChance.description>
   
   <!-- EN: ranged cooldown multiplier -->
-  <RangedCooldownFactor.label>ضریب کاهش بازه‌ای</RangedCooldownFactor.label>
+  <RangedCooldownFactor.label>ضریب زمان انتظار شلیک</RangedCooldownFactor.label>
   <!-- EN: A multiplier on the cooldown between bursts when using a ranged weapon. -->
-  <RangedCooldownFactor.description>یک ضرب کننده در خنک شدن بین انفجارها هنگام استفاده از یک سلاح برد.</RangedCooldownFactor.description>
+  <RangedCooldownFactor.description>یک ضرب کننده در زمان انتظار بین انفجارها هنگام استفاده از یک سلاح برد.</RangedCooldownFactor.description>
   
   <!-- EN: accuracy factor (long) -->
   <ShootingAccuracyFactor_Long.label>ضریب دقت (طولانی)</ShootingAccuracyFactor_Long.label>

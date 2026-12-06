@@ -6,7 +6,7 @@
   <!-- EN: An automated kill drone. The hunter drone pursues its target and detonates when it gets close. -->
   <Drone_Hunter.description>یک پهپاد کشتار خودکار پهپاد شکارچی هدف خود را تعقیب می‌کند و زمانی که نزدیک می‌شود منفجر می‌شود.</Drone_Hunter.description>
   <!-- EN: Battery power -->
-  <Drone_Hunter.comps.CompMechPowerCell.labelOverride>قدرت باتری</Drone_Hunter.comps.CompMechPowerCell.labelOverride>
+  <Drone_Hunter.comps.CompMechPowerCell.labelOverride>ظرفیت باتری</Drone_Hunter.comps.CompMechPowerCell.labelOverride>
   <!-- EN: Drones have limited battery life. When the battery runs dry, the drone dies. -->
   <Drone_Hunter.comps.CompMechPowerCell.tooltipOverride>پهپادها عمر باتری محدودی دارند. وقتی باتری خشک می‌شود، پهپاد می‌میرد.</Drone_Hunter.comps.CompMechPowerCell.tooltipOverride>
   <!-- EN: shell spike -->

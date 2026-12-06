@@ -381,7 +381,7 @@
   <!-- EN: Aiming time -->
   <RangedWarmupTime>زمان هدف‌گیری</RangedWarmupTime>
   <!-- EN: Cooldown -->
-  <CooldownTime>زمان خنک شدن</CooldownTime>
+  <CooldownTime>زمان انتظار</CooldownTime>
   <!-- EN: Disarmed -->
   <DisarmedTime>خلع سلاح شده</DisarmedTime>
   <!-- EN: Charging -->
@@ -1190,7 +1190,7 @@
   <!-- EN: Line of sight required -->
   <AbilityRequiresLOS>خط دید مورد نیاز است</AbilityRequiresLOS>
   <!-- EN: Neural heat gain -->
-  <AbilityEntropyGain>افزایش حرارت عصبی</AbilityEntropyGain>
+  <AbilityEntropyGain>افزایش گرمای عصبی</AbilityEntropyGain>
   <!-- EN: Psyfocus cost -->
   <AbilityPsyfocusCost>هزینه سایفوکوس</AbilityPsyfocusCost>
   <!-- EN: Effect duration -->
@@ -1198,7 +1198,7 @@
   <!-- EN: Effect radius -->
   <AbilityEffectRadius>شعاع اثر</AbilityEffectRadius>
   <!-- EN: Casting time -->
-  <AbilityCastingTime>زمان بازیگری</AbilityCastingTime>
+  <AbilityCastingTime>زمان اجرا</AbilityCastingTime>
   <!-- EN: No line of sight to target. -->
   <AbilityCannotHitTarget>هیچ خط دیدی برای هدف گذاری وجود ندارد.</AbilityCannotHitTarget>
   <!-- EN: Target is out of range. -->

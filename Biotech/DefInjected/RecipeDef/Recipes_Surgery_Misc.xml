@@ -30,7 +30,7 @@
   <ImplantEmbryo.jobString>کاشت جنین در TargetA.</ImplantEmbryo.jobString>
   
   <!-- EN: implant IUD -->
-  <ImplantIUD.label>IUD ایمپلنت</ImplantIUD.label>
+  <ImplantIUD.label>کاشت دستگاه ضد بارداری</ImplantIUD.label>
   <!-- EN: Implant a small metal device in the uterus to prevent pregnancies. It can later be removed, but there is a small chance of leaving the patient permanently sterile. This surgery terminates pregnancies in the first trimester. -->
   <ImplantIUD.description>برای جلوگیری از بارداری یک دستگاه فلزی کوچک در رحم کاشته کنید. بعداً می‌توان آن را برداشت، اما احتمال کمی وجود دارد که بیمار برای همیشه استریل شود. این جراحی در سه ماهه اول بارداری را خاتمه می‌دهد.</ImplantIUD.description>
   <!-- EN: implanting a IUD in TargetA. -->
@@ -71,11 +71,11 @@
   <TerminatePregnancy.jobString>ختم حاملگی TargetA</TerminatePregnancy.jobString>
   
   <!-- EN: perform tubal ligation -->
-  <TubalLigation.label>انجام بستن لوله‌ها</TubalLigation.label>
+  <TubalLigation.label>بستن لوله‌ها</TubalLigation.label>
   <!-- EN: Permanently render a patient sterile and unable to reproduce. -->
   <TubalLigation.description>بیمار را برای همیشه استریل می‌کند و قادر به تولید مثل نیست.</TubalLigation.description>
   <!-- EN: performing tubal ligation on TargetA. -->
-  <TubalLigation.jobString>انجام بستن لوله در TargetA.</TubalLigation.jobString>
+  <TubalLigation.jobString>بستن لوله در TargetA.</TubalLigation.jobString>
   <!-- EN: {0} has successfully performed tubal ligation on {1}. -->
   <TubalLigation.successfullyRemovedHediffMessage>{0} با موفقیت بستن لوله‌ها را روی {1} انجام داده است.</TubalLigation.successfullyRemovedHediffMessage>
   

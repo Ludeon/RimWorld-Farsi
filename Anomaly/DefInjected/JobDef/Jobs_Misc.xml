@@ -5,7 +5,7 @@
   <ActivateMonolith.reportString>فعال کردن TargetA</ActivateMonolith.reportString>
   
   <!-- EN: low activity dormancy -->
-  <ActivityDormant.reportString>فعالیت پایین خواب</ActivityDormant.reportString>
+  <ActivityDormant.reportString>خوابیدگی با فعالیت کم</ActivityDormant.reportString>
   
   <!-- EN: building a {0} sculpture. -->
   <BuildCubeSculpture.reportString>ساختن یک مجسمه {0}</BuildCubeSculpture.reportString>
@@ -23,7 +23,7 @@
   <DevourerDigest.reportString>انجام کاری</DevourerDigest.reportString>
   
   <!-- EN: going dormant -->
-  <EntityGoPassive.reportString>رفن خواب</EntityGoPassive.reportString>
+  <EntityGoPassive.reportString>وارد شدن به حالت خواب</EntityGoPassive.reportString>
   
   <!-- EN: executing TargetA. -->
   <ExecuteEntity.reportString>اجرای TargetA</ExecuteEntity.reportString>
@@ -44,7 +44,7 @@
   <InvestigateMonolith.reportString>تحقیق در TargetA</InvestigateMonolith.reportString>
   
   <!-- EN: departing -->
-  <NociosphereDepart.reportString>رفتن</NociosphereDepart.reportString>
+  <NociosphereDepart.reportString>ترک کردن</NociosphereDepart.reportString>
   
   <!-- EN: releasing TargetB -->
   <ReleaseEntity.reportString>آزاد کردن TargetB</ReleaseEntity.reportString>

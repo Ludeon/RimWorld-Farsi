@@ -36,7 +36,7 @@
   <GravFieldExtender.description>یک دستگاه فوق فناوری که برای افزایش اندازه یک قایق استفاده می‌شود. این منطقه‌ای را که می‌توان در آن زیربنایی ساخت، گسترش می‌دهد و میزان زیرساختی را که یک قایق می‌تواند پشتیبانی کند، افزایش می‌دهد. باید در نزدیکی موتور گراو ساخته شود.\n\nکشتی گرانشی می‌تواند تا شش توسعه‌دهنده میدان گرانش را پشتیبانی کند.</GravFieldExtender.description>
   
   <!-- EN: gravship hull -->
-  <GravshipHull.label>بدنه کشتی قبر</GravshipHull.label>
+  <GravshipHull.label>بدنه کشتی گرانشی</GravshipHull.label>
   <!-- EN: A strong airtight wall that prevents oxygen leaks in the vacuum of space. The wall connects directly into the underlying substructure, meaning it can only be built on a gravship. -->
   <GravshipHull.description>یک دیوار محکم هواگیر که از نشت اکسیژن در خلاء فضا جلوگیری می‌کند. دیوار مستقیماً به زیر سازه زیرین متصل می‌شود، به این معنی که فقط می‌توان آن را بر روی یک قایق ساخت.</GravshipHull.description>
   
@@ -75,7 +75,7 @@
   <PilotSubpersonaCore.description>یک زیرشخصی درجه پایین و متخصص در پرواز با کشتی. در هنگام پرواز با کشتی گراو، احتمال تصادف را کاهش می‌دهد، اگرچه نمی‌تواند خطای انسانی را به‌طور کامل محاسبه کند.\n\nیک کشتی گیر می‌تواند تا دو هسته خلبان زیرشخصی را پشتیبانی کند.</PilotSubpersonaCore.description>
   
   <!-- EN: mechanoid ship chunk -->
-  <ShipChunk_Mech.label>تکه کشتی مکانیکی</ShipChunk_Mech.label>
+  <ShipChunk_Mech.label>تکه کشتی مکانوید</ShipChunk_Mech.label>
   <!-- EN: A chunk of mechanoid spacecraft made of steel and gravlite panels. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon.\n\nDeconstruct it to obtain valuable resources. -->
   <ShipChunk_Mech.description>تکه‌ای از فضاپیمای مکانیکی ساخته شده از پانل های فولادی و گراولیت. به نظر می‌رسد که یا توسط نیروهای ورود مجدد کنترل نشده یا نوعی سلاح از بین رفته است.\n\nبرای به دست آوردن منابع ارزشمند آن را تخریب کنید.</ShipChunk_Mech.description>
   <!-- EN: Deconstruct for valuable resources. -->

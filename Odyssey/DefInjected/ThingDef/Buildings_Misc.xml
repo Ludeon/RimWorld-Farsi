@@ -26,14 +26,14 @@
   <AncientFortifiedWall.description>یک دیوار به شدت تقویت شده از پلیمر فوق‌تک.</AncientFortifiedWall.description>
   
   <!-- EN: ancient grav engine -->
-  <AncientGravEngine.label>موتور گراو باستانی</AncientGravEngine.label>
+  <AncientGravEngine.label>موتور گرانشی باستانی</AncientGravEngine.label>
   <!-- EN: An ultratech engine used to bring large structures and ships into orbit. While it has been nonfunctional for many years, it contains a functional gravcore. -->
   <AncientGravEngine.description>یک موتور فوق فناوری که برای آوردن سازه‌ها و کشتی های بزرگ به مدار استفاده می‌شود. در حالی که برای چندین سال غیر کاربردی بوده است، دارای یک هسته گراو کارکردی است.</AncientGravEngine.description>
   <!-- EN: Contains: Gravcore -->
-  <AncientGravEngine.comps.CompInspectString.inspectString>شامل: Gravcore</AncientGravEngine.comps.CompInspectString.inspectString>
+  <AncientGravEngine.comps.CompInspectString.inspectString>شامل: هسته گرانشی</AncientGravEngine.comps.CompInspectString.inspectString>
   
   <!-- EN: ancient grav reactor -->
-  <AncientGravReactor.label>واحدهای قدیمی تولید انرژی هسته‌ای</AncientGravReactor.label>
+  <AncientGravReactor.label>راکتور گرانشی باستانی</AncientGravReactor.label>
   <!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. The reactor containment shield is leaking, causing toxic fallout to blanket the whole region.\n\nHack or destroy the reactor to obtain a gravcore. Be warned, it may explode if damaged. -->
   <AncientGravReactor.description>یک ژنراتور باستانی که توسط گراوکور کار می‌کرد. زمانی که قادر به تولید مقادیر انبوه نیرو بود، اکنون از بین رفته است. سپر محفظه راکتور در حال نشت است و باعث می‌شود که ریزش سمی کل منطقه را بپوشاند.\n\nراکتور را هک یا نابود کنید تا یک هسته گرانشی به دست آورید. هشدار داده شود، در صورت آسیب ممکن است منفجر شود.</AncientGravReactor.description>
   <!-- EN: Gravcore obtained -->
@@ -54,7 +54,7 @@
   <AncientGravReactor.comps.CompLetterOnRevealed.text>شما راکتور گراو باستانی را کشف کرده اید. آن را هک کنید یا از بین ببرید تا به یک هسته گرانشی برسید و به ریزش سمی پایان دهید.\n\nهشدار باشید، در صورت آسیب دیدگی ممکن است منفجر شود.</AncientGravReactor.comps.CompLetterOnRevealed.text>
   
   <!-- EN: ancient stockpile entrance -->
-  <AncientHatch.label>ورودی انبار باستانی</AncientHatch.label>
+  <AncientHatch.label>ورودی انباری باستانی</AncientHatch.label>
   <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
   <AncientHatch.description>ورودی یک تأسیسات زیرزمینی که مدت‌ها رها شده بود. آن را هک کنید تا دریچه باز شود.</AncientHatch.description>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
@@ -75,7 +75,7 @@
   <AncientHatch.comps.CompSealable.sealedInspectString>برای همیشه مهر و موم شده است.</AncientHatch.comps.CompSealable.sealedInspectString>
   
   <!-- EN: ancient stockpile exit -->
-  <AncientHatchExit.label>خروجی انبار باستانی</AncientHatchExit.label>
+  <AncientHatchExit.label>خروجی انباری باستانی</AncientHatchExit.label>
   <!-- EN: A ladder which links to the surface hatch above. -->
   <AncientHatchExit.description>نردبانی که به سطح دریچه بالا متصل می‌شود.</AncientHatchExit.description>
   
@@ -108,7 +108,7 @@
   <!-- EN: An ancient terraforming device powered by a gravcore. It has begun to malfunction, causing temperatures to plummet.\n\nDestroy the terraformer to obtain a gravcore. -->
   <AncientTerraformer.description>یک دستگاه زمین‌سازی باستانی که توسط یک هسته گراو کار می‌کند. شروع به عملکرد نادرست کرده و باعث کاهش شدید دما شده است.</AncientTerraformer.description>
   <!-- EN: Contains: Gravcore -->
-  <AncientTerraformer.comps.CompInspectString.inspectString>شامل: گراو کر</AncientTerraformer.comps.CompInspectString.inspectString>
+  <AncientTerraformer.comps.CompInspectString.inspectString>شامل: هسته گرانشی</AncientTerraformer.comps.CompInspectString.inspectString>
   <!-- EN: Ancient terraformer -->
   <AncientTerraformer.comps.CompLetterOnRevealed.label>زمین ساز باستانی</AncientTerraformer.comps.CompLetterOnRevealed.label>
   <!-- EN: You've discovered the malfunctioning terraformer. Destroy it to obtain a gravcore and end the deep freeze. -->
@@ -131,7 +131,7 @@
   <AncientUplink.comps.CompHackable.notHackedInspectString>برای اطلاعات هک کنید</AncientUplink.comps.CompHackable.notHackedInspectString>
   
   <!-- EN: anticraft beam -->
-  <AnticraftBeam.label>تیر ضد صنایع دستی</AnticraftBeam.label>
+  <AnticraftBeam.label>تیر ضد هوایی</AnticraftBeam.label>
   <!-- EN: A massive anti-ship beam weapon. This weapon is intended to destroy flying craft, so it can't aim low enough to hit ground targets.\n\nShips using ultratech signal jammers are capable of evading these weapons. -->
   <AnticraftBeam.description>یک سلاح پرتو ضد کشتی عظیم. این سلاح برای نابود کردن هواپیماهای پرنده در نظر گرفته شده است، بنابراین نمی‌تواند به اندازه کافی پایین هدف بگیرد تا به اهداف زمینی برخورد کند.\n\nکشتی‌هایی که از مسدودکننده‌های سیگنال فوق‌تکنولوژیکی استفاده می‌کنند، می‌توانند از این سلاح‌ها فرار کنند.</AnticraftBeam.description>
   
@@ -190,7 +190,7 @@
   <MechanoidProcessor.description>یک کامپیوتر مکانیکی قدرتمند.</MechanoidProcessor.description>
   
   <!-- EN: mechhive birther -->
-  <MechhiveAssembler.label>مولد mechhive</MechhiveAssembler.label>
+  <MechhiveAssembler.label>تولیدکننده کندوی مکانوید</MechhiveAssembler.label>
   <!-- EN: An automated mechanoid factory. It periodically births fresh mechanoids. -->
   <MechhiveAssembler.description>کارخانه مکانیک اتوماتیک. به طور دوره‌ای مکانیسم های تازه متولد می‌شود.</MechhiveAssembler.description>
   

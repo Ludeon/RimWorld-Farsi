@@ -37,7 +37,7 @@
   <VoidmetalWall.description>توده‌ای جامد از فلز تاریک. سطح آن پوشیده از خارهای بلوری دندانه‌دار است. ماده مرطوب و روغنی به نظر می‌رسد اما اثری باقی نمی‌گذارد. در برابر آسیب مقاوم است.</VoidmetalWall.description>
   
   <!-- EN: void monolith -->
-  <VoidMonolith.label>تکیه‌گاه معمارتکی پیچ‌خورده</VoidMonolith.label>
+  <VoidMonolith.label>تک‌سنگ خلأ</VoidMonolith.label>
   <!-- EN: A monolith of unknown age, purpose, and construction. Its smooth surface is etched with lines that twist and writhe in unsettling patterns. -->
   <VoidMonolith.description>تکیه‌گاهی از سن، هدف و ساخت نامعلوم. سطح صافش با خطوطی حکاکی شده که به شکل ناراحت‌کننده می‌پیچند و موج می‌زنند.</VoidMonolith.description>
   <!-- EN: activate -->
@@ -55,24 +55,24 @@
   <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} study of the monolith. The structure is a conduit that links to the void, a reality hidden under every point in spacetime. The void is inhabited by a vast machine intelligence of terrifying complexity that surges with nightmarish, inhuman rage. Its influence creates horrors in our world.\n\nAwakening the monolith will fully open the conduit. With the channel open, {PAWN_nameDef} believes {PAWN_pronoun} could reach through the link to permanently close the conduit - or find a way to harness its dark power.\n\nThe monolith now provides more knowledge when studied. -->
   <VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.text>{PAWN_nameDef} مطالعه‌اش از تکیه‌گاه را کامل کرده است. این ساختار مجرایی است که به خلأ متصل می‌شود، واقعیتی که زیر هر نقطه در فضازمان پنهان است. خلأ محل زندگی هوش ماشینی عظیمی از پیچیدگی وحشتناک است که با غضب کابوس‌آور و غیرانسانی می‌جوشد. نفوذش در دنیای ما وحشت ایجاد می‌کند.\n\nبیدار کردن تکیه‌گاه مجرا را به طور کامل باز می‌کند. با باز بودن کانال، {PAWN_nameDef} باور دارد که می‌تواند از طریق لینک برسد تا مجرا را برای همیشه ببندد - یا راهی برای بهره‌برداری از قدرت تاریکش پیدا کند.\n\nحالا تکیه‌گاه دانش بیشتری را هنگام مطالعه فراهم می‌کند.</VoidMonolith.comps.CompStudyUnlocksMonolith.studyNotes.2.text>
   <!-- EN: Fallen monolith -->
-  <VoidMonolith.comps.CompProximityLetter.letterLabel>تکیه‌گاه افتاده</VoidMonolith.comps.CompProximityLetter.letterLabel>
+  <VoidMonolith.comps.CompProximityLetter.letterLabel>تک‌سنگ افتاده</VoidMonolith.comps.CompProximityLetter.letterLabel>
   <!-- EN: {PAWN_nameDef} has noticed an ancient monolith partly buried nearby.\n\nIf you investigate it, you could learn more. -->
   <VoidMonolith.comps.CompProximityLetter.letterText>{PAWN_nameDef} تکیه‌گاهی باستانی را که تا حدی در نزدیکی دفن شده مشاهده کرده است.\n\nاگر آن را بررسی کنید، می‌توانید بیشتر یاد بگیرید.</VoidMonolith.comps.CompProximityLetter.letterText>
   
   <!-- EN: void monolith attachment -->
-  <VoidMonolithAttachmentBottomLeft.label>پیوست تکیه‌گاه خلأ - پایین چپ</VoidMonolithAttachmentBottomLeft.label>
+  <VoidMonolithAttachmentBottomLeft.label>پیوست تک‌سنگ خلأ - پایین چپ</VoidMonolithAttachmentBottomLeft.label>
   
   <!-- EN: void monolith attachment -->
-  <VoidMonolithAttachmentBottomRight.label>پیوست تکیه‌گاه خلأ - پایین راست</VoidMonolithAttachmentBottomRight.label>
+  <VoidMonolithAttachmentBottomRight.label>پیوست تک‌سنگ خلأ - پایین راست</VoidMonolithAttachmentBottomRight.label>
   
   <!-- EN: void monolith attachment -->
-  <VoidMonolithAttachmentLeft.label>پیوست تکیه‌گاه خلأ - چپ</VoidMonolithAttachmentLeft.label>
+  <VoidMonolithAttachmentLeft.label>پیوست تک‌سنگ خلأ - چپ</VoidMonolithAttachmentLeft.label>
   
   <!-- EN: void monolith attachment -->
-  <VoidMonolithAttachmentRight.label>پیوست تکیه‌گاه خلأ - راست</VoidMonolithAttachmentRight.label>
+  <VoidMonolithAttachmentRight.label>پیوست تک‌سنگ خلأ - راست</VoidMonolithAttachmentRight.label>
   
   <!-- EN: void monolith attachment -->
-  <VoidMonolithAttachmentTop.label>پیوست تکیه‌گاه خلأ - بالا</VoidMonolithAttachmentTop.label>
+  <VoidMonolithAttachmentTop.label>پیوست تک‌سنگ خلأ - بالا</VoidMonolithAttachmentTop.label>
   
   <!-- EN: void node -->
   <VoidNode.label>گره خلأ</VoidNode.label>

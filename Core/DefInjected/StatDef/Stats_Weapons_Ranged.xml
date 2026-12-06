@@ -27,7 +27,7 @@
   <RangedWeapon_ArmorPenetrationMultiplier.description>یک ضریب برای نفوذ زره اعمال می‌شود.</RangedWeapon_ArmorPenetrationMultiplier.description>
   
   <!-- EN: ranged cooldown -->
-  <RangedWeapon_Cooldown.label>خنک شدن در محدوده</RangedWeapon_Cooldown.label>
+  <RangedWeapon_Cooldown.label>زمان انتظار شلیک</RangedWeapon_Cooldown.label>
   <!-- EN: How long it takes to recover after firing this weapon. -->
   <RangedWeapon_Cooldown.description>پس از شلیک این سلاح چقدر طول می‌کشد تا بهبود یابد.</RangedWeapon_Cooldown.description>
   <!-- EN: {0} s -->
@@ -44,7 +44,7 @@
   <RangedWeapon_RangeMultiplier.description>یک ضریب برای برد این سلاح اعمال می‌شود.</RangedWeapon_RangeMultiplier.description>
   
   <!-- EN: aiming time multiplier -->
-  <RangedWeapon_WarmupMultiplier.label>ضریب زمان هدف گیری</RangedWeapon_WarmupMultiplier.label>
+  <RangedWeapon_WarmupMultiplier.label>ضریب زمان نشانه گرفتن</RangedWeapon_WarmupMultiplier.label>
   <!-- EN: A multiplier applied to this weapon's aiming time. -->
   <RangedWeapon_WarmupMultiplier.description>یک ضریب برای زمان هدف گیری این سلاح اعمال می‌شود.</RangedWeapon_WarmupMultiplier.description>
   

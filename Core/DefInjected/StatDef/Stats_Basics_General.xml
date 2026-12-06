@@ -29,17 +29,17 @@
   <!-- EN: deterioration rate -->
   <DeteriorationRate.label>میزان وخامت</DeteriorationRate.label>
   <!-- EN: The rate at which this item deteriorates when left outside, in average hit points per day.\n\nDeterioration rate is also affected by things like weather, roofs, toxic fallout, pollution or being left in shallow water. -->
-  <DeteriorationRate.description>سرعت خراب شدن این مورد در بیرون ماندن، در میانگین نقاط ضربه در روز.\n\nمیزان خرابی نیز تحت تأثیر مواردی مانند آب و هوا، سقف‌ها، ریزش سمی، آلودگی یا ماندن در آب کم عمق است.</DeteriorationRate.description>
+  <DeteriorationRate.description>سرعت خراب شدن این مورد در بیرون ماندن، در می‌انگین دوام در روز.\n\nمیزان خرابی نیز تحت تأثیر مواردی مانند آب و هوا، سقف‌ها، ریزش سمی، آلودگی یا ماندن در آب کم عمق است.</DeteriorationRate.description>
   <!-- EN: {0} / day -->
   <DeteriorationRate.formatString>{0} / روز</DeteriorationRate.formatString>
   
   <!-- EN: flammability -->
-  <Flammability.label>اشتعال پذیری</Flammability.label>
+  <Flammability.label>اشتعال‌پذیری</Flammability.label>
   <!-- EN: How easily an object catches fire and how quickly a fire will grow as it burns. -->
   <Flammability.description>یک شی چقدر راحت آتش می‌گیرد و آتش با سوختن چقدر سریع رشد می‌کند.</Flammability.description>
   
   <!-- EN: food poison chance -->
-  <FoodPoisonChanceFixedHuman.label>شانس مسمومیت غذایی</FoodPoisonChanceFixedHuman.label>
+  <FoodPoisonChanceFixedHuman.label>احتمال مسمومیت غذایی</FoodPoisonChanceFixedHuman.label>
   <!-- EN: The chance this food will cause food poisoning. -->
   <FoodPoisonChanceFixedHuman.description>احتمال اینکه این غذا باعث مسمومیت غذایی شود.</FoodPoisonChanceFixedHuman.description>
   <!-- EN: food poison chance (food stat) -->
@@ -51,7 +51,7 @@
   <MarketValue.description>ارزش بازار یک شی.\n\nقیمت واقعی معامله با مهارت مذاکره، وضعیت رابطه و سایر عوامل زمینه‌ای تنظیم می‌شود.</MarketValue.description>
   
   <!-- EN: market value ignoring hitpoints -->
-  <MarketValueIgnoreHp.label>ارزش بازار با نادیده گرفتن نقاط ضربه</MarketValueIgnoreHp.label>
+  <MarketValueIgnoreHp.label>ارزش بازار با نادیده گرفتن دوام</MarketValueIgnoreHp.label>
   
   <!-- EN: mass -->
   <Mass.label>جرم</Mass.label>
@@ -61,9 +61,9 @@
   <Mass.formatString>{0} kg</Mass.formatString>
   
   <!-- EN: max hit points -->
-  <MaxHitPoints.label>حداکثر امتیاز ضربه</MaxHitPoints.label>
+  <MaxHitPoints.label>حداکثر دوام</MaxHitPoints.label>
   <!-- EN: The maximum hit points of an object.\n\nThis represents how much damage it can take before being destroyed. -->
-  <MaxHitPoints.description>حداکثر نقاط ضربه یک شی.\n\nاین نشان دهنده میزان آسیبی است که قبل از نابود شدن می‌تواند داشته باشد.</MaxHitPoints.description>
+  <MaxHitPoints.description>حداکثر دوام یک شی.\n\nاین نشان دهنده می‌زان آسیبی است که قبل از نابود شدن می‌تواند داشته باشد.</MaxHitPoints.description>
   
   <!-- EN: nutrition -->
   <Nutrition.label>تغذیه</Nutrition.label>
@@ -88,7 +88,7 @@
   <ShootingAccuracyTurret.labelForFullStatList>دقت تیراندازی (برجک)</ShootingAccuracyTurret.labelForFullStatList>
   
   <!-- EN: work to make -->
-  <WorkToMake.label>کار برای ساختن</WorkToMake.label>
+  <WorkToMake.label>کار ساخت</WorkToMake.label>
   <!-- EN: The base amount of work it takes to make an item, once all materials are gathered. -->
   <WorkToMake.description>میزان اولیه کاری که برای ساخت یک آیتم نیاز است، پس از جمع آوری تمام مواد.</WorkToMake.description>
   

@@ -480,7 +480,7 @@
   <!-- EN: Mood -->
   <Mood>روحیه</Mood>
   <!-- EN: Quest -->
-  <Quest>ماموریت</Quest>
+  <Quest>مأموریت</Quest>
   <!-- EN: Brings raids every {0} -->
   <BringsRaidsEvery>هر {0} حمله می‌آورد</BringsRaidsEvery>
   <!-- EN: Generates {0} every {1} -->
@@ -498,7 +498,7 @@
   <!-- EN: Spawning in {0} -->
   <SpawningNextPawnIn>تولید در {0}</SpawningNextPawnIn>
   <!-- EN: {0} gestation completes in {1}. -->
-  <MechAssemblyCompleteIn>دوره بارداری {0} در {1} کامل می‌شود.</MechAssemblyCompleteIn>
+  <MechAssemblyCompleteIn>پرورش {0} در {1} کامل می‌شود.</MechAssemblyCompleteIn>
   <!-- EN: Will gestate -->
   <MechAssemblyNextType>باردار خواهد شد</MechAssemblyNextType>
   <!-- EN: produced -->
@@ -522,7 +522,7 @@
   <!-- EN: Activates in {0} -->
   <SendSignalOnCountdownCompTime>فعال‌سازی در {0}</SendSignalOnCountdownCompTime>
   <!-- EN: Neural heat -->
-  <PsychicEntropy>حرارت عصبی</PsychicEntropy>
+  <PsychicEntropy>گرمای عصبی</PsychicEntropy>
   <!-- EN: Heat -->
   <PsychicEntropyShort>حرارت</PsychicEntropyShort>
   <!-- EN: {0} pain boost -->
@@ -1894,7 +1894,7 @@
   <!-- EN: Everyone participating in the ritual gains {0} mood for {1} days. -->
   <RitualOutcomeExtraDesc_Mood>همه شرکت‌کنندگان در مراسم {0} روحیه برای {1} روز دریافت می‌کنند.</RitualOutcomeExtraDesc_Mood>
   <!-- EN: This ritual has no quality offsets, so the best outcome is always expected -->
-  <RitualOutcomeNoQuality>این مراسم هیچ افست کیفیتی ندارد، بنابراین همیشه بهترین نتیجه انتظار می‌رود</RitualOutcomeNoQuality>
+  <RitualOutcomeNoQuality>این مراسم هیچ تأثیر کیفیتی ندارد، بنابراین همیشه بهترین نتیجه انتظار می‌رود</RitualOutcomeNoQuality>
 
   <!-- EN: Begin -->
   <Begin>شروع</Begin>
@@ -1962,13 +1962,13 @@
   <!-- EN: rot stink -->
   <RotStink>بوی تعفن</RotStink>
   <!-- EN: deadlife dust -->
-  <DeadlifeDust>غبار مرگ‌زی</DeadlifeDust> 
+  <DeadlifeDust>غبار زندگی مرده</DeadlifeDust> 
 
   <!-- Abilities -->
   <!-- EN: must be drafted. -->
   <AbilityDisabledUndrafted>باید احضار شود.</AbilityDisabledUndrafted>
   <!-- EN: ability on cooldown. It will be available in {0}. -->
-  <AbilityOnCooldown>قابلیت در حال خنک شدن. در {0} در دسترس خواهد بود.</AbilityOnCooldown>
+  <AbilityOnCooldown>قابلیت در حال زمان انتظار. در {0} در دسترس خواهد بود.</AbilityOnCooldown>
   <!-- EN: ability out of charges. -->
   <AbilityNoCharges>شارژ قابلیت تمام شده است.</AbilityNoCharges>
   <!-- EN: ability already queued. -->
@@ -2192,7 +2192,7 @@
   <!-- EN: Shield duration -->
   <ShieldDuration>مدت زمان سپر</ShieldDuration>
   <!-- EN: On cooldown -->
-  <ShieldOnCooldown>در حال خنک شدن</ShieldOnCooldown>
+  <ShieldOnCooldown>در زمان انتظار</ShieldOnCooldown>
   <!-- EN: Below minimum energy -->
   <ShieldBelowMinHitpoints>زیر حداقل انرژی</ShieldBelowMinHitpoints>
   <!-- EN: A low-angle projected shield that will attempt to stop incoming projectiles or shrapnel. It shuts down instantly if hit by an EMP. -->

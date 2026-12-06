@@ -109,7 +109,7 @@
   </Fabrication.generalRules.rulesStrings>
   
   <!-- EN: multi-analyzer -->
-  <MultiAnalyzer.label>مولتی آنالایزر</MultiAnalyzer.label>
+  <MultiAnalyzer.label>آنالایزر چندگانه</MultiAnalyzer.label>
   <!-- EN: Build multi-analyzers which increase research speed and allow higher-level research projects. -->
   <MultiAnalyzer.description>مولتی آنالایزر بسازید که سرعت تحقیق را افزایش می‌دهد و امکان انجام پروژه های تحقیقاتی سطح بالاتر را فراهم می‌کند.</MultiAnalyzer.description>
   <!-- EN:
@@ -128,7 +128,7 @@
   </MultiAnalyzer.generalRules.rulesStrings>
   
   <!-- EN: marine armor -->
-  <PoweredArmor.label>زره دریایی</PoweredArmor.label>
+  <PoweredArmor.label>زره تفنگدار دریایی</PoweredArmor.label>
   <!-- EN: Build marine armor, a general-use powered armor suit used by high-tech shock troops. Note that these also require advanced components. -->
   <PoweredArmor.description>زره دریایی بسازید، یک لباس زرهی با کاربرد عمومی که توسط نیروهای شوک پیشرفته استفاده می‌شود. توجه داشته باشید که اینها به اجزای پیشرفته نیز نیاز دارند.</PoweredArmor.description>
   <!-- EN:
@@ -151,7 +151,7 @@
   </PoweredArmor.generalRules.rulesStrings>
   
   <!-- EN: recon armor -->
-  <ReconArmor.label>زره recon</ReconArmor.label>
+  <ReconArmor.label>زره شناسایی</ReconArmor.label>
   <!-- EN: Craft recon armor, a light powered armor suit used by scout troops who need protection on the move. Note that these also require advanced components. -->
   <ReconArmor.description>Craft recon armor، یک لباس زرهی سبک که توسط نیروهای پیشاهنگ که در حال حرکت به محافظت نیاز دارند استفاده می‌شود. توجه داشته باشید که اینها به اجزای پیشرفته نیز نیاز دارند.</ReconArmor.description>
   <!-- EN:
@@ -172,9 +172,9 @@
   </ReconArmor.generalRules.rulesStrings>
   
   <!-- EN: rocketswarm launcher -->
-  <RocketswarmLauncher.label>پرتابگر موشک گرم</RocketswarmLauncher.label>
+  <RocketswarmLauncher.label>راه‌انداز موشک‌باران</RocketswarmLauncher.label>
   <!-- EN: Produce rocketswarm launchers, single-burst turrets which can devastate a wide area at a key moment in battle. -->
-  <RocketswarmLauncher.description>پرتابگرهای گرم، برجک های تک انفجاری تولید کنید که می‌توانند منطقه وسیعی را در یک لحظه کلیدی در نبرد ویران کنند.</RocketswarmLauncher.description>
+  <RocketswarmLauncher.description>راه‌اندازهای موشک‌باران بسازید؛ برجک‌های تک‌شلیکی که می‌توانند در لحظه‌ای سرنوشت‌ساز از نبرد، منطقه وسیعی را ویران کنند.</RocketswarmLauncher.description>
   <!-- EN:
     <li>subject->rocket turrets</li>
     <li>subject_story->testified about the use of rocketswarm launchers against civilian targets</li>
@@ -191,9 +191,9 @@
   </RocketswarmLauncher.generalRules.rulesStrings>
   
   <!-- EN: uranium slug turret -->
-  <SniperTurret.label>برجک حلزون اورانیوم</SniperTurret.label>
+  <SniperTurret.label>برجک فشنگ اورانیومی</SniperTurret.label>
   <!-- EN: Produce the armor-penetrating uranium slug turret. It fires uranium slugs which tear through plasteel like paper, but it's less effective at close range. -->
-  <SniperTurret.description>برجک اورانیومی با نفوذ زره را بسازید. راب‌های اورانیوم را که مانند کاغذ پاره می‌کنند، شلیک می‌کند، اما در فاصله نزدیک کمتر موثر است.</SniperTurret.description>
+  <SniperTurret.description>برجک زرهی‌شکاف فشنگ اورانیومی بسازید. این برجک فشنگ‌های اورانیومی شلیک می‌کند که پلاستیل را مثل کاغذ سوراخ می‌کنند، اما در فاصله نزدیک کارایی کمتری دارد.</SniperTurret.description>
   <!-- EN:
     <li>subject->sniper turrets</li>
     <li>subject_story->led the clean-up after the war, collecting spent radioactive uranium slugs from the front line</li>
@@ -210,7 +210,7 @@
   </SniperTurret.generalRules.rulesStrings>
   
   <!-- EN: vitals monitor -->
-  <VitalsMonitor.label>مانیتور حیاتی</VitalsMonitor.label>
+  <VitalsMonitor.label>مانیتور علائم حیاتی</VitalsMonitor.label>
   <!-- EN: Build vitals monitors which improve medical outcomes when placed next to hospital beds. -->
   <VitalsMonitor.description>مانیتورهای حیاتی بسازید که وقتی در کنار تخت بیمارستان قرار می‌گیرند، نتایج پزشکی را بهبود می‌بخشد.</VitalsMonitor.description>
   <!-- EN:
