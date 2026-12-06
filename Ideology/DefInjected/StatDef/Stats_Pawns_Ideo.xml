@@ -9,12 +9,12 @@
   <!-- EN: global certainty loss factor -->
   <CertaintyLossFactor.label>ضریب از دست دادن یقین جهانی</CertaintyLossFactor.label>
   <!-- EN: A multiplier on how much certainty this person loses when someone else tries to convert them away from their ideoligion. -->
-  <CertaintyLossFactor.description>ضریبی برای میزان یقینی که این شخص وقتی کس دیگری سعی می‌کند او را از ایدئولوژی‌اش تبدیل کند از دست می‌دهد.</CertaintyLossFactor.description>
+  <CertaintyLossFactor.description>تأثیر یا ضریب برای میزان یقینی که این استعمارگر وقتی کس دیگری سعی می‌کند او را از آیینش تغییر دهد.</CertaintyLossFactor.description>
   
   <!-- EN: conversion power -->
   <ConversionPower.label>قدرت تبدیل</ConversionPower.label>
   <!-- EN: How effective this person is at converting others to their own ideoligion. When this person attempts to convert someone else, this value multiplies the amount of certainty the other person loses. -->
-  <ConversionPower.description>میزان مؤثر بودن این شخص در تبدیل دیگران به ایدئولوژی خودش. وقتی این شخص سعی می‌کند کس دیگری را تبدیل کند، این مقدار در میزان یقینی که شخص دیگر از دست می‌دهد ضرب می‌شود.</ConversionPower.description>
+  <ConversionPower.description>میزان مؤثر بودن این شخص در تبدیل دیگران به آیین خودش. وقتی این شخص سعی می‌کند کس دیگری را تبدیل کند، این مقدار در میزان یقینی که شخص دیگر از دست می‌دهد ضرب می‌شود.</ConversionPower.description>
   
   <!-- EN: melee dodge chance indoors dark -->
   <MeleeDodgeChanceIndoorsDarkOffset.label>شانس طفره نزدیک درون تاریک</MeleeDodgeChanceIndoorsDarkOffset.label>
@@ -77,8 +77,8 @@
   <ShootingAccuracyOutdoorsLitOffset.description>افزایش دقت تیراندازی اگر هدف در بیرون در روز باشد.</ShootingAccuracyOutdoorsLitOffset.description>
   
   <!-- EN: ideoligion spread chance -->
-  <SocialIdeoSpreadFrequencyFactor.label>شانس گسترش ایدئولوژی</SocialIdeoSpreadFrequencyFactor.label>
+  <SocialIdeoSpreadFrequencyFactor.label>شانس گسترش آیین</SocialIdeoSpreadFrequencyFactor.label>
   <!-- EN: A multiplier on the chance that this person will try to convert other people to their own ideoligion. -->
-  <SocialIdeoSpreadFrequencyFactor.description>ضریبی برای شانسی که این شخص سعی کند دیگران را به ایدئولوژی خودش تبدیل کند.</SocialIdeoSpreadFrequencyFactor.description>
+  <SocialIdeoSpreadFrequencyFactor.description>ضریبی برای شانسی که این شخص سعی کند دیگران را به آیین خودش تبدیل کند.</SocialIdeoSpreadFrequencyFactor.description>
   
 </LanguageData>

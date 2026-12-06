@@ -265,7 +265,7 @@
     <li>mapContents->چهار طرح بزرگ از [mapSubject] [place]</li>
     <li>mapContents->بسیاری از نمودارهای کوچک. یک نمودار با برچسب «[place] [RomanNumeral]» مشخص شده و حاوی بررسی دقیق [mapSubject] [place] است</li>
     <li>mapContents->بسیاری از نقاشی‌های کوچک از [mapSubject] [mapSubjectAdj] و [mapSubject] [mapSubjectAdj]</li>
-    <li>mapContents->نقاشی‌های دقیق از سیاره. چندین مکان نزدیک با جوهر قرمز به عنوان «[Enemy]ها» برچسب‌گذاری شده‌اند</li>
+    <li>mapContents->نقاشی‌های دقیق از سیاره. چندین مکان نزدیک با جوهر قرمز به عنوان «[Enemy]‌ها» برچسب‌گذاری شده‌اند</li>
     <li>mapContents->مختصات تعدادی از [mapSubject] [mapSubjectAdj]</li>
     <li>mapContents->مختصات هایلایت شده با ماژیک زرد</li>
     <li>mapContents->نقاشی‌هایی از سرزمین‌های نزدیک. نمادهای خام پناهگاه‌های امن و مخفیگاه‌های پنهان را نشان می‌دهند</li>
@@ -294,16 +294,16 @@
     <li>specialFact->این نقشه ممکن است به همان اندازه که راهنماست، هشدار هم باشد.</li>
     <li>specialFact->علامت‌ها در جاهایی بی‌دقت هستند، که نشان می‌دهد نقشه با عجله ایجاد شده است.</li>
     <li>specialFact->جزئیات آن نشان می‌دهد که توسط فردی ثروتمند سفارش داده شده و مخفی‌کاری آن نشان می‌دهد که حاوی چیزی است که ارزش پنهان کردن دارد.</li>
-    <li>specialFact->[Character]های [Quantity_adjphrase] [noteLocation] کشیده شده‌اند. آنها [emotionalState] به نظر می‌رسند.</li>
+    <li>specialFact->[Character]‌های [Quantity_adjphrase] [noteLocation] کشیده شده‌اند. آنها [emotionalState] به نظر می‌رسند.</li>
     <li>specialFact->خوشنویسی زیبا چند [mapSubject] را برچسب‌گذاری می‌کند، اما یک نقاشی جدا افتاده فقط یک علامت مرموز دارد - نمادی از یک [mapSymbol].</li>
     <li>specialFact->نقشه حاوی بیوگرافی کوتاهی از نویسنده آن است - یک [PersonJob] مشهور از [place].</li>
     <li>specialFact->نقشه توسط یک [PersonBadass] بدنام تالیف شده است.</li>
     <li>specialFact->نقشه توسط یک [PersonBadass] [emotionalState] تالیف شده است.</li>
     <li>specialFact->سادگی نقشه نشان می‌دهد که با عجله توسط یک [PersonBadass] ساخته شده که نیاز داشته یک قدم جلوتر از مقامات باشد.</li>
-    <li>specialFact->مناطق کلیدی دایره کشیده شده‌اند، با حاشیه‌نویسی‌هایی مانند «از [Enemy]ها دوری کنید» و «قوی مانند یک [Animal]».</li>
+    <li>specialFact->مناطق کلیدی دایره کشیده شده‌اند، با حاشیه‌نویسی‌هایی مانند «از [Enemy]‌ها دوری کنید» و «قوی مانند یک [Animal]».</li>
     <li>specialFact->روی نقشه، دور یک [mapSymbol] خط کشیده شده و با «[smell] و [stain]» برچسب‌گذاری شده است.</li>
     <li>specialFact->در حاشیه‌ها شعری هزار ساله با عنوان «دیابولوس» نوشته شده است.</li>
-    <li>specialFact->راهنمای نقشه [mapSymbol]های [Color] را به عنوان لانه [Enemy] و [mapSymbol]های [Color] را به عنوان شکارگاه [Animal] شناسایی می‌کند.</li>
+    <li>specialFact->راهنمای نقشه [mapSymbol]‌های [Color] را به عنوان لانه [Enemy] و [mapSymbol]‌های [Color] را به عنوان شکارگاه [Animal] شناسایی می‌کند.</li>
     <li>specialFact->مقیاس نقشه به وضوح اشتباه است.</li>
     <li>specialFact->نقشه دارای یک مهر مومی کم‌رنگ [noteLocation] است. شبیه یک [Animal] [emotionalState] است.</li>
     <li>maybe_questInfo-></li>
@@ -325,7 +325,7 @@
     <li>questInfo->[noteLocation]، برخی یادداشت‌ها لکه‌دار شده‌اند. تنها چیزی که خوانا است: «تایید شده - [mapText].»</li>
     <li>questInfo->[noteLocation] نقاشی خامی از یک [PersonBadass] [emotionalState] است. در زیر آن کلمات: «[mapText].» قرار دارند.</li>
     <li>questInfo->یک [Animal] با مداد [noteLocation] کشیده شده است. در زیر آن کلمات: «[mapText].» قرار دارند.</li>
-    <li>questInfo->راهنمای نقشه [mapSymbol]های [Color] را به عنوان «[mapText].» برچسب‌گذاری می‌کند.</li>
+    <li>questInfo->راهنمای نقشه [mapSymbol]‌های [Color] را به عنوان «[mapText].» برچسب‌گذاری می‌کند.</li>
     <li>questInfo->یک ضربدر قرمز ضخیم روی یک مکان خراشیده شده است. در کنار آن، «[mapText]» با خط ریز نوشته شده است.</li>
     <li>questInfo->با بررسی دقیق‌تر، به نظر می‌رسد کسی سعی کرده کلمات «[mapText]» را از نقشه پاک کند.</li>
     <li>questInfo->نزدیک یک آیکون جمجمه [Color]، کسی با حروف درشت نوشته است: «[mapText].»</li>

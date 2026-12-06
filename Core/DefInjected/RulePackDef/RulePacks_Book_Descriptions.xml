@@ -322,10 +322,10 @@
     <li>storySource->تجارب در جنگ</li>
     <li>storySource->عمیق‌ترین ترس‌ها</li>
     <li>storySource->رویاهای سفر به ستارگان</li>
-    <li>storySource->عشق به [Vegetable]های تازه</li>
+    <li>storySource->عشق به [Vegetable]‌های تازه</li>
     <li>storySource->زمان به عنوان یک [PersonJob]</li>
     <li>storySource->[Weapon] مورد علاقه</li>
-    <li>storySource->تجربه مبارزه با [Mechanoid]ها</li>
+    <li>storySource->تجربه مبارزه با [Mechanoid]‌ها</li>
     <li>storySource->جوانی در حال رشد در یک [Community]</li>
     <li>storySource->[BodyPart] غول‌پیکر</li>
     <li>storySource->خاطرات یک دوست گمشده</li>
@@ -1073,17 +1073,17 @@
     <li>maybe_date->[dates]</li>
     <li>subject_intro->[schematic_synonym] یک [diagram_type] [state_adjective] درباره [subject] را [shows_synonym_verb] می‌کند</li>
     <li>subject_intro->در این [schematic_synonym]، [author] [theory_synonym_adj] [ANYPAWN_possessive] از [subject] را [shows_synonym_verb] می‌کند</li>
-    <li>subject_intro->این [schematic_synonym] [physical_adjective] [schematic_synonym]هایی متمرکز بر [subject] را [contain_verb] می‌کند</li>
+    <li>subject_intro->این [schematic_synonym] [physical_adjective] [schematic_synonym]‌هایی متمرکز بر [subject] را [contain_verb] می‌کند</li>
     <li>subject_intro->[author] از [image_types] [notable_adjective] برای انتقال [theory_synonym_adj] [ANYPAWN_possessive] از [subject] استفاده کرده است</li>
-    <li>subject_intro->[device_synonym]های مرتبط با [subject_primary] در این [schematic_synonym] [maybe_physical_adjective] [shows_synonym_verb1] شده‌اند</li>
+    <li>subject_intro->[device_synonym]‌های مرتبط با [subject_primary] در این [schematic_synonym] [maybe_physical_adjective] [shows_synonym_verb1] شده‌اند</li>
     <li>subject_intro->[schematic_synonym] یک [diagram_type] [state_adjective] درباره [subject_primary] و [subject_secondary] را [shows_synonym_verb] می‌کند</li>
-    <li>subject_intro->[device_synonym]های مرتبط با [subject_primary] و [subject_secondary] در این [schematic_synonym] [maybe_physical_adjective] [shows_synonym_verb1] شده‌اند</li>
+    <li>subject_intro->[device_synonym]‌های مرتبط با [subject_primary] و [subject_secondary] در این [schematic_synonym] [maybe_physical_adjective] [shows_synonym_verb1] شده‌اند</li>
     <li>schematic_desc->[schematic_desc_first][schematic_desc_second]</li>
     <li>schematic_desc_first->فناوری باستانی توصیف شده در اینجا برای [subject_primary_gerund] در مقایسه با سیستم‌های فعلی [negative_adjective] است</li>
     <li>schematic_desc_first->این تنها بخشی از یک [schematic_synonym] کامل برای [subject_primary_gerund] است </li>
     <li>schematic_desc_first->این [schematic_synonym] در چندین جا [negative_adjective] است</li>
     <li>schematic_desc_first->[schematic_synonym] برای [subject_primary_gerund] ناقص است</li>
-    <li>schematic_desc_first->[subject_primary_gerund] با این [schematic_synonym]ها به دلیل حاشیه‌نویسی‌های متناقض پیچیده شده است</li>
+    <li>schematic_desc_first->[subject_primary_gerund] با این [schematic_synonym]‌ها به دلیل حاشیه‌نویسی‌های متناقض پیچیده شده است</li>
     <li>schematic_desc_first->درک [negative_adjective] نویسنده از [subject_primary_gerund] در سراسر آن مشهود است</li>
     <li>schematic_desc_first->بخشی از [schematic_synonym] پاره شده است</li>
     <li>schematic_desc_first->آتش و دوده کاغذ را خراب کرده‌اند</li>
@@ -1100,10 +1100,10 @@
     <li>schematic_desc_first->این [schematic_synonym] برای [subject_primary_gerund] بارها کپی شده و محتویات آن را مبهم کرده است</li>
     <li>schematic_desc_first->این [schematic_synonym] هیچ ارتباط واقعی بین [subject_primary_gerund] و [subject_secondary_gerund] برقرار نمی‌کند</li>
     <li>schematic_desc_first->[subject_primary_gerund] و [subject_secondary_gerund] به راحتی جفت نمی‌شوند</li>
-    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]هایی هم در مورد [subject_primary_gerund] و هم [subject_secondary_gerund] است</li>
-    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]هایی هم در مورد [subject_tertiary_gerund] و هم [subject_secondary_gerund] است</li>
-    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]هایی هم در مورد [subject_primary_gerund] و هم [subject_tertiary_gerund] است</li>
-    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]هایی در مورد [subject_primary_gerund]، [subject_secondary_gerund] و [subject_tertiary_gerund] است</li>
+    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]‌هایی هم در مورد [subject_primary_gerund] و هم [subject_secondary_gerund] است</li>
+    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]‌هایی هم در مورد [subject_tertiary_gerund] و هم [subject_secondary_gerund] است</li>
+    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]‌هایی هم در مورد [subject_primary_gerund] و هم [subject_tertiary_gerund] است</li>
+    <li>schematic_desc_first->این [schematic_container] دارای [schematic_synonym]‌هایی در مورد [subject_primary_gerund]، [subject_secondary_gerund] و [subject_tertiary_gerund] است</li>
     <li>schematic_desc_second(quality[less_than]2)->. این برای کسانی که موضوع را یاد می‌گیرند ناامیدکننده است</li>
     <li>schematic_desc_second(quality[less_than]2)->، که آن را برای اکثر اهداف بی‌ارزش می‌کند</li>
     <li>schematic_desc_second(quality[less_than]2)->، و درس‌هایی را که منتقل می‌کند تضعیف می‌کند</li>

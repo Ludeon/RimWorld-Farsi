@@ -13,7 +13,7 @@
   <!-- EN: Cultist hate chanters -->
   <HateChantersLabel>فرقه‌گرایان شعار نفرت</HateChantersLabel>
   <!-- EN: Cultist hate chanters have arrived. They intend to perform a hate chant ritual to force psychic rage into your colonists and drive them mad. The chant will grow louder and louder until the cultists are stopped. -->
-  <HateChantersText>فرقه‌گرایان شعار نفرت رسیده‌اند. آن‌ها قصد دارند مراسم شعار نفرت را انجام دهند تا خشم روانی را به مستعمره‌نشینان شما تحمیل کرده و آن‌ها را دیوانه کنند. شعار بلندتر و بلندتر خواهد شد تا زمانی که فرقه‌گرایان متوقف شوند.</HateChantersText>
+  <HateChantersText>فرقه‌گرایان شعار نفرت رسیده‌اند. آن‌ها قصد دارند مراسم شعار نفرت را انجام دهند تا خشم روانی را به استعمارگران شما تحمیل کرده و آن‌ها را دیوانه کنند. شعار بلندتر و بلندتر خواهد شد تا زمانی که فرقه‌گرایان متوقف شوند.</HateChantersText>
   <!-- EN: Cultists attacking -->
   <HateChantersAttackingLabel>فرقه‌گرایان در حال حمله</HateChantersAttackingLabel>
   <!-- EN: The cultists have ended their hate chant and have begun to come out of their ritual trance.\n\nPrepare to defend. -->
@@ -111,7 +111,7 @@
   <AttackersMayCastRitualMultipleTimes>آن‌ها ممکن است مراسم را چندین بار انجام دهند. شما باید بروید و آن‌ها را متوقف کنید.</AttackersMayCastRitualMultipleTimes>
 
   <!-- EN: {INVOKER_nameDef} has finished performing {RITUAL_definite} ritual. By manipulating space and time, {INVOKER_nameDef} has abducted {TARGET_nameDef} of the {FACTION_name} faction. The terrifying nature of the ritual has put {TARGET_nameDef} into a short-term coma. -->
-  <SkipAbductionPlayerCompleteText>{INVOKER_nameDef} انجام مراسم {RITUAL_definite} را به پایان رساند. با دستکاری فضا و زمان، {INVOKER_nameDef} {TARGET_nameDef} از جناح {FACTION_name} را ربوده است. ماهیت وحشتناک مراسم {TARGET_nameDef} را به کمای کوتاه‌مدت برده است.</SkipAbductionPlayerCompleteText>
+  <SkipAbductionPlayerCompleteText>{INVOKER_nameDef} انجام مراسم {RITUAL_definite} را به پایان رساند. با دستکاری فضا و زمان، {INVOKER_nameDef} {TARGET_nameDef} از گروه {FACTION_name} را ربوده است. ماهیت وحشتناک مراسم {TARGET_nameDef} را به کمای کوتاه‌مدت برده است.</SkipAbductionPlayerCompleteText>
 
   <!-- EN: Fleshmass response -->
   <FleshmassResponseLabel>واکنش توده گوشت</FleshmassResponseLabel> 
@@ -206,7 +206,7 @@
   <!-- EN: Darkness lifting -->
   <DarknessLiftingEarlyLetterLabel>تاریکی در حال برطرف شدن</DarknessLiftingEarlyLetterLabel>
   <!-- EN: The last of the nightmarish pillars has collapsed. The unnatural darkness has begun to dissipate. Colonists breathe a sigh of relief in the clear air. -->
-  <DarknessLiftingEarlyLetterText>آخرین ستون کابوس‌وار فرو ریخته است. تاریکی غیرطبیعی شروع به از بین رفتن کرده است. مستعمره‌نشینان در هوای پاک نفس راحتی می‌کشند.</DarknessLiftingEarlyLetterText>
+  <DarknessLiftingEarlyLetterText>آخرین ستون کابوس‌وار فرو ریخته است. تاریکی غیرطبیعی شروع به از بین رفتن کرده است. استعمارگران در هوای پاک نفسی راحت می‌کشند.</DarknessLiftingEarlyLetterText>
   <!-- EN: {0_nameDef} attacked -->
   <PawnAttackedInDarknessLabel>{0_nameDef} مورد حمله قرار گرفت</PawnAttackedInDarknessLabel>
   <!-- EN: Something in the darkness has attacked {0_nameDef}!\n\nThese attacks will continue until {0_pronoun} is safely in the light. -->
@@ -218,7 +218,7 @@
   <!-- EN: Darkness soon -->
   <DarknessWarningLetterLabel>تاریکی به زودی</DarknessWarningLetterLabel>
   <!-- EN: The darkness is almost here. Only those in direct light from lamps, torches, or flares will be safe.\n\nTo keep colonists in the light, you can restrict their movement in the SCHEDULE tab by assigning allowed areas. -->
-  <DarknessWarningLetterText>تاریکی تقریباً فرا رسیده است. فقط کسانی که در نور مستقیم چراغ‌ها، مشعل‌ها یا فلرها هستند در امان خواهند بود.\n\nبرای نگه داشتن مستعمره‌نشینان در نور، می‌توانید حرکت آن‌ها را در تب زمان‌بندی با اختصاص مناطق مجاز محدود کنید.</DarknessWarningLetterText>
+  <DarknessWarningLetterText>تاریکی تقریباً فرا رسیده است. فقط کسانی که در نور مستقیم چراغ‌ها، مشعل‌ها یا فلرها هستند در امان خواهند بود.\n\nبرای نگه داشتن استعمارگران در نور، می‌توانید حرکت آن‌ها را در تب زمان‌بندی با اختصاص مناطق مجاز محدود کنید.</DarknessWarningLetterText>
   <!-- EN: Darkness wavering -->
   <DarknessWaveringLetterLabel>تاریکی در حال تزلزل</DarknessWaveringLetterLabel>
   <!-- EN: With the destruction of the noctolith, a faint crack appears in the darkness, before being filled with more of the sooty black.\n\nDestroy the remaining noctoliths to end the unnatural darkness. -->

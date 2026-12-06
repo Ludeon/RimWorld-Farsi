@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- EN: Ideoligion forbids -->
-  <IdeoligionForbids>ایدئولوژی ممنوع می‌کند</IdeoligionForbids>
+  <IdeoligionForbids>آیین ممنوع می‌کند</IdeoligionForbids>
   <!-- EN: Only {0}s can build -->
   <OnlyMembersCanBuild>فقط {0}ها می‌توانند بسازند</OnlyMembersCanBuild>
   <!-- EN: {0} is already in progress. -->
@@ -16,7 +16,7 @@
   <!-- EN: You must assign the role of {0} in order to start this ritual. -->
   <CantStartRitualRoleNotAssigned>برای شروع این مراسم باید نقش {0} را اختصاص دهید.</CantStartRitualRoleNotAssigned>
   <!-- EN: There is nobody to convert to {0}. You need a colonist, prisoner, or slave of a different ideoligion. -->
-  <CantStartRitualNoConvertee>کسی برای تبدیل به {0} وجود ندارد. شما به یک مستعمره‌نشین، زندانی یا برده با ایدئولوژی متفاوت نیاز دارید.</CantStartRitualNoConvertee>
+  <CantStartRitualNoConvertee>کسی برای تبدیل به {0} وجود ندارد. شما به یک استعمارگر، زندانی یا برده با آیین متفاوت نیاز دارید.\n</CantStartRitualNoConvertee>
   <!-- EN: {PAWN_nameDef} cannot be {ROLE}. -->
   <CantStartRitualSelectedPawnCannotBeRole>{PAWN_nameDef} نمی‌تواند {ROLE} باشد.</CantStartRitualSelectedPawnCannotBeRole>
   <!-- EN: {PAWN_nameDef} must be a {IDEO_memberName}. -->
@@ -36,7 +36,7 @@
   <!-- EN: Return to slave bed -->
   <ReturnToSlaveBed>بازگشت به تخت برده</ReturnToSlaveBed>
   <!-- EN: not allowed for faction -->
-  <NotAllowedForFaction>برای جناح مجاز نیست</NotAllowedForFaction>
+  <NotAllowedForFaction>برای گروه مجاز نیست</NotAllowedForFaction>
 
   <!-- EN: Remove precept -->
   <RemovePrecept>حذف اصل</RemovePrecept>
@@ -65,7 +65,7 @@
   <!-- EN: Set gender -->
   <SetTargetGender>تنظیم جنسیت</SetTargetGender>
   <!-- EN: must be {0} faction -->
-  <RoleApparelRequirementIncompatibleFaction>باید جناح {0} باشد</RoleApparelRequirementIncompatibleFaction>
+  <RoleApparelRequirementIncompatibleFaction>باید گروه {0} باشد</RoleApparelRequirementIncompatibleFaction>
   <!-- EN: tribal -->
   <RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>قبیله‌ای</RoleApparelRequirementIncompatibleFaction_Allowed_Tribal>
   <!-- EN: non-tribal -->

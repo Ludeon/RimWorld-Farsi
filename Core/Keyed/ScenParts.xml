@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- ======================== Non-grouped ========================-->
@@ -6,7 +6,7 @@
   <!-- EN: Title -->
   <ScenarioTitle>عنوان سناریو</ScenarioTitle>
   <!-- EN: Your faction will be a {0}. -->
-  <ScenPart_PlayerFaction>جناح شما یک {0} خواهد بود.</ScenPart_PlayerFaction>
+  <ScenPart_PlayerFaction>گروه شما یک {0} خواهد بود.</ScenPart_PlayerFaction>
 
   <!-- EN: Start with 1 person. -->
   <ScenPart_StartWithPawn>با ۱ نفر شروع کنید.</ScenPart_StartWithPawn>
@@ -21,7 +21,7 @@
   <ScenPart_StartingResearchFinished>با تحقیق شروع کنید: {0}</ScenPart_StartingResearchFinished>
   
   <!-- EN: Arrive in drop pods. -->
-  <ScenPart_ArriveInDropPods>با کپسول‌های فرود وارد شوید.</ScenPart_ArriveInDropPods>
+  <ScenPart_ArriveInDropPods>ورود با کپسول‌های پرتاب.</ScenPart_ArriveInDropPods>
 
   <!-- EN: The stat "{0}" will be universally multiplied by {1}. -->
   <ScenPart_StatFactor>آمار "{0}" به طور کلی در {1} ضرب خواهد شد.</ScenPart_StatFactor>
@@ -61,14 +61,16 @@
   <PawnCount>{COUNT} {KINDLABEL}</PawnCount>
   
   <!-- EN: One or more parts in this scenario could not be loaded due to missing modded content.\n\nYou can load the scenario with all its required mods, or load it anyway without the missing scenario parts. -->
-  <ScenPart_Error>یک یا چند بخش در این سناریو به دلیل محتوای مود شده گمشده بارگیری نشد.\n\nشما می‌توانید سناریو را با تمام مودهای مورد نیاز آن بارگیری کنید، یا بدون بخش‌های گمشده سناریو آن را بارگیری کنید.</ScenPart_Error>
+  <ScenPart_Error>یک یا چند بخش در این سناریو به دلیل نبود محتوای ماد بارگذاری نشد.
+
+می‌توانید سناریو را با تمام ماد‌های مورد نیازش بارگذاری کنید، یا به هر حال بدون بخش‌های ناموجود سناریو آن را بارگذاری نمایید.</ScenPart_Error>
 
   <!-- ======================== Grouped ========================-->
 
   <!-- EN: Start with -->
   <ScenPart_StartWith>شروع با</ScenPart_StartWith>
   <!-- EN: Map is scattered with -->
-  <ScenPart_MapScatteredWith>نقشه با پراکنده شده است</ScenPart_MapScatteredWith>
+  <ScenPart_MapScatteredWith>اقلام پراکنده در نقشه:</ScenPart_MapScatteredWith>
   <!-- EN: Permanent game condition(s) -->
   <ScenPart_PermaGameCondition>شرایط دائمی بازی</ScenPart_PermaGameCondition>
   <!-- EN: Incident(s) disabled -->

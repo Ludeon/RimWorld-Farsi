@@ -183,7 +183,7 @@
   <!-- EN: Obelisk duplicate -->
   <ObeliskDuplicationLetterLabel>همزاد ابلیسک</ObeliskDuplicationLetterLabel>
   <!-- EN: While {PAWN_nameDef} interacted with the obelisk, it pulsed with energy and generated a flash of light. {PAWN_nameDef} found {PAWN_objective}self face to face with a copy of {PAWN_objective}self! The duplicate claims to be the real {PAWN_nameDef} and has joined your colony. -->
-  <ObeliskDuplicationLetter>هنگامی که {PAWN_nameDef} با ابلیسک تعامل کرد، با پالس انرژی نوری ساطع شد. {PAWN_nameDef} ناگهان خود را رو در رو با نسخه‌ای همسان از خود دید! این همزاد ادعا می‌کند که {PAWN_nameDef} واقعی است و به کلونی شما پیوسته است.</ObeliskDuplicationLetter>
+  <ObeliskDuplicationLetter>هنگامی که {PAWN_nameDef} با ابلیسک تعامل کرد، با پالس انرژی نوری ساطع شد. {PAWN_nameDef} ناگهان خود را رو در رو با نسخه‌ای همسان از خود دید! این همزاد ادعا می‌کند که {PAWN_nameDef} واقعی است و به مستعمره شما پیوسته است.</ObeliskDuplicationLetter>
 
   <!-- EN: Obelisk failure -->
   <ObeliskDuplicationFailedLetterLabel>شکست ابلیسک</ObeliskDuplicationFailedLetterLabel>
@@ -312,7 +312,7 @@
   <Emerging>متال‌هورور در حال خروج است</Emerging>
   
   <!-- EN: Implanted before arrival at your colony -->
-  <ImplantSourceUnknown>قبل از ورود به کلونی شما کاشته شده است</ImplantSourceUnknown>
+  <ImplantSourceUnknown>قبل از ورود به مستعمره شما کاشته شده است</ImplantSourceUnknown>
   <!-- EN: Implanter insectoid -->
   <InsectImplant>حشره‌سان کاشته‌شده</InsectImplant>
   <!-- EN: Implanted during sleep by {SOURCE_nameDef} -->
@@ -349,7 +349,7 @@
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged for unknown reasons. -->
   <MetalhorrorReasonRandom>متال‌هورور {INFECTED_nameDef} به دلایل نامعلومی بیرون آمد.</MetalhorrorReasonRandom>
   <!-- EN: {INFECTED_nameDef}'s metalhorror emerged upon sensing it was being taken away from the colony. -->
-  <MetalhorrorReasonTriedToLeaveMap>متال‌هورور {INFECTED_nameDef} با احساس اینکه از کلونی دور می‌شود بیرون آمد.</MetalhorrorReasonTriedToLeaveMap>
+  <MetalhorrorReasonTriedToLeaveMap>متال‌هورور {INFECTED_nameDef} با احساس اینکه از مستعمره دور می‌شود، ظاهر شد.</MetalhorrorReasonTriedToLeaveMap>
   
   <!-- EN: Metalhorror detected -->
   <MetalhorrorDetected>متال‌هورور شناسایی شد</MetalhorrorDetected>
@@ -379,7 +379,7 @@
   <!-- EN: Metalhorrors awakening -->
   <LetterMetalhorrorReawakeningLabel>بیدار شدن متال‌هورورها</LetterMetalhorrorReawakeningLabel>
   <!-- EN: The metalhorrors have been disturbed and are awakening again! -->
-  <LetterMetalhorrorReawakening>متال‌هورورهای خوابیده در حال بیدار شدن هستند! آن‌ها برای کشتن به کلونی شما هجوم می‌آورند.</LetterMetalhorrorReawakening>
+  <LetterMetalhorrorReawakening>متال‌هورورها بیدار شده و دوباره در حال ظهور هستند!</LetterMetalhorrorReawakening>
 
   <!-- EN: The metalhorrors are beginning to hibernate. They will awaken again if disturbed. -->
   <MessageMetalHorrorDormant>متال‌هورورها در حال خواب زمستانی هستند. آن‌ها در صورت مزاحمت بیدار خواهند شد.</MessageMetalHorrorDormant>
@@ -419,18 +419,18 @@
   <!-- EN: Create corpse stockpile -->
   <CreateCorpseStockpile>ایجاد انبار جسد</CreateCorpseStockpile>
   <!-- EN: Create a dumping stockpile zone around the harbinger tree for corpses.\n\nHarbinger trees will consume nearby corpses and raw meat. If well fed, the trees will grow faster and create new harbinger trees. -->
-  <CreateCorpseStockpileDesc>ایجاد یک منطقه زباله‌دانی برای اجساد در اطراف درخت شوم.</CreateCorpseStockpileDesc>
+  <CreateCorpseStockpileDesc>برای اجساد، یک منطقه زباله‌دانی در اطراف درخت شوم ایجاد کنید.\n\nدرختان شوم از اجساد و گوشت خام نزدیک تغذیه می‌کنند. اگر به خوبی تغذیه شوند، درختان سریع‌تر رشد کرده و درختان شوم جدیدی ایجاد می‌کنند.</CreateCorpseStockpileDesc>
 
   <!-- EN: Void node has been disabled. -->
   <VoidNodeDisabled>گره خلأ غیرفعال شده است.</VoidNodeDisabled>
 
   <!-- Creepjoiners -->
   <!-- EN: {PAWN_pronoun} wants to talk. You can send a colonist to hear what {PAWN_pronoun} has to say. -->
-  <LetterCreeperAppearedAppended>{PAWN_pronoun} می‌خواهد صحبت کند. می‌توانید یک مهاجر بفرستید تا با او گفتگو کند.</LetterCreeperAppearedAppended>
+  <LetterCreeperAppearedAppended>{PAWN_pronoun} می‌خواهد صحبت کند. می‌توانید یک استعمارگر بفرستید تا با او گفتگو کند.</LetterCreeperAppearedAppended>
   <!-- EN: {PAWN_nameDef} wants to join -->
   <LetterCreeperInviteJoins>{PAWN_nameDef} می‌خواهد ملحق شود</LetterCreeperInviteJoins>
   <!-- EN: {PAWN_pronoun} may be very useful, but you also sense there is something {PAWN_nameDef} is not telling you. -->
-  <LetterCreeperInviteAppend>{PAWN_pronoun} ممکن است بسیار مفید باشد، اما شما نیز خطر بالقوه را حس می‌کنید.</LetterCreeperInviteAppend>
+  <LetterCreeperInviteAppend>{PAWN_pronoun} ممکن است بسیار مفید باشد، اما شما همچنین احساس می‌کنید که {PAWN_nameDef} چیزی را پنهان می‌کند.</LetterCreeperInviteAppend>
   
   <!-- EN: Allow {PAWN_nameDef} to join -->
   <AcceptCreeper>اجازه پیوستن به {PAWN_nameDef}</AcceptCreeper>
@@ -563,7 +563,7 @@
   <!-- EN: Corpse shard -->
   <UnnaturalCorpseDeactivatedLetter>تکه آرکوتک جسد</UnnaturalCorpseDeactivatedLetter>
   <!-- EN: {PAWN_nameDef} extracted an archotech shard from the unnatural corpse, the corpse then began to violently bloat and exploded into gore. -->
-  <UnnaturalCorpseDeactivatedLetterDesc>{PAWN_nameDef} یک تکه آرکوتک را از جسد استخراج کرد.</UnnaturalCorpseDeactivatedLetterDesc>
+  <UnnaturalCorpseDeactivatedLetterDesc>{PAWN_nameDef} یک تکه آرکوتک را از جسد استخراج کرد، سپس جسد به شدت متورم شده و منفجر شد.</UnnaturalCorpseDeactivatedLetterDesc>
   <!-- EN: {PAWN_nameDef} is feeling better already. -->
   <UnnaturalCorpseDeactivatedLetterDescAppended>{PAWN_nameDef} از هم‌اکنون احساس بهتری دارد.</UnnaturalCorpseDeactivatedLetterDescAppended>
   
@@ -583,7 +583,7 @@
   <!-- EN: Unnatural corpse -->
   <UnnaturalCorpseAwakeningLetter>بیدار شدن جسد غیرطبیعی</UnnaturalCorpseAwakeningLetter>
   <!-- EN: {PAWN_nameDef} feels the unnatural corpse growing rapidly stronger. Some horrible consciousness is flickering within it.\n\nSomething awful will happen in the next few days. -->
-  <UnnaturalCorpseAwakeningLetterDesc>{PAWN_nameDef} حس می‌کند که جسد غیرطبیعی دارد بیدار می‌شود...</UnnaturalCorpseAwakeningLetterDesc>
+  <UnnaturalCorpseAwakeningLetterDesc>{PAWN_nameDef} حس می‌کند که جسد غیرطبیعی به سرعت قوی‌تر می‌شود. یک آگاهی وحشتناک در آن در حال سوسو زدن است.\n\nچیزی هولناک در چند روز آینده اتفاق خواهد افتاد.</UnnaturalCorpseAwakeningLetterDesc>
   <!-- EN: Destroy the corpse before it's too late. -->
   <UnnaturalCorpseAwakeningLetterExtra_StudyComplete>قبل از اینکه خیلی دیر شود جسد را نابود کنید.</UnnaturalCorpseAwakeningLetterExtra_StudyComplete>
   <!-- EN: Study the corpse to learn how to destroy it. -->
@@ -592,7 +592,7 @@
   <!-- EN: Corpse awakened -->
   <UnnaturalCorpseAwokenLetter>جسد بیدار شد</UnnaturalCorpseAwokenLetter>
   <!-- EN: The unnatural corpse is rising! It intends to attack {PAWN_nameDef}!\n\nThe corpse will follow {PAWN_nameDef} forever no matter how far {PAWN_pronoun} goes.\n\nYou must destroy it now. -->
-  <UnnaturalCorpseAwokenLetterDesc>جسد غیرطبیعی برخاسته است! قصد دارد به {PAWN_nameDef} حمله کند.</UnnaturalCorpseAwokenLetterDesc>
+  <UnnaturalCorpseAwokenLetterDesc>جسد غیرطبیعی برخاسته است! قصد دارد به {PAWN_nameDef} حمله کند!\n\nاین جسد برای همیشه {PAWN_nameDef} را دنبال خواهد کرد، مهم نیست که {PAWN_pronoun} تا چه حد دور شود.\n\nباید آن را اکنون نابود کنید.</UnnaturalCorpseAwokenLetterDesc>
 
   <!-- EN: Unnatural corpse destroyed! -->
   <UnnaturalCorpseAwokenDefeatedLetter>جسد غیرطبیعی نابود شد!</UnnaturalCorpseAwokenDefeatedLetter>
@@ -617,7 +617,7 @@
   <!-- EN: Cube coma: {PAWN_labelShort} -->
   <LetterLabelGoldenCubeComa>کمای مکعب: {PAWN_labelShort}</LetterLabelGoldenCubeComa>
   <!-- EN: {PAWN_labelShort}'s cube withdrawal has sent {PAWN_objective} into a coma. {PAWN_pronoun} will remain in a coma until the golden cube's psychic link has completely dissipated. -->
-  <LetterGoldenCubeComa>علائم ترک مکعب طلایی، {PAWN_labelShort} را به کما برده است.</LetterGoldenCubeComa>
+  <LetterGoldenCubeComa>علائم ترک مکعب طلایی، {PAWN_labelShort} را به کما برده است. {PAWN_pronoun} تا زمانی که پیوند روانی مکعب طلایی به طور کامل از بین نرود، در کما باقی خواهد ماند.</LetterGoldenCubeComa>
 
   <!-- EN: Deactivating the golden cube will cause any cube-interested people to enter a violent berserk rage. Any cube-interested people in caravans will be permanently lost. -->
   <CubeDeactivationConfirmation>غیرفعال کردن مکعب طلایی باعث خشم تمام افراد شیفته مکعب خواهد شد.</CubeDeactivationConfirmation>
@@ -630,7 +630,7 @@
   <!-- EN: Cube deactivation -->
   <CubeDeactivationBerserk>غیرفعال‌سازی مکعب</CubeDeactivationBerserk>
   <!-- EN: {PAWN_labelShort} has successfully destroyed the golden cube. The psychic whiplash has driven colonists into a berserk rage! -->
-  <CubeDeactivationBerserkDesc>{PAWN_labelShort} مکعب طلایی را با موفقیت نابود کرد.</CubeDeactivationBerserkDesc>
+  <CubeDeactivationBerserkDesc>{PAWN_labelShort} با موفقیت مکعب طلایی را نابود کرد. شلاق روانی، استعمارگران را به خشم دیوانه‌وار کشانده است!</CubeDeactivationBerserkDesc>
   <!-- EN: These people have entered a temporary berserk rage -->
   <CubeDeactivationBerserkPawns>این افراد وارد خشم دیوانه‌وار موقت شده‌اند</CubeDeactivationBerserkPawns>
   <!-- EN: These people in caravans have run away in a rage -->
@@ -686,7 +686,7 @@
   <!-- EN: Colonists returned -->
   <LetterLabelLabyrinthExit>بازگشت ساکنان</LetterLabelLabyrinthExit>
   <!-- EN: The whirring obelisk has returned your abducted colonists. Shortly after doing so, it vanished into thin air.\n\nBe careful, the obelisk may have returned other creatures as well. -->
-  <LetterLabyrinthExit>ابلیسک چرخان ساکنان ربوده شده شما را بازگردانده است.</LetterLabyrinthExit>
+  <LetterLabyrinthExit>ابلیسک چرخان ساکنان ربوده شده شما را بازگردانده است. پس از آن، ناپدید شد.\n\nمراقب باشید، ممکن است ابلیسک موجودات دیگری را نیز بازگردانده باشد.</LetterLabyrinthExit>
 
   <!-- EN: Jammed shut. Must be forced open. -->
   <GrayDoorJammed>گیر کرده و بسته است. باید به زور باز شود.</GrayDoorJammed>
@@ -725,7 +725,7 @@
   <!-- EN: Disturbing vision -->
   <VoidMonolithVisionLabel>رویا و بینش نگران‌کننده</VoidMonolithVisionLabel>
   <!-- EN: {PAWN_nameDef} has had a strange dream. In it, {PAWN_pronoun} saw a black shape, unfurling in space and time, growing and consuming. The shape originated from a nearby crumbled monolith.\n\nUpon waking from the vision, {PAWN_nameDef} feels strangely drawn to the monolith. It calls to {PAWN_objective}. -->
-  <VoidMonolithVisionText>{PAWN_nameDef} خواب عجیبی دید. در آن رویا، تصاویری از مونولیت و تاریکی بی‌پایان به او الهام شد.</VoidMonolithVisionText>
+  <VoidMonolithVisionText>در خوابی عجیب، {PAWN_nameDef} تصاویری از یک شکل سیاه را دید که در فضا و زمان گسترش می‌یابد، رشد می‌کند و همه چیز را می‌بلعد. این شکل از یک مونولیت فرسوده در نزدیکی منشاء گرفته است.\n\nپس از بیدار شدن از این رویا، {PAWN_nameDef} احساس می‌کند به مونولیت کشیده می‌شود. مونولیت او را فرا می‌خواند.</VoidMonolithVisionText>
   <!-- EN: Choose who should do this -->
   <VoidMonolithChooseActivator>انتخاب کنید چه کسی باید این کار را انجام دهد</VoidMonolithChooseActivator>
   <!-- EN: Target is downed -->
@@ -765,7 +765,7 @@
 
   <!-- Void Awakening -->
   <!-- EN: Awakening the void monolith will engulf your colony in darkness for days and attract powerful entities. Make sure you are well prepared:\n\n- Stockpile food, building material, and weapons.\n- Make sure your colony is well lit, and has ample power. Avoid relying on solar generators.\n- Ensure your colony is well defended, and your colonists are ready to fight.\n\nOnce you awaken the void monolith, there is no going back.\n\nAre you sure you want to continue? -->
-  <VoidAwakeningConfirmationText>بیدار کردن مونولیت خلأ، کلونی شما را برای روزها در تاریکی فرو خواهد برد و موجودات قدرتمندی را جذب خواهد کرد. اطمینان حاصل کنید که کاملاً آماده‌اید:\n\n- غذا، مصالح ساختمانی و سلاح ذخیره کنید.\n- اطمینان یابید که کلونی روشنایی کافی و برق فراوان دارد. از اتکا به ژنراتورهای خورشیدی بپرهیزید.\n- مطمئن شوید که کلونی به خوبی دفاع می‌شود و ساکنان آماده نبرد هستند.\n\nهنگامی که مونولیت خلأ را بیدار کنید، راه بازگشتی وجود ندارد.\n\nآیا مطمئن هستید که می‌خواهید ادامه دهید؟</VoidAwakeningConfirmationText>
+  <VoidAwakeningConfirmationText>بیدار کردن مونولیت خلأ، مستعمره شما را برای روزها در تاریکی فرو خواهد برد و موجودات قدرتمندی را جذب خواهد کرد. اطمینان حاصل کنید که کاملاً آماده‌اید:\n\n- غذا، مصالح ساختمانی و سلاح ذخیره کنید.\n- اطمینان یابید که مستعمره روشنایی کافی و برق فراوان دارد. از اتکا به ژنراتورهای خورشیدی بپرهیزید.\n- مطمئن شوید که مستعمره به خوبی دفاع می‌شود و استعمارگران آماده نبرد هستند.\n\nهنگامی که مونولیت خلأ را بیدار کنید، راه بازگشتی وجود ندارد.\n\nآیا مطمئن هستید که می‌خواهید ادامه دهید؟</VoidAwakeningConfirmationText>
   <!-- EN: A sphere of writhing psychic energy rises before {PAWN_nameDef}.\n\n{PAWN_nameDef} feels a presence inside {PAWN_possessive} mind, deeper than any normal human sense. {PAWN_pronoun} stands on the shoreline of an infinite black ocean of power. It beckons {PAWN_objective} in...\n\nNearby archotech devices support the sphere along fragile connections. {PAWN_nameDef} could disrupt them, closing this link between worlds.\n\nOr, {PAWN_pronoun} could step into the sphere and merge with the void. It's unknown what dark power could be gained from such an inhuman act. -->
   <VoidNodeLetter>کره‌ای از انرژی روانی مواج در برابر {PAWN_nameDef} بالا می‌آید.\n\n{PAWN_nameDef} حضوری را در درون ذهن {PAWN_possessive} حس می‌کند، عمیق‌تر از هر حس عادی انسانی. {PAWN_pronoun} بر ساحل اقیانوسی بی‌پایان و تاریک از قدرت ایستاده است. او را به درون فرا می‌خواند...\n\nدستگاه‌های آرکوتک مجاور، این کره را از طریق اتصالات شکننده‌ای حفظ می‌کنند. {PAWN_nameDef} می‌تواند آن‌ها را مختل کند و این پیوند میان جهان‌ها را ببندد.\n\nیا اینکه {PAWN_pronoun} می‌تواند پا به درون کره بگذارد و با خلأ یکی شود. مشخص نیست چه قدرت تاریکی ممکن است از چنین عمل غیرانسانی به دست آید.</VoidNodeLetter>
   <!-- EN: Disrupt the link -->

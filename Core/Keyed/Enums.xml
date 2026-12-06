@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Glow -->
@@ -195,7 +195,7 @@
   <!-- EN: Standing -->
   <PlayerPawnsArriveMethod_Standing>ایستاده</PlayerPawnsArriveMethod_Standing>
   <!-- EN: Drop pods -->
-  <PlayerPawnsArriveMethod_DropPods>کپسول‌های سقوط</PlayerPawnsArriveMethod_DropPods>
+  <PlayerPawnsArriveMethod_DropPods>کپسول‌های پرتاب</PlayerPawnsArriveMethod_DropPods>
 
   <!-- Pawn generation context -->
   <!-- EN: all characters -->
@@ -251,7 +251,7 @@
   <!-- EN: Weapons below portrait -->
   <ShowWeaponsUnderPortrait>سلاح‌ها زیر پرتره</ShowWeaponsUnderPortrait>
   <!-- EN: Show weapons below each person's portrait on the colonist bar at the top of the screen -->
-  <ShowWeaponsUnderPortraitTooltip>نمایش سلاح‌ها زیر پرتره هر شخص در نوار مهاجران در بالای صفحه</ShowWeaponsUnderPortraitTooltip>
+  <ShowWeaponsUnderPortraitTooltip>نمایش سلاح‌ها زیر تصویر هر فرد در نوار استعمارگران در بالای صفحه</ShowWeaponsUnderPortraitTooltip>
   <!-- EN: always -->
   <ShowWeapons_Always>همیشه</ShowWeapons_Always>
   <!-- EN: while drafted -->
@@ -353,9 +353,9 @@
   
   <!-- ExtraFactionType -->
   <!-- EN: home faction -->
-  <ExtraFactionType_HomeFaction>جناح خانه</ExtraFactionType_HomeFaction>
+  <ExtraFactionType_HomeFaction>گروه اصلی</ExtraFactionType_HomeFaction>
   <!-- EN: remote host faction -->
-  <ExtraFactionType_HostFaction>جناح میزبان از راه دور</ExtraFactionType_HostFaction>
+  <ExtraFactionType_HostFaction>گروه میزبان دوردست</ExtraFactionType_HostFaction>
   <!-- EN: group -->
   <ExtraFactionType_MiniFaction>گروه</ExtraFactionType_MiniFaction>
 

@@ -42,7 +42,7 @@
   <!-- EN: floor etching -->
   <FloorEtching.label>نقش حک شده کف</FloorEtching.label>
   <!-- EN: A crude sketch drawn onto the ground.\n\nWith sufficient time, you may be able to decipher it. Select a colonist and right-click the etching to inspect it. -->
-  <FloorEtching.description>نقشی ساده که روی زمین کشیده شده.\n\nبا زمان کافی، ممکن است بتوانید آن را رمزگشایی کنید. یک مستعمره‌نشین انتخاب کنید و روی نقش راست کلیک کنید تا آن را بررسی کنید.</FloorEtching.description>
+  <FloorEtching.description>نقشی ساده که روی زمین کشیده شده است.\n\nبا زمان کافی، ممکن است بتوانید آن را رمزگشایی کنید. یک استعمارگر انتخاب کنید و روی نقش راست کلیک کنید تا آن را بررسی کنید.</FloorEtching.description>
   <!-- EN: Choose someone to decipher this floor etching. -->
   <FloorEtching.comps.CompFloorEtching.activateDescString>کسی را برای رمزگشایی این نقش کف انتخاب کنید.</FloorEtching.comps.CompFloorEtching.activateDescString>
   <!-- EN: Decipher... -->
@@ -54,7 +54,7 @@
   <!-- EN: Choose who should do this -->
   <FloorEtching.comps.CompFloorEtching.guiLabelString>انتخاب کنید که چه کسی این کار را انجام دهد</FloorEtching.comps.CompFloorEtching.guiLabelString>
   <!-- EN: Send a colonist to decipher this. -->
-  <FloorEtching.comps.CompFloorEtching.inspectString>مستعمره‌نشینی برای رمزگشایی این ارسال کنید.</FloorEtching.comps.CompFloorEtching.inspectString>
+  <FloorEtching.comps.CompFloorEtching.inspectString>مستعمارگری برای رمزگشایی این ارسال کنید.</FloorEtching.comps.CompFloorEtching.inspectString>
   <!-- EN: Decipher floor etching -->
   <FloorEtching.comps.CompFloorEtching.jobString>رمزگشایی نقش کف</FloorEtching.comps.CompFloorEtching.jobString>
   <!-- EN: {PAWN_nameDef} has successfully deciphered the floor etching. -->
@@ -63,7 +63,7 @@
   <!-- EN: floor etching -->
   <FloorEtchingRambling.label>نقش حک شده کف هذیانی</FloorEtchingRambling.label>
   <!-- EN: A crude sketch drawn onto the ground.\n\nWith sufficient time, you may be able to decipher it. Select a colonist and right-click the etching to inspect it. -->
-  <FloorEtchingRambling.description>نقشی ساده که روی زمین کشیده شده.\n\nبا زمان کافی، ممکن است بتوانید آن را رمزگشایی کنید. یک مستعمره‌نشین انتخاب کنید و روی نقش راست کلیک کنید تا آن را بررسی کنید.</FloorEtchingRambling.description>
+  <FloorEtchingRambling.description>نقشی ساده که روی زمین کشیده شده است.\n\nبا زمان کافی، ممکن است بتوانید آن را رمزگشایی کنید. یک استعمارگر انتخاب کنید و روی نقش راست کلیک کنید تا آن را بررسی کنید.</FloorEtchingRambling.description>
   <!-- EN: Choose someone to decipher this floor etching. -->
   <FloorEtchingRambling.comps.CompFloorEtchingRambling.activateDescString>کسی را برای رمزگشایی این نقش کف انتخاب کنید.</FloorEtchingRambling.comps.CompFloorEtchingRambling.activateDescString>
   <!-- EN: Decipher... -->
@@ -75,7 +75,7 @@
   <!-- EN: Choose who should do this -->
   <FloorEtchingRambling.comps.CompFloorEtchingRambling.guiLabelString>انتخاب کنید که چه کسی این کار را انجام دهد</FloorEtchingRambling.comps.CompFloorEtchingRambling.guiLabelString>
   <!-- EN: Send a colonist to decipher this. -->
-  <FloorEtchingRambling.comps.CompFloorEtchingRambling.inspectString>مستعمره‌نشینی برای رمزگشایی این ارسال کنید.</FloorEtchingRambling.comps.CompFloorEtchingRambling.inspectString>
+  <FloorEtchingRambling.comps.CompFloorEtchingRambling.inspectString>یک استعمارگر را برای رمزگشایی این [[k]] بفرستید.</FloorEtchingRambling.comps.CompFloorEtchingRambling.inspectString>
   <!-- EN: Decipher floor etching -->
   <FloorEtchingRambling.comps.CompFloorEtchingRambling.jobString>رمزگشایی نقش کف</FloorEtchingRambling.comps.CompFloorEtchingRambling.jobString>
   <!-- EN: {PAWN_nameDef} has successfully deciphered the floor etching. -->

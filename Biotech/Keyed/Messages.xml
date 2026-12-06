@@ -18,9 +18,9 @@
   <!-- EN: {0_labelShort} has no available xenogenes to implant. -->
   <MessagePawnHasNoXenogenes>{0_labelShort} هیچ ژن بیگانه قابل کاشتی ندارد.</MessagePawnHasNoXenogenes>
   <!-- EN: Xenogerms can only be implanted into colonists, prisoners, and slaves. -->
-  <MessageCanOnlyTargetColonistsPrisonersAndSlaves>ژن‌های بیگانه فقط می‌توانند در مستعمره‌نشینان، زندانیان و بردگان کاشته شوند.</MessageCanOnlyTargetColonistsPrisonersAndSlaves>
+  <MessageCanOnlyTargetColonistsPrisonersAndSlaves>ژن‌های بیگانه فقط می‌توانند در استعمارگران، زندانیان و بردگان کاشته شوند.</MessageCanOnlyTargetColonistsPrisonersAndSlaves>
   <!-- EN: Cannot implant in temporary faction members. -->
-  <MessageCannotImplantInTempFactionMembers>نمی‌توان در اعضای موقت جناح کاشت کرد.</MessageCannotImplantInTempFactionMembers>
+  <MessageCannotImplantInTempFactionMembers>نمی‌توان در اعضای موقت گروه‌ها کاشت کرد.</MessageCannotImplantInTempFactionMembers>
   <!-- EN: A xenogerm has been completed. -->
   <MessageXenogermCompleted>یک ژن بیگانه تکمیل شده است.</MessageXenogermCompleted>
   <!-- EN: Work on the xenogerm at {0_labelShort} was cancelled: Missing required genepack. -->
@@ -28,7 +28,7 @@
   <!-- EN: Absorbing {PAWN_nameDef}'s xenogerm will anger {0}. -->
   <MessageAbsorbingXenogermWillAngerFaction>جذب ژن بیگانه {PAWN_nameDef}، {0} را عصبانی خواهد کرد.</MessageAbsorbingXenogermWillAngerFaction>
   <!-- EN: {ABILITY_label} can only be used on colonists, prisoners, and slaves. -->
-  <MessageCannotUseOnOtherFactions>{ABILITY_label} فقط می‌تواند روی مستعمره‌نشینان، زندانیان و بردگان استفاده شود.</MessageCannotUseOnOtherFactions>
+  <MessageCannotUseOnOtherFactions>{ABILITY_label} فقط می‌تواند روی استعمارگران، زندانیان و بردگان استفاده شود.</MessageCannotUseOnOtherFactions>
   <!-- EN: {0_labelShort} refuses to become a disliked xenotype. -->
   <MessageCannotBecomeNonPreferredXenotype>{0_labelShort} از تبدیل شدن به یک گونه ژنتیکی ناپسند خودداری می‌کند.</MessageCannotBecomeNonPreferredXenotype>
 
@@ -38,7 +38,7 @@
   <MessageCaravanRemovingEscortingMech>در حال حذف خودکار {MECH_nameDef} از کاروان، زیرا در حال اسکورت {OVERSEER_nameDef} است</MessageCaravanRemovingEscortingMech>
 
   <!-- EN: {0} was a mechanitor. You can remove {0_possessive} {1_label} and use it on a colonist. -->
-  <MessageMechanitorCasketOpened>{0} یک مکانیتور بود. می‌توانید {0_possessive} {1_label} را بردارید و روی یک مستعمره‌نشین استفاده کنید.</MessageMechanitorCasketOpened>
+  <MessageMechanitorCasketOpened>{0} یک مکانیتور بود. می‌توانید {1_label} او را بردارید و روی یک استعمارگر استفاده کنید.</MessageMechanitorCasketOpened>
   
   <!-- EN: Some prisoners' interaction mode required a bloodfeeder. Since the last bloodfeeder is gone, their interaction modes have reset to "No interaction". -->
   <MessageNoBloodfeedersPrisonerInteractionReset>حالت تعامل برخی زندانیان به یک خون‌خوار نیاز داشت. از آنجایی که آخرین خون‌خوار رفته است، حالت‌های تعامل آن‌ها به "بدون تعامل" بازنشانی شده است.</MessageNoBloodfeedersPrisonerInteractionReset>
@@ -164,5 +164,5 @@
   <CombinedGenesExceedMetabolismLimits>ژن‌های ترکیب شده از محدودیت‌های متابولیسم فراتر رفتند.</CombinedGenesExceedMetabolismLimits>
 
   <!-- EN: Starting colonists must be capable of violence in tutorial mode. -->
-  <MessageStartingPawnCapableOfViolence>مهاجران شروع باید در حالت آموزشی قادر به خشونت باشند.</MessageStartingPawnCapableOfViolence>
+  <MessageStartingPawnCapableOfViolence>مستعمره‌نشینان شروع باید در حالت آموزشی قادر به خشونت باشند.</MessageStartingPawnCapableOfViolence>
 </LanguageData>

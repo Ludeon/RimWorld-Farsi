@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- ITab titles -->
@@ -63,7 +63,7 @@
   <!-- EN: Add bill -->
   <AddBill>افزودن کار</AddBill>
   <!-- EN: The recipe {0} requires the skills below. None of your colonists have these skills, so nobody will do this bill. -->
-  <RecipeRequiresSkills>دستور ساخت {0} نیازمند مهارت‌های زیر است. هیچ‌کدام از مستعمره‌نشین‌های شما این مهارت‌ها را ندارند، بنابراین کسی این کار را انجام نخواهد داد.</RecipeRequiresSkills>
+  <RecipeRequiresSkills>دستور ساخت {0} نیازمند مهارت‌های زیر است. هیچ‌کدام از استعمارگران شما این مهارت‌ها را ندارند، بنابراین کسی این کار را انجام نخواهد داد.</RecipeRequiresSkills>
   <!-- EN: Min skill -->
   <MinimumSkill>حداقل مهارت</MinimumSkill>
   <!-- EN: SUSPENDED -->
@@ -73,7 +73,7 @@
   <!-- EN: Plant -->
   <PlantVerb>کاشت</PlantVerb>
   <!-- EN: Copied bill cannot be pasted here -->
-  <ClipboardBillNotAvailableHere>کار کپی‌شده را نمی‌توان در اینجا جایگذاری کرد.</ClipboardBillNotAvailableHere>
+  <ClipboardBillNotAvailableHere>دستور کپی‌شده را نمی‌توان در اینجا جای‌گذاری کرد</ClipboardBillNotAvailableHere>
   <!-- EN: Move up -->
   <ReorderBillUpTip>انتقال به بالا</ReorderBillUpTip>
   <!-- EN: Move down -->
@@ -101,7 +101,7 @@
   <!-- EN: Relations gain on release -->
   <PrisonerReleasePotentialRelationGains>بهبود روابط پس از آزادی</PrisonerReleasePotentialRelationGains>
   <!-- EN: The faction goodwill you will get from the prisoner's faction if you release them. This is affected by the prisoner's identity, health, and mental condition. -->
-  <PrisonerReleaseRelationGainsDesc>اعتبار گروهی که در صورت آزادی زندانی از گروه او دریافت خواهید کرد. این مقدار تحت تأثیر هویت، سلامتی و وضعیت روانی زندانی است.</PrisonerReleaseRelationGainsDesc>
+  <PrisonerReleaseRelationGainsDesc>حسن نیتی که در صورت آزادی زندانی از گروه او دریافت خواهید کرد. این مقدار تحت تأثیر هویت، سلامتی و وضعیت روانی زندانی است.</PrisonerReleaseRelationGainsDesc>
   <!-- EN: Prison break interval -->
   <PrisonBreakMTBDays>فاصله زمانی فرار از زندان</PrisonBreakMTBDays>
   <!-- EN: The average days awake between prison breaks. This is affected by mood, mobility, the number of prison doors, and time since the last prison break.\n\nNote that this does not include time spent asleep. -->
@@ -135,7 +135,7 @@
   <!-- EN: Last resistance reduction -->
   <LastRecruitment>آخرین کاهش مقاومت</LastRecruitment>
   <!-- EN: How much {0_nameDef}'s resistance was reduced by {1} when {0_pronoun} was last recruited. -->
-  <LastRecruitmentDescription>میزان کاهش مقاومت {0_nameDef} به میزان {1} در آخرین استخدام.</LastRecruitmentDescription>
+  <LastRecruitmentDescription>میزان کاهش مقاومت {0_nameDef} توسط {1} در آخرین باری که {0_pronoun} جذب شد.</LastRecruitmentDescription>
   <!-- EN: Opinion of recruiter -->
   <OpinionOfRecruiter>نظر درباره استخدام‌کننده</OpinionOfRecruiter>
   <!-- EN: Recruiter negotiation ability -->
@@ -435,7 +435,7 @@
   <AutocutUnenclosedPenTip>جایگاه اکنون محصور نشده است، بنابراین برش خودکار انجام نمی‌شود.</AutocutUnenclosedPenTip>
 
   <!-- EN: Auto-cut blocking plants -->
-  <WindTurbineAutoCut_EnabledCheckbox>برش خودکار گیاهان مسدودکننده توربین بادی</WindTurbineAutoCut_EnabledCheckbox>
+  <WindTurbineAutoCut_EnabledCheckbox>قطع خودکار گیاهان مزاحم</WindTurbineAutoCut_EnabledCheckbox>
   
   <!-- Study tab  -->
   <!-- EN: Study progress -->

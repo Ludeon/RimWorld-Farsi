@@ -38,7 +38,7 @@
   <!-- EN: Carriers of this gene are hormonally high-strung and very aggressive. They are three times as likely to start social fights. Any mental break they have will be of an aggressive type. -->
   <Aggression_HyperAggressive.description>حاملان این ژن از نظر هورمونی قوی و بسیار تهاجمی هستند. آنها سه برابر بیشتر در معرض دعواهای اجتماعی هستند. هر وقفه ذهنی آنها از نوع تهاجمی خواهد بود.</Aggression_HyperAggressive.description>
   <!-- EN: aggro -->
-  <Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>aggro</Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>
+  <Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>توجه</Aggression_HyperAggressive.symbolPack.prefixSymbols.0.symbol>
   <!-- EN: hate -->
   <Aggression_HyperAggressive.symbolPack.prefixSymbols.1.symbol>نفرت</Aggression_HyperAggressive.symbolPack.prefixSymbols.1.symbol>
   <!-- EN: fight -->
@@ -129,7 +129,7 @@
   <!-- EN: feeb -->
   <Delicate.symbolPack.prefixSymbols.5.symbol>فیب</Delicate.symbolPack.prefixSymbols.5.symbol>
   <!-- EN: fragi -->
-  <Delicate.symbolPack.prefixSymbols.6.symbol>fragi</Delicate.symbolPack.prefixSymbols.6.symbol>
+  <Delicate.symbolPack.prefixSymbols.6.symbol>فراغی</Delicate.symbolPack.prefixSymbols.6.symbol>
   
   <!-- EN: quick study -->
   <Learning_Fast.label>مطالعه سریع</Learning_Fast.label>
@@ -146,7 +146,7 @@
   <!-- EN: neuro -->
   <Learning_Fast.symbolPack.prefixSymbols.4.symbol>عصبی</Learning_Fast.symbolPack.prefixSymbols.4.symbol>
   <!-- EN: mnemo -->
-  <Learning_Fast.symbolPack.prefixSymbols.5.symbol>Mnemo</Learning_Fast.symbolPack.prefixSymbols.5.symbol>
+  <Learning_Fast.symbolPack.prefixSymbols.5.symbol>یادداشت</Learning_Fast.symbolPack.prefixSymbols.5.symbol>
   <!-- EN: nerd -->
   <Learning_Fast.symbolPack.suffixSymbols.0.symbol>نرد</Learning_Fast.symbolPack.suffixSymbols.0.symbol>
   <!-- EN: brain -->
@@ -244,7 +244,7 @@
   <!-- EN: hercu -->
   <MeleeDamage_Strong.symbolPack.prefixSymbols.3.symbol>هرکو</MeleeDamage_Strong.symbolPack.prefixSymbols.3.symbol>
   <!-- EN: achillo -->
-  <MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>achillo</MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>
+  <MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>آچیلو</MeleeDamage_Strong.symbolPack.prefixSymbols.4.symbol>
   <!-- EN: basher -->
   <MeleeDamage_Strong.symbolPack.wholeNameSymbols.0.symbol>بشور</MeleeDamage_Strong.symbolPack.wholeNameSymbols.0.symbol>
   <!-- EN: striker -->
@@ -299,7 +299,7 @@
   <!-- EN: very unhappy -->
   <Mood_Depressive.label>بسیار ناراضی</Mood_Depressive.label>
   <!-- EN: Carriers of this gene are highly predisposed to negative emotion. They'll see the bad in every situation and have a much lower mood than others. -->
-  <Mood_Depressive.description>حاملان این ژن به شدت مستعد احساسات منفی هستند. آنها بدی‌ها را در هر موقعیتی می‌بینند و خلق و خوی بسیار پایین تری نسبت به دیگران دارند.</Mood_Depressive.description>
+  <Mood_Depressive.description>حاملان این ژن به شدت مستعد احساسات منفی هستند. آنها بدی‌ها را در هر موقعیتی می‌بینند و خلق و خوی بسیار پایین‌تری نسبت به دیگران دارند.</Mood_Depressive.description>
   <!-- EN: sad -->
   <Mood_Depressive.symbolPack.prefixSymbols.0.symbol>غمگین</Mood_Depressive.symbolPack.prefixSymbols.0.symbol>
   <!-- EN: gray -->
@@ -312,7 +312,7 @@
   <!-- EN: happy -->
   <Mood_Optimist.label>خوشحال</Mood_Optimist.label>
   <!-- EN: Carriers of this gene are predisposed to optimistic feelings. They'll have higher mood than others. -->
-  <Mood_Optimist.description>حاملان این ژن مستعد احساسات خوش بینانه هستند. آنها خلق و خوی بالاتری نسبت به دیگران خواهند داشت.</Mood_Optimist.description>
+  <Mood_Optimist.description>حاملان این ژن مستعد احساسات خوش‌بینانه هستند. آنها خلق و خوی بالاتری نسبت به دیگران خواهند داشت.</Mood_Optimist.description>
   <!-- EN: bright -->
   <Mood_Optimist.symbolPack.prefixSymbols.0.symbol>روشن</Mood_Optimist.symbolPack.prefixSymbols.0.symbol>
   <!-- EN: sun -->
@@ -331,7 +331,7 @@
   <!-- EN: unhappy -->
   <Mood_Pessimist.label>ناراضی</Mood_Pessimist.label>
   <!-- EN: Carriers of this gene are predisposed to pessimistic perceptions. They'll tend to interpret things negatively and have lower mood than others. -->
-  <Mood_Pessimist.description>حاملان این ژن مستعد ادراکات بدبینانه هستند. آنها تمایل دارند چیزها را منفی تفسیر کنند و خلق و خوی پایین تری نسبت به دیگران دارند.</Mood_Pessimist.description>
+  <Mood_Pessimist.description>حاملان این ژن مستعد ادراکات بدبینانه هستند. آنها تمایل دارند چیزها را منفی تفسیر کنند و خلق و خوی پایین‌تری نسبت به دیگران دارند.</Mood_Pessimist.description>
   <!-- EN: sad -->
   <Mood_Pessimist.symbolPack.prefixSymbols.0.symbol>غمگین</Mood_Pessimist.symbolPack.prefixSymbols.0.symbol>
   <!-- EN: gray -->
@@ -344,7 +344,7 @@
   <!-- EN: very happy -->
   <Mood_Sanguine.label>خیلی خوشحالم</Mood_Sanguine.label>
   <!-- EN: Carriers of this gene are highly predisposed to optimism and not at all inclined to think negatively. They'll have much higher mood than others. -->
-  <Mood_Sanguine.description>حاملان این ژن به شدت مستعد خوش بینی هستند و اصلاً تمایلی به تفکر منفی ندارند. آنها خلق و خوی بسیار بالاتری نسبت به دیگران خواهند داشت.</Mood_Sanguine.description>
+  <Mood_Sanguine.description>حاملان این ژن به شدت مستعد خوش‌بینی هستند و اصلاً تمایلی به تفکر منفی ندارند. آنها خلق و خوی بسیار بالاتری نسبت به دیگران خواهند داشت.</Mood_Sanguine.description>
   <!-- EN: bright -->
   <Mood_Sanguine.symbolPack.prefixSymbols.0.symbol>روشن</Mood_Sanguine.symbolPack.prefixSymbols.0.symbol>
   <!-- EN: sun -->

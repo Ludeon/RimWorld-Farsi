@@ -25,7 +25,7 @@
   <!-- EN: {USER_labelShort} used neurotrainer to learn the {1} power. -->
   <AbilityNeurotrainerUsed>{USER_labelShort} از نورال‌ترینر برای یادگیری قدرت {1} استفاده کرد.</AbilityNeurotrainerUsed>
   <!-- EN: requires psylink -->
-  <PsycastNeurotrainerNoPsylink>نیاز به پسالینک دارد</PsycastNeurotrainerNoPsylink>
+  <PsycastNeurotrainerNoPsylink>نیاز به پیوند روانی دارد</PsycastNeurotrainerNoPsylink>
   <!-- EN: {USER_labelShort} already knows {1}. -->
   <PsycastNeurotrainerAbilityAlreadyLearned>{USER_labelShort} قبلاً {1} را می‌داند.</PsycastNeurotrainerAbilityAlreadyLearned>
 
@@ -44,17 +44,17 @@
   
   <!-- Meditation -->
   <!-- EN: Psyfocus -->
-  <Psyfocus>پسافوکوس</Psyfocus>
+  <Psyfocus>تمرکز روانی</Psyfocus>
   <!-- EN: Psyfocus -->
-  <PsyfocusLabelGizmo>پسافوکوس</PsyfocusLabelGizmo>
+  <PsyfocusLabelGizmo>تمرکز روانی</PsyfocusLabelGizmo>
   <!-- EN: Psyfocus is a special type of mental structuring which is necessary to use psychic powers. Psyfocus dissipates over time, and must be built by regular meditation. Losing all psyfocus makes someone unable to use psychic powers, but has no other consequences.\n\nHigher levels of psyfocus permit higher-level powers, but also increase the rate of psyfocus dissipation -->
-  <PsyfocusDesc>پسافوکوس نوع خاصی از ساختاردهی ذهنی است که برای استفاده از قدرت‌های روانی ضروری است. پسافوکوس با گذشت زمان از بین می‌رود و باید با مدیتیشن منظم ساخته شود. از دست دادن تمام پسافوکوس باعث می‌شود فرد نتواند از قدرت‌های روانی استفاده کند، اما پیامدهای دیگری ندارد.\n\nسطوح بالاتر پسافوکوس امکان استفاده از قدرت‌های سطح بالاتر را می‌دهد، اما همچنین نرخ از بین رفتن پسافوکوس را افزایش می‌دهد</PsyfocusDesc>
+  <PsyfocusDesc>تمرکز روانی نوع خاصی از ساختاردهی ذهنی است که برای استفاده از قدرت‌های روان‌پیما ضروری است. تمرکز روانی با گذشت زمان کاهش می‌یابد و باید با مدیتیشن منظم ساخته شود. از دست دادن تمام تمرکز روانی باعث می‌شود فرد نتواند از قدرت‌های روان‌پیما استفاده کند، اما پیامدهای دیگری ندارد.\n\nسطوح بالاتر تمرکز روانی امکان استفاده از قدرت‌های سطح بالاتر را می‌دهد، اما همچنین نرخ کاهش تمرکز روانی را افزایش می‌دهد</PsyfocusDesc>
   <!-- EN: {0}-{1}% -->
   <PsyfocusLevelInfoRange>{0}-{1}٪</PsyfocusLevelInfoRange>
   <!-- EN: Up to level {0} powers. -->
   <PsyfocusLevelInfoPsycasts>قدرت‌های تا سطح {0}.</PsyfocusLevelInfoPsycasts>
   <!-- EN: Psyfocus falls at {0} per day. -->
-  <PsyfocusLevelInfoFallRate>پسافوکوس با نرخ {0} در روز کاهش می‌یابد.</PsyfocusLevelInfoFallRate>
+  <PsyfocusLevelInfoFallRate>تمرکز روانی با نرخ {0} در روز کاهش می‌یابد.</PsyfocusLevelInfoFallRate>
   <!-- EN: Meditation focus strength for {LASTUSER_labelShort} -->
   <UserMeditationFocusStrength>قدرت تمرکز مدیتیشن برای {LASTUSER_labelShort}</UserMeditationFocusStrength>
   <!-- EN: Focus effect impacted by -->
@@ -80,11 +80,11 @@
   <!-- EN: {2} per nearby lit flame source ({0} / {1}) -->
   <MeditationFocusPerFlame>{2} به ازای هر منبع شعله روشن نزدیک ({0} / {1})</MeditationFocusPerFlame>
   <!-- EN: Psyfocus gain rate: {0}/d -->
-  <PsyfocusPerDayOfMeditation>نرخ کسب پسافوکوس: {0}/روز</PsyfocusPerDayOfMeditation>
+  <PsyfocusPerDayOfMeditation>نرخ کسب تمرکز روانی: {0}/روز</PsyfocusPerDayOfMeditation>
   <!-- EN: Desired psyfocus -->
-  <DesiredPsyfocus>پسافوکوس مورد نظر</DesiredPsyfocus>
+  <DesiredPsyfocus>تمرکز روانی مورد نظر</DesiredPsyfocus>
   <!-- EN: Click to set desired psyfocus. -->
-  <DesiredPsyfocusDesc>برای تنظیم پسافوکوس مورد نظر کلیک کنید.</DesiredPsyfocusDesc>
+  <DesiredPsyfocusDesc>برای تنظیم تمرکز روانی مورد نظر کلیک کنید.</DesiredPsyfocusDesc>
 
   <!-- EN: no throne assigned. -->
   <AbilitySpeechDisabledNoThroneAssigned>تخت سلطنت اختصاص داده نشده است.</AbilitySpeechDisabledNoThroneAssigned>
@@ -117,15 +117,15 @@
   <!-- EN: Need {0} {1} here (have {2}) -->
   <BeginLinkingRitualNeedSubplants>نیاز به {0} {1} در اینجا (دارید {2})</BeginLinkingRitualNeedSubplants>
   <!-- EN: Need {0} psylink focus type -->
-  <BeginLinkingRitualNeedFocus>نیاز به نوع تمرکز پسالینک {0}</BeginLinkingRitualNeedFocus>
+  <BeginLinkingRitualNeedFocus>نیاز به نوع تمرکز روانی {0}</BeginLinkingRitualNeedFocus>
   <!-- EN: Max psylink level -->
-  <BeginLinkingRitualMaxPsylinkLevel>حداکثر سطح پسالینک</BeginLinkingRitualMaxPsylinkLevel>
+  <BeginLinkingRitualMaxPsylinkLevel>حداکثر سطح پیوند روانی</BeginLinkingRitualMaxPsylinkLevel>
   <!-- EN: Need a free, reachable spot within 3 cells for linking -->
   <BeginLinkingRitualNeedLinkSpot>نیاز به نقطه آزاد و قابل دسترسی در فاصله ۳ سلول برای پیوند</BeginLinkingRitualNeedLinkSpot>
   <!-- EN: Linking ritual completed -->
   <LetterLabelLinkingRitualCompleted>مراسم پیوند کامل شد</LetterLabelLinkingRitualCompleted>
   <!-- EN: {PAWN_labelShort} has completed the linking ritual with {LINKABLE_labelShort}.\n\n{PAWN_pronoun} now has an upgraded psylink, permitting the use of new psychic powers. -->
-  <LetterTextLinkingRitualCompleted>{PAWN_labelShort} مراسم پیوند با {LINKABLE_labelShort} را به پایان رساند.\n\n{PAWN_pronoun} اکنون یک پسالینک ارتقا یافته دارد که امکان استفاده از قدرت‌های روانی جدید را می‌دهد.</LetterTextLinkingRitualCompleted>
+  <LetterTextLinkingRitualCompleted>{PAWN_labelShort} مراسم پیوند با {LINKABLE_labelShort} را به پایان رساند.\n\n{PAWN_pronoun} اکنون یک پیوند روانی ارتقا یافته دارد که امکان استفاده از قدرت‌های روانی جدید را می‌دهد.</LetterTextLinkingRitualCompleted>
   <!-- EN: Additionally, {0} anima grass has been restored. -->
   <LetterTextLinkingRitualCompletedAnimaGrass>علاوه بر این، {0} چمن آنیما بازسازی شده است.</LetterTextLinkingRitualCompletedAnimaGrass>
 
@@ -146,15 +146,15 @@
   <BestowingOutcomeQualitySpecific>کیفیت کلی مراسم اعطا {0} بود که توسط این عوامل تعیین شد</BestowingOutcomeQualitySpecific>
   
   <!-- EN: No colonists that can link with anima tree right now. -->
-  <RitualTargetAnimaTreeNoPawnsToLink>در حال حاضر هیچ مستعمره‌نشینی که بتواند با درخت آنیما پیوند برقرار کند وجود ندارد.</RitualTargetAnimaTreeNoPawnsToLink>
+  <RitualTargetAnimaTreeNoPawnsToLink>در حال حاضر هیچ استعمارگری که بتواند با درخت آنیما پیوند برقرار کند وجود ندارد.</RitualTargetAnimaTreeNoPawnsToLink>
   <!-- EN: No colonists with the natural meditation focus type. -->
-  <RitualTargetAnimaTreeNoPawnsWithNatureFocus>هیچ مستعمره‌نشینی با نوع تمرکز مدیتیشن طبیعی وجود ندارد.</RitualTargetAnimaTreeNoPawnsWithNatureFocus>
+  <RitualTargetAnimaTreeNoPawnsWithNatureFocus>هیچ استعمارگری با نوع تمرکز مدیتیشن طبیعی وجود ندارد.</RitualTargetAnimaTreeNoPawnsWithNatureFocus>
   <!-- EN: Need at least {0} anima grass. -->
   <RitualTargetAnimaTreeNotEnoughAnimaGrass>نیاز به حداقل {0} چمن آنیما.</RitualTargetAnimaTreeNotEnoughAnimaGrass>
   <!-- EN: an anima tree -->
   <RitualTargetAnimaTreeInfo>یک درخت آنیما</RitualTargetAnimaTreeInfo>
   <!-- EN: Must be a colonist with the natural meditation focus type who is below maximum psylink level. -->
-  <RitualTargetAnimaTreeMustBeCapableOfNature>باید مستعمره‌نشینی با نوع تمرکز مدیتیشن طبیعی باشد که زیر حداکثر سطح پسالینک است.</RitualTargetAnimaTreeMustBeCapableOfNature>
+  <RitualTargetAnimaTreeMustBeCapableOfNature>باید استعمارگری با نوع تمرکز مدیتیشن طبیعی باشد که زیر حداکثر سطح پیوند روانی است.</RitualTargetAnimaTreeMustBeCapableOfNature>
   <!-- EN: Must not be psychically deaf. -->
   <RitualTargetAnimaTreeMustBePsychicallySensitive>نباید از نظر روانی ناشنوا باشد.</RitualTargetAnimaTreeMustBePsychicallySensitive>
 

@@ -14,7 +14,7 @@
   <!-- EN: chemical -->
   <DrugDesire.label>شیمیایی</DrugDesire.label>
   <!-- EN: Chemical expresses the desire to ingest drugs. When above a certain level it will create good mood, but when below a certain level it will create increasingly bad mood. -->
-  <DrugDesire.description>شیمیایی تمایل به مصرف مواد مخدر را بیان می‌کند. وقتی بالاتر از حد معینی باشد، خلق و خوی خوب ایجاد می‌کند، اما زمانی که از سطح معینی پایین‌تر باشد، به طور فزاینده‌ای حال بد ایجاد می‌کند.</DrugDesire.description>
+  <DrugDesire.description>شیمیایی تمایل به مصرف مواد مخدر را نشان می‌دهد. وقتی سطح آن از حد معینی بالاتر رود، خلق و خوی خوبی ایجاد می‌کند، اما زمانی که از حد معینی پایین‌تر رود، به طور فزاینده‌ای روحیه را کاهش می‌دهد.</DrugDesire.description>
   
   <!-- EN: food -->
   <Food.label>غذا</Food.label>
@@ -34,7 +34,7 @@
   <!-- EN: mood -->
   <Mood.label>حال</Mood.label>
   <!-- EN: Mood represents how happy or stressed someone is. If mood gets too low, the person may suffer a mental break. Depending on how low their mood is, someone who has a mental break may have a minor breaks like hiding in their room for a day, or a major break like going on a murder spree. -->
-  <Mood.description>خلق و خو نشان دهنده میزان شادی یا استرس یک فرد است. اگر خلق و خوی خیلی پایین بیاید، ممکن است فرد دچار وقفه ذهنی شود. بسته به میزان خلق و خوی او، فردی که وقفه ذهنی دارد ممکن است وقفه‌های جزئی مانند مخفی شدن در اتاق خود برای یک روز یا وقفه‌ای بزرگ مانند رفتن به قتل عمد داشته باشد.</Mood.description>
+  <Mood.description>روحیه نشان دهنده میزان شادی یا استرس یک فرد است. اگر روحیه خیلی پایین بیاید، ممکن است فرد دچار وقفه ذهنی شود. بسته به میزان پایین بودن روحیه، فردی که دچار وقفه ذهنی می‌شود ممکن است وقفه‌های جزئی مانند مخفی شدن در اتاق خود برای یک روز یا وقفه‌های جدی مانند اقدام به قتل عام داشته باشد.</Mood.description>
   
   <!-- EN: outdoors -->
   <Outdoors.label>خارج از منزل</Outdoors.label>

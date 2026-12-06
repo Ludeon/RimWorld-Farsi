@@ -100,7 +100,11 @@
   <!-- EN: Lawbreaker: {PAWN_labelShort} -->
   <LetterLawViolationDetectedLabel>قانون‌شکن: {PAWN_labelShort}</LetterLawViolationDetectedLabel>
   <!-- EN: {FACTION_name} has detected {PAWN_labelShort}'s illegal use of: {CULPRIT} (detection chance {CHANCE}).\n\nAccording to the laws of {FACTION_name}, only those who hold the title of {TITLE} are allowed to use {CULPRIT}.\n\nAs a penalty, your faction relations have fallen by {GOODWILL}. -->
-  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name} استفاده غیرقانونی {PAWN_labelShort} از: {CULPRIT} را شناسایی کرده است (شانس شناسایی {CHANCE}).\n\nطبق قوانین {FACTION_name}، فقط کسانی که عنوان {TITLE} را دارند مجاز به استفاده از {CULPRIT} هستند.\n\nبه عنوان جریمه، روابط جناح شما به میزان {GOODWILL} کاهش یافته است.</LetterLawViolationDetectedForbiddenThingUse>
+  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name} استفاده غیرقانونی {PAWN_labelShort} از {CULPRIT} را شناسایی کرده است (شانس شناسایی {CHANCE}).
+
+طبق قوانین {FACTION_name}، فقط کسانی که عنوان {TITLE} را دارند مجاز به استفاده از {CULPRIT} هستند.
+
+به عنوان جریمه، روابط گروه شما به میزان {GOODWILL} کاهش یافته است.</LetterLawViolationDetectedForbiddenThingUse>
 
   <!-- Wild decree mental break -->
   <!-- EN: Wild decree -->
@@ -122,13 +126,13 @@
 
   <!-- Psylink -->
   <!-- EN: Psylink gained -->
-  <LetterLabelPsylinkLevelGained>پسالینک کسب شد</LetterLabelPsylinkLevelGained>
+  <LetterLabelPsylinkLevelGained>پیوند روانی کسب شد</LetterLabelPsylinkLevelGained>
   <!-- EN: {USER_labelShort} has gained {USER_possessive} first level of psylink! {USER_pronoun} is now a psycaster.\n\nTo use psychic powers, {USER_labelShort} must build up psyfocus through meditation. The effectiveness of this meditation is increased if the person can focus on a specific object while meditating.\n\nDifferent people are able to focus on different objects. This depend on the person's backstories, traits, and titles. For example:\n\n- Psycasters with royal titles meditate on their thrones.\n- Psycasters with tribal childhoods meditate to anima trees and nature shrines.\n- Ascetic psycasters meditate to blank walls.\n- Psychopathic psycasters meditate to graves, ideally with a loved one inside.\n\nYou can see someone's meditation focus types by looking at their info card with the 'i' button. -->
-  <LetterPsylinkLevelGained_First>{USER_labelShort} اولین سطح پسالینک {USER_possessive} را کسب کرده است! {USER_pronoun} اکنون یک پساکستر است.\n\nبرای استفاده از قدرت‌های روانی، {USER_labelShort} باید از طریق مدیتیشن پسافوکوس جمع کند. اثربخشی این مدیتیشن افزایش می‌یابد اگر فرد بتواند هنگام مدیتیشن روی یک شیء خاص تمرکز کند.\n\nافراد مختلف قادر به تمرکز بر اشیاء مختلف هستند. این بستگی به پیش‌زمینه‌ها، ویژگی‌ها و عناوین فرد دارد. به عنوان مثال:\n\n- پساکسترها با عناوین سلطنتی روی تخت‌های خود مدیتیشن می‌کنند.\n- پساکسترها با دوران کودکی قبیله‌ای به درختان آنیما و زیارتگاه‌های طبیعت مدیتیشن می‌کنند.\n- پساکسترهای زاهد به دیوارهای خالی مدیتیشن می‌کنند.\n- پساکسترهای روان‌پریش به قبرها مدیتیشن می‌کنند، ایده‌آل با یک عزیز در داخل.\n\nمی‌توانید انواع تمرکز مدیتیشن فرد را با نگاه کردن به کارت اطلاعات او با دکمه 'i' ببینید.</LetterPsylinkLevelGained_First>
+  <LetterPsylinkLevelGained_First>{USER_labelShort} اولین سطح پیوند روانی {USER_possessive} را کسب کرده است! {USER_pronoun} اکنون یک روان‌پیما است.\n\nبرای استفاده از قدرت‌های روانی، {USER_labelShort} باید از طریق تمرکز مدیتیشن، تمرکز روانی جمع کند. اثربخشی این تمرکز مدیتیشن افزایش می‌یابد اگر فرد بتواند هنگام تمرکز روانی روی یک شیء خاص تمرکز کند.\n\nافراد مختلف قادر به تمرکز بر اشیاء مختلف هستند. این بستگی به پیش‌زمینه‌ها، ویژگی‌ها و عناوین فرد دارد. به عنوان مثال:\n\n- روان‌پیماها با عناوین سلطنتی روی تخت‌های خود تمرکز می‌کنند.\n- روان‌پیماها با دوران کودکی قبیله‌ای به درختان آنیما و زیارتگاه‌های طبیعت تمرکز می‌کنند.\n- روان‌پیماهای زاهد به دیوارهای خالی تمرکز می‌کنند.\n- روان‌پیماهای روان‌پریش به قبرها تمرکز می‌کنند، ایده‌آل با یک عزیز در داخل.\n\nمی‌توانید انواع تمرکز مدیتیشن فرد را با نگاه کردن به کارت اطلاعات او با دکمه 'i' ببینید.</LetterPsylinkLevelGained_First>
   <!-- EN: {USER_labelShort} has gained a new level of psylink! {USER_pronoun} can now use psychic powers of that higher level, but {USER_pronoun} needs to learn them first. -->
-  <LetterPsylinkLevelGained_NotFirst>{USER_labelShort} سطح جدیدی از پسالینک کسب کرده است! {USER_pronoun} اکنون می‌تواند از قدرت‌های روانی آن سطح بالاتر استفاده کند، اما {USER_pronoun} ابتدا باید آن‌ها را یاد بگیرد.</LetterPsylinkLevelGained_NotFirst>
+  <LetterPsylinkLevelGained_NotFirst>{USER_labelShort} سطح جدیدی از پیوند روانی کسب کرده است! {USER_pronoun} اکنون می‌تواند از قدرت‌های روانی آن سطح بالاتر استفاده کند، اما {USER_pronoun} ابتدا باید آن‌ها را یاد بگیرد.</LetterPsylinkLevelGained_NotFirst>
   <!-- EN: Upon gaining the new psylink level, {USER_labelShort} automatically learned these psychic powers: {2} -->
-  <LetterPsylinkLevelGained_PsycastLearned>پس از کسب سطح جدید پسالینک، {USER_labelShort} به طور خودکار این قدرت‌های روانی را یاد گرفت: {2}</LetterPsylinkLevelGained_PsycastLearned>
+  <LetterPsylinkLevelGained_PsycastLearned>پس از کسب سطح جدید پیوند روانی، {USER_labelShort} به طور خودکار این قدرت‌های روانی را یاد گرفت: {2}</LetterPsylinkLevelGained_PsycastLearned>
   
   <!-- Abilities -->
   <!-- EN: Thanks to {CASTER_nameIndef}'s psychic suggestion, {PAWN_nameIndef} has experienced an inspiration! -->
@@ -142,14 +146,14 @@
   <!-- EN: {TARGET_definite}'s title changed -->
   <LetterLabelBestowingCeremonyTitleUpdated>عنوان {TARGET_definite} تغییر کرد</LetterLabelBestowingCeremonyTitleUpdated>
   <!-- EN: {TARGET_definite} has gained new title since the bestowing ceremony was scheduled. In order for bestowing to match the new title, another ceremony will be scheduled soon.\n\nThe new bestowing ceremony will include the psylink rewards for all titles which were not yet awarded. -->
-  <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite} از زمان برنامه‌ریزی مراسم اعطا، عنوان جدیدی کسب کرده است. برای اینکه اعطا با عنوان جدید مطابقت داشته باشد، مراسم دیگری به زودی برنامه‌ریزی خواهد شد.\n\nمراسم اعطا جدید شامل پاداش‌های پسالینک برای تمام عناوینی خواهد بود که هنوز اعطا نشده‌اند.</LetterTextBestowingCeremonyTitleUpdated>
+  <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite} از زمان برنامه‌ریزی مراسم اعطا، عنوان جدیدی کسب کرده است. برای اینکه اعطا با عنوان جدید مطابقت داشته باشد، مراسم دیگری به زودی برنامه‌ریزی خواهد شد.\n\nمراسم اعطا جدید شامل پاداش‌های پیوند روانی برای تمام عناوینی خواهد بود که هنوز اعطا نشده‌اند.</LetterTextBestowingCeremonyTitleUpdated>
   
   <!-- EN: {PAWN_labelShort} received {1} honor as a sign of respect from {FACTION_name}, for gathering {3} spectators. -->
   <LetterPartBestowingExtraHonor>{PAWN_labelShort} {1} افتخار به عنوان نشانه احترام از {FACTION_name}، برای جمع‌آوری {3} تماشاگر دریافت کرد.</LetterPartBestowingExtraHonor>
   <!-- EN: {PAWN_labelShort} received no extra honor since there weren't many spectators. -->
   <LetterPartNoExtraHonor>{PAWN_labelShort} افتخار اضافی دریافت نکرد زیرا تماشاگران زیادی نبودند.</LetterPartNoExtraHonor>
   <!-- EN: All viewers of the ceremony received a mood bonus. -->
-  <LetterPartMoodBonus>تمام بینندگان مراسم پاداش خلق و خو دریافت کردند.</LetterPartMoodBonus>
+  <LetterPartMoodBonus>تمام بینندگان مراسم روحیه پاداش دریافت کردند.</LetterPartMoodBonus>
 
   <!-- EN: Who should be credited with {0} for defeating the bandit camp? -->
   <LetterTextHonorAward_BanditCamp>چه کسی باید برای شکست دادن اردوگاه راهزنان با {0} اعتبار داده شود؟</LetterTextHonorAward_BanditCamp>
@@ -164,6 +168,6 @@
   <!-- EN: Transport pod crash: {0_nameDef} -->
   <LetterLabelWandererJoinsAbasia>سقوط کپسول حمل و نقل: {0_nameDef}</LetterLabelWandererJoinsAbasia>
   <!-- EN: A {0_title} named {0_nameDef} is crashing in a transport pod nearby.\n\n{0_nameDef} is suffering from {1_label} and will be unable to walk.\n\n{0_pronoun} will recover naturally after many days. There is also a chance of a lucky quick recovery. {1_label} can also be cured by a special operation which requires a large amount of glitterworld medicine.\n\n{0_pronoun} is willing to contribute once {0_pronoun} has recovered, but will not leave voluntarily. If you don't want {0_nameDef}, you can banish {0_objective}, sell {0_objective} into slavery or leave {0_objective} to die. However, your other colonists may find this disturbing. -->
-  <LetterTextWandererJoinsAbasia>یک {0_title} به نام {0_nameDef} در یک کپسول حمل و نقل در نزدیکی سقوط می‌کند.\n\n{0_nameDef} از {1_label} رنج می‌برد و قادر به راه رفتن نخواهد بود.\n\n{0_pronoun} پس از چندین روز به طور طبیعی بهبود خواهد یافت. همچنین شانس بهبودی سریع و خوش‌شانس وجود دارد. {1_label} همچنین می‌تواند با یک عمل جراحی ویژه که نیاز به مقدار زیادی داروی دنیای درخشان دارد، درمان شود.\n\n{0_pronoun} مایل به کمک است پس از بهبودی {0_pronoun}، اما به طور داوطلبانه ترک نخواهد کرد. اگر {0_nameDef} را نمی‌خواهید، می‌توانید {0_objective} را تبعید کنید، {0_objective} را به بردگی بفروشید یا {0_objective} را رها کنید تا بمیرد. با این حال، سایر مستعمره‌نشینان شما ممکن است این را آزاردهنده بدانند.</LetterTextWandererJoinsAbasia>
+  <LetterTextWandererJoinsAbasia>یک {0_title} به نام {0_nameDef} در یک کپسول پرتاب در نزدیکی سقوط می‌کند.\n\n{0_nameDef} از {1_label} رنج می‌برد و قادر به راه رفتن نخواهد بود.\n\n{0_pronoun} پس از چندین روز به طور طبیعی بهبود خواهد یافت. همچنین شانس بهبودی سریع و خوش‌شانس وجود دارد. {1_label} همچنین می‌تواند با یک عمل جراحی ویژه که نیاز به مقدار زیادی داروی دنیای درخشان دارد، درمان شود.\n\n{0_pronoun} مایل به کمک است پس از بهبودی {0_pronoun}، اما به طور داوطلبانه ترک نخواهد کرد. اگر {0_nameDef} را نمی‌خواهید، می‌توانید {0_objective} را تبعید کنید، {0_objective} را به بردگی بفروشید یا {0_objective} را رها کنید تا بمیرد. با این حال، سایر استعمارگران شما ممکن است این را آزاردهنده بدانند.</LetterTextWandererJoinsAbasia>
 
 </LanguageData>

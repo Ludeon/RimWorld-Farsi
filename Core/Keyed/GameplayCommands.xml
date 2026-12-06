@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Forbid -->
@@ -7,9 +7,9 @@
   <!-- EN: Allow -->
   <CommandAllow>اجازه</CommandAllow>
   <!-- EN: Forbidden: Your colonists are not allowed to interact with this. Click to allow. -->
-  <CommandForbiddenDesc>ممنوع: مهاجران شما اجازه تعامل با این را ندارند. برای اجازه دادن کلیک کنید.</CommandForbiddenDesc>
+  <CommandForbiddenDesc>ممنوع: استعمارگران شما اجازه تعامل با این را ندارند. برای مجاز کردن کلیک کنید.</CommandForbiddenDesc>
   <!-- EN: Allowed: Your colonists are allowed to interact with this. Click to forbid. -->
-  <CommandNotForbiddenDesc>مجاز: مهاجران شما اجازه تعامل با این را دارند. برای منع کردن کلیک کنید.</CommandNotForbiddenDesc>
+  <CommandNotForbiddenDesc>مجاز: استعمارگران شما اجازه تعامل با این را دارند. برای ممنوع کردن کلیک کنید.</CommandNotForbiddenDesc>
 
   <!-- Power -->
   <!-- EN: Toggle power -->
@@ -20,7 +20,7 @@
   <!-- EN: Designate toggle power -->
   <CommandDesignateTogglePowerLabel>تعیین تغییر وضعیت برق</CommandDesignateTogglePowerLabel>
   <!-- EN: Designate this thing to have power toggled. A colonist will come soon to flick the switch. -->
-  <CommandDesignateTogglePowerDesc>این شیء را برای تغییر وضعیت برق تعیین کنید. یک مهاجر به زودی برای زدن کلید خواهد آمد.</CommandDesignateTogglePowerDesc>
+  <CommandDesignateTogglePowerDesc>این وسیله را برای تغییر وضعیت برق مشخص کنید. یک استعمارگر به‌زودی برای زدن کلید خواهد آمد.</CommandDesignateTogglePowerDesc>
   
   <!-- EN: Reconnect -->
   <CommandTryReconnectLabel>اتصال مجدد</CommandTryReconnectLabel>
@@ -30,9 +30,9 @@
   <!-- EN: Gather spot -->
   <CommandGatherSpotToggleLabel>نقطه تجمع</CommandGatherSpotToggleLabel>
   <!-- EN: Active - colonists will gather around this object. -->
-  <CommandGatherSpotToggleDescActive>فعال - مهاجران در اطراف این شیء جمع خواهند شد.</CommandGatherSpotToggleDescActive>
+  <CommandGatherSpotToggleDescActive>فعال - استعمارگران در اطراف این وسیله جمع خواهند شد.</CommandGatherSpotToggleDescActive>
   <!-- EN: Inactive - colonists will not gather around this object. -->
-  <CommandGatherSpotToggleDescInactive>غیرفعال - مهاجران در اطراف این شیء جمع نخواهند شد.</CommandGatherSpotToggleDescInactive>
+  <CommandGatherSpotToggleDescInactive>غیرفعال - استعمارگران در اطراف این وسیله جمع نخواهند شد.</CommandGatherSpotToggleDescInactive>
   
   <!-- Drafting -->
   <!-- EN: Draft -->
@@ -40,7 +40,9 @@
   <!-- EN: Undraft -->
   <CommandUndraftLabel>لغو آماده‌سازی</CommandUndraftLabel>
   <!-- EN: Toggle military draft.\n\nDrafted people take orders and fight. They will not work, eat, or rest. -->
-  <CommandToggleDraftDesc>تغییر وضعیت آماده‌سازی نظامی.\n\nافراد آماده‌شده دستور می‌گیرند و می‌جنگند. آنها کار، غذا خوردن یا استراحت نخواهند کرد.</CommandToggleDraftDesc>
+  <CommandToggleDraftDesc>تغییر وضعیت آماده‌باش نظامی.
+
+افراد در حالت آماده‌باش فرمان می‌برند و می‌جنگند. آن‌ها کار، غذا خوردن یا استراحت نخواهند کرد.</CommandToggleDraftDesc>
   <!-- EN: {1_labelShort} cannot walk. -->
   <IsIncapped>{1_labelShort} نمی‌تواند راه برود.</IsIncapped>
   <!-- EN: {0_labelShort} is participating in {1}. -->
@@ -71,13 +73,13 @@
   <!-- EN: Assign this bed to be owned by a specific {0}. -->
   <CommandBedSetOwnerDesc>این تخت را به مالکیت یک {0} خاص اختصاص دهید.</CommandBedSetOwnerDesc>
   <!-- EN: Assign this throne to be owned by a specific colonist. -->
-  <CommandThroneSetOwnerDesc>این تخت سلطنت را به مالکیت یک مهاجر خاص اختصاص دهید.</CommandThroneSetOwnerDesc>
+  <CommandThroneSetOwnerDesc>این تخت سلطنت را به مالکیت یک استعمارگر مشخص اختصاص دهید.</CommandThroneSetOwnerDesc>
   <!-- EN: Assign this meditation spot to be owned by a specific colonist. -->
-  <CommandMeditationSpotSetOwnerDesc>این نقطه مدیتیشن را به مالکیت یک مهاجر خاص اختصاص دهید.</CommandMeditationSpotSetOwnerDesc>
+  <CommandMeditationSpotSetOwnerDesc>این نقطه مدیتیشن را به مالکیت یک استعمارگر مشخص اختصاص دهید.</CommandMeditationSpotSetOwnerDesc>
   <!-- EN: Assign colonist -->
-  <CommandGraveAssignColonistLabel>اختصاص مهاجر</CommandGraveAssignColonistLabel>
+  <CommandGraveAssignColonistLabel>اختصاص استعمارگر</CommandGraveAssignColonistLabel>
   <!-- EN: Assign this grave to be owned by a specific colonist. -->
-  <CommandGraveAssignColonistDesc>این قبر را به مالکیت یک مهاجر خاص اختصاص دهید.</CommandGraveAssignColonistDesc>
+  <CommandGraveAssignColonistDesc>این قبر را به مالکیت یک استعمارگر مشخص اختصاص دهید.</CommandGraveAssignColonistDesc>
   <!-- EN: Assign -->
   <BuildingAssign>اختصاص دادن</BuildingAssign>
   <!-- EN: Reassign -->
@@ -95,13 +97,19 @@
   <!-- EN: Whether this bed is for medical use. -->
   <CommandBedSetAsMedicalDesc>آیا این تخت برای استفاده پزشکی است.</CommandBedSetAsMedicalDesc>
   <!-- EN: Turning on prisoner mode affects the whole room (since prisoners and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
-  <TurningOnPrisonerBedWarning>روشن کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و مهاجران نمی‌توانند در یک اتاق بخوابند).\n\nاین افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOnPrisonerBedWarning>
+  <TurningOnPrisonerBedWarning>روشن کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و استعمارگران نمی‌توانند در یک اتاق بخوابند).
+
+این افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOnPrisonerBedWarning>
   <!-- EN: Turning off prisoner mode affects the whole room (since prisoners and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
-  <TurningOffPrisonerBedWarning>خاموش کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و مهاجران نمی‌توانند در یک اتاق بخوابند).\n\nاین افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOffPrisonerBedWarning>
+  <TurningOffPrisonerBedWarning>خاموش کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و استعمارگران نمی‌توانند در یک اتاق بخوابند).
+
+این افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOffPrisonerBedWarning>
   <!-- EN: Are you sure you want to do this? -->
   <AreYouSure>آیا مطمئن هستید که می‌خواهید این کار را انجام دهید؟</AreYouSure>
   <!-- EN: Changing bed use affects the whole room (since prisoners, slaves and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
-  <ChangingOwnerTypeBedWarning>تغییر استفاده از تخت بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان، بردگان و مهاجران نمی‌توانند در یک اتاق بخوابند).\n\nاین افراد مالکیت تخت‌های خود را از دست خواهند داد:</ChangingOwnerTypeBedWarning>
+  <ChangingOwnerTypeBedWarning>تغییر کاربری تخت بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان، بردگان و استعمارگران نمی‌توانند در یک اتاق بخوابند).
+
+این افراد مالکیت تخت‌های خود را از دست خواهند داد:</ChangingOwnerTypeBedWarning>
   
   <!-- EN: Detonate -->
   <CommandDetonateLabel>انفجار</CommandDetonateLabel>
@@ -171,12 +179,12 @@
   <!-- EN: Allow sowing -->
   <CommandAllowSow>اجازه کاشت</CommandAllowSow>
   <!-- EN: When disabled, colonists will never sow new plants in this zone. They will still harvest. -->
-  <CommandAllowSowDesc>هنگامی که غیرفعال باشد، مهاجران هرگز گیاهان جدیدی در این منطقه نخواهند کاشت. آنها همچنان برداشت خواهند کرد.</CommandAllowSowDesc>
+  <CommandAllowSowDesc>هنگامی که غیرفعال باشد، استعمارگران هرگز گیاهان جدیدی در این منطقه نخواهند کاشت. آن‌ها همچنان برداشت خواهند کرد.</CommandAllowSowDesc>
 
   <!-- EN: Allow cutting -->
   <CommandAllowCut>اجازه برش</CommandAllowCut>
   <!-- EN: When disabled, colonists will never cut plants in this zone. They will still sow new plants in spaces that are already empty, and harvest plants matching the growing zone plant type. -->
-  <CommandAllowCutDesc>هنگامی که غیرفعال باشد، مهاجران هرگز گیاهان را در این منطقه برش نخواهند داد. آنها همچنان گیاهان جدیدی در فضاهایی که از قبل خالی هستند، خواهند کاشت و گیاهانی را که با نوع گیاه منطقه رشد مطابقت دارند، برداشت خواهند کرد.</CommandAllowCutDesc>
+  <CommandAllowCutDesc>هنگامی که غیرفعال باشد، استعمارگران هرگز گیاهان این منطقه را نخواهند چید. آن‌ها همچنان گیاهان جدیدی در فضاهای خالی خواهند کاشت و گیاهان مطابق با نوع منطقه کشت را برداشت خواهند کرد.</CommandAllowCutDesc>
   
   <!-- EN: Select {0_label} -->
   <CommandSelectStoredThing>انتخاب {0_label}</CommandSelectStoredThing>
@@ -231,11 +239,11 @@
   <!-- EN: Passage forbidden -->
   <CommandToggleDoorForbid>عبور ممنوع</CommandToggleDoorForbid>
   <!-- EN: When a door is forbidden, colonists and allies will not go through it. This doesn't affect how enemies or animals interact with the door. -->
-  <CommandToggleDoorForbidDesc>هنگامی که یک در ممنوع است، مهاجران و متحدان از آن عبور نخواهند کرد. این بر نحوه تعامل دشمنان یا حیوانات با در تأثیر نمی‌گذارد.</CommandToggleDoorForbidDesc>
+  <CommandToggleDoorForbidDesc>هنگامی که دری ممنوع است، استعمارگران و متحدان از آن عبور نخواهند کرد. این بر نحوه تعامل دشمنان یا حیوانات با در تأثیری ندارد.</CommandToggleDoorForbidDesc>
   <!-- EN: Hold open -->
   <CommandToggleDoorHoldOpen>باز نگه داشتن</CommandToggleDoorHoldOpen>
   <!-- EN: When active, your colonists will not close the door after passing through. -->
-  <CommandToggleDoorHoldOpenDesc>هنگامی که فعال باشد، مهاجران شما پس از عبور در را نخواهند بست.</CommandToggleDoorHoldOpenDesc>
+  <CommandToggleDoorHoldOpenDesc>هنگامی که فعال باشد، استعمارگران شما پس از عبور در را نخواهند بست.</CommandToggleDoorHoldOpenDesc>
 
   <!-- Temperature control -->
   <!-- EN: Reset -->
@@ -297,13 +305,13 @@
   <!-- EN: Attack -->
   <CommandSquadAttack>یورش</CommandSquadAttack>
   <!-- EN: Order selected colonists to attack designated target. -->
-  <CommandSquadAttackDesc>به مهاجران انتخاب شده دستور دهید به هدف تعیین شده حمله کنند.</CommandSquadAttackDesc>
+  <CommandSquadAttackDesc>به استعمارگران انتخاب‌شده دستور دهید به هدف مشخص‌شده حمله کنند.</CommandSquadAttackDesc>
   
   <!-- Melee attack -->
   <!-- EN: Melee attack -->
   <CommandMeleeAttack>حمله تن به تن</CommandMeleeAttack>
   <!-- EN: Order selected colonists to attack designated target using only fists and melee weapons. -->
-  <CommandMeleeAttackDesc>به مهاجران انتخاب شده دستور دهید با استفاده از مشت و سلاح‌های تن به تن به هدف تعیین شده حمله کنند.</CommandMeleeAttackDesc>
+  <CommandMeleeAttackDesc>به استعمارگران انتخاب‌شده دستور دهید فقط با مشت و سلاح‌های تن‌به‌تن به هدف مشخص‌شده حمله کنند.</CommandMeleeAttackDesc>
 
   <!-- Hold fire -->
   <!-- EN: Hold fire -->
@@ -343,7 +351,7 @@
   <!-- EN: Form caravan -->
   <CommandFormCaravan>تشکیل کاروان</CommandFormCaravan>
   <!-- EN: Form a group of colonists able to travel to new areas. The colonists will gather all the assigned supplies and accompanying animals, leave their current area, and await further orders. -->
-  <CommandFormCaravanDesc>گروهی از مهاجران را تشکیل دهید که قادر به سفر به مناطق جدید باشند. مهاجران تمام تدارکات اختصاص داده شده و حیوانات همراه را جمع‌آوری کرده، منطقه فعلی خود را ترک کرده و منتظر دستورات بعدی خواهند بود.</CommandFormCaravanDesc>
+  <CommandFormCaravanDesc>گروهی از استعمارگران را برای سفر به مناطق جدید تشکیل دهید. استعمارگران تمام تدارکات اختصاص‌یافته و حیوانات همراه را جمع‌آوری کرده، منطقه فعلی را ترک می‌کنند و منتظر دستورات بعدی می‌مانند.</CommandFormCaravanDesc>
   <!-- EN: This spot will be used as a meeting point for the caravan. All goods and animals will be brought here before leaving. -->
   <CommandFormCaravanDescAtSpot>این نقطه به عنوان محل ملاقات کاروان استفاده خواهد شد. تمام کالاها و حیوانات قبل از ترک به اینجا آورده خواهند شد.</CommandFormCaravanDescAtSpot>
   
@@ -351,7 +359,7 @@
   <!-- EN: Reform caravan -->
   <CommandReformCaravan>تشکیل مجدد کاروان</CommandReformCaravan>
   <!-- EN: Reform a group of colonists. The colonists will leave their current area and await further orders. -->
-  <CommandReformCaravanDesc>گروهی از مهاجران را تشکیل مجدد دهید. مهاجران منطقه فعلی خود را ترک کرده و منتظر دستورات بعدی خواهند بود.</CommandReformCaravanDesc>
+  <CommandReformCaravanDesc>گروهی از استعمارگران را دوباره تشکیل دهید. استعمارگران منطقه فعلی خود را ترک کرده و منتظر دستورات بعدی خواهند بود.</CommandReformCaravanDesc>
   <!-- EN: There are still some enemies in this area. -->
   <CommandReformCaravanFailHostilePawns>هنوز تعدادی دشمن در این منطقه وجود دارد.</CommandReformCaravanFailHostilePawns>
 
@@ -361,7 +369,7 @@
   <!-- EN: Send caravan... -->
   <CommandSendCaravanMultiple>ارسال کاروان...</CommandSendCaravanMultiple>
   <!-- EN: Send a caravan to this destination from a selected colony which can reach this location. -->
-  <CommandSendCaravanDesc>یک کاروان از یک کلونی انتخاب شده که می‌تواند به این مکان برسد، به این مقصد بفرستید.</CommandSendCaravanDesc>
+  <CommandSendCaravanDesc>یک کاروان از مستعمره انتخاب‌شده که به این مکان دسترسی دارد، به این مقصد اعزام کنید.</CommandSendCaravanDesc>
   <!-- EN: Your settlements have no path to this location. -->
   <CommandSendCaravanCantReach>سکونتگاه‌های شما مسیری به این مکان ندارند.</CommandSendCaravanCantReach>
 
@@ -385,11 +393,11 @@
   <!-- EN: Settle -->
   <CommandSettle>سکونت</CommandSettle>
   <!-- EN: Settle in this area. Your colonists will enter this area and you will be able to start building a new home. -->
-  <CommandSettleDesc>در این منطقه سکونت کنید. مهاجران شما وارد این منطقه خواهند شد و شما قادر خواهید بود ساختن خانه جدیدی را آغاز کنید.</CommandSettleDesc>
+  <CommandSettleDesc>در این منطقه ساکن شوید. استعمارگران شما وارد این منطقه خواهند شد و می‌توانید ساختن خانه جدیدی را آغاز کنید.</CommandSettleDesc>
   <!-- EN: Your faction can only have one base. -->
-  <CommandSettleFailAlreadyHaveBase>جناح شما فقط می‌تواند یک پایگاه داشته باشد.</CommandSettleFailAlreadyHaveBase>
+  <CommandSettleFailAlreadyHaveBase>گروه شما فقط می‌تواند یک پایگاه داشته باشد.</CommandSettleFailAlreadyHaveBase>
   <!-- EN: Reached maximum number of colonies. -->
-  <CommandSettleFailReachedMaximumNumberOfBases>به حداکثر تعداد کلونی‌ها رسیده‌اید.</CommandSettleFailReachedMaximumNumberOfBases>
+  <CommandSettleFailReachedMaximumNumberOfBases>به حداکثر تعداد مستعمره‌ها رسیده‌اید.</CommandSettleFailReachedMaximumNumberOfBases>
   <!-- EN: There isn't anybody there to claim the area. -->
   <CommandSettleFailNoColonists>کسی برای ادعای منطقه در آنجا نیست.</CommandSettleFailNoColonists>
   <!-- EN: There are enemies in this area. -->
@@ -411,7 +419,7 @@
   <!-- EN: Abandon this area. The area will become inaccessible and you will not be able to return here ever again. After abandoning your home, you will be able to order one of your caravans to settle in a new area. -->
   <CommandAbandonHomeDesc>این منطقه را رها کنید. منطقه غیرقابل دسترسی خواهد شد و هرگز نمی‌توانید به اینجا بازگردید. پس از رها کردن خانه خود، قادر خواهید بود به یکی از کاروان‌های خود دستور دهید در منطقه جدیدی سکونت کنند.</CommandAbandonHomeDesc>
   <!-- EN: All of your colonists are there. -->
-  <CommandAbandonHomeFailAllColonistsThere>تمام مهاجران شما در آنجا هستند.</CommandAbandonHomeFailAllColonistsThere>
+  <CommandAbandonHomeFailAllColonistsThere>تمام استعمارگران شما آنجا هستند.</CommandAbandonHomeFailAllColonistsThere>
   
   <!-- Cancel forming caravan -->
   <!-- EN: Cancel forming caravan -->
@@ -455,17 +463,17 @@
   <!-- EN: Trade -->
   <CommandTrade>تجارت</CommandTrade>
   <!-- EN: Trade with this faction. -->
-  <CommandTradeDesc>با این جناح تجارت کنید.</CommandTradeDesc>
+  <CommandTradeDesc>با این گروه تجارت کنید.</CommandTradeDesc>
   <!-- EN: There isn't any conscious and capable negotiator. -->
   <CommandTradeFailNoNegotiator>هیچ مذاکره‌کننده هوشیار و توانمندی وجود ندارد.</CommandTradeFailNoNegotiator>
   <!-- EN: None of your people have the required faction permission: {0} -->
-  <CommandTradeFailNeedPermit>هیچ‌کدام از افراد شما مجوز جناح مورد نیاز را ندارند: {0}</CommandTradeFailNeedPermit>
+  <CommandTradeFailNeedPermit>هیچ‌یک از افراد شما مجوز گروه مورد نیاز را ندارد: {0}</CommandTradeFailNeedPermit>
 
   <!-- Offer gifts -->
   <!-- EN: Offer gifts -->
   <CommandOfferGifts>پیشنهاد هدایا</CommandOfferGifts>
   <!-- EN: Offer gifts to this faction. -->
-  <CommandOfferGiftsDesc>به این جناح هدایا پیشنهاد دهید.</CommandOfferGiftsDesc>
+  <CommandOfferGiftsDesc>به این گروه هدیه بدهید.</CommandOfferGiftsDesc>
 
   <!-- Fulfill request -->
   <!-- EN: Fulfill trade offer -->
@@ -489,7 +497,7 @@
   <!-- EN: Set target fuel level -->
   <CommandSetTargetFuelLevel>تنظیم سطح سوخت هدف</CommandSetTargetFuelLevel>
   <!-- EN: Set the target fuel level. Colonists will attempt to fill this up to the target fuel level. -->
-  <CommandSetTargetFuelLevelDesc>سطح سوخت هدف را تنظیم کنید. مهاجران تلاش خواهند کرد این را تا سطح سوخت هدف پر کنند.</CommandSetTargetFuelLevelDesc>
+  <CommandSetTargetFuelLevelDesc>سطح سوخت هدف را تنظیم کنید. استعمارگران تلاش خواهند کرد سوخت آن را تا سطح هدف پر کنند.</CommandSetTargetFuelLevelDesc>
 
   <!-- Refueling -->
   <!-- EN: Toggle automatic refuel -->
@@ -497,7 +505,9 @@
   <!-- EN: This determines whether colonists will automatically refuel this. If enabled, colonists will fill this up to {0}.\n\nAutomatic refueling is currently {ONOFF}. -->
   <CommandToggleAllowAutoRefuelDesc>تعیین می‌کند که آیا ساکنان به طور خودکار این را سوخت‌گیری کنند یا خیر. در صورت فعال بودن، ساکنان آن را تا {0} پر خواهند کرد.\n\nسوخت‌گیری خودکار در حال حاضر {ONOFF} است.</CommandToggleAllowAutoRefuelDesc>
   <!-- EN: This determines whether colonists will automatically refuel these buildings.\n\nAutomatic refueling is currently {ONOFF}. -->
-  <CommandToggleAllowAutoRefuelDescMult>این تعیین می‌کند که آیا مهاجران به طور خودکار این ساختمان‌ها را سوخت‌گیری خواهند کرد یا خیر.\n\nسوخت‌گیری خودکار در حال حاضر {ONOFF} است.</CommandToggleAllowAutoRefuelDescMult>
+  <CommandToggleAllowAutoRefuelDescMult>تعیین می‌کند آیا استعمارگران به طور خودکار این ساختمان‌ها را سوخت‌گیری کنند یا خیر.
+
+سوخت‌گیری خودکار در حال حاضر {ONOFF} است.</CommandToggleAllowAutoRefuelDescMult>
 
   <!-- Cancel load -->
   <!-- EN: Cancel load -->
@@ -579,7 +589,7 @@
   <!-- EN: Designate open/close -->
   <CommandDesignateOpenCloseVentLabel>تعیین باز/بسته کردن</CommandDesignateOpenCloseVentLabel>
   <!-- EN: Designate this vent to be opened or closed. A colonist will come soon to perform the task. -->
-  <CommandDesignateOpenCloseVentDesc>این دریچه را برای باز یا بسته شدن تعیین کنید. یک مهاجر به زودی برای انجام کار خواهد آمد.</CommandDesignateOpenCloseVentDesc>
+  <CommandDesignateOpenCloseVentDesc>این دریچه را برای باز یا بسته شدن مشخص کنید. یک استعمارگر به‌زودی برای انجام این کار خواهد آمد.</CommandDesignateOpenCloseVentDesc>
   
   <!-- Remove waypoint -->
   <!-- EN: Remove -->
@@ -591,7 +601,11 @@
   <!-- EN: Rest -->
   <CommandPauseCaravan>استراحت</CommandPauseCaravan>
   <!-- EN: Start resting. This has the following benefits:\n\n  - People can interact socially\n  - Forage for food {0} times faster\n  - Visibility multiplied by {1} -->
-  <CommandToggleCaravanPauseDesc>شروع استراحت. این مزایای زیر را دارد:\n\n  - افراد می‌توانند به صورت اجتماعی تعامل داشته باشند\n  - جستجوی غذا {0} برابر سریع‌تر\n  - دید در {1} ضرب می‌شود</CommandToggleCaravanPauseDesc>
+  <CommandToggleCaravanPauseDesc>شروع استراحت. این کار مزایای زیر را دارد:
+
+  - افراد می‌توانند تعامل اجتماعی داشته باشند
+  - جستجوی غذا {0} برابر سریع‌تر است
+  - میزان دیده شدن در {1} ضرب می‌شود</CommandToggleCaravanPauseDesc>
   
   <!-- Show sellable items -->
   <!-- EN: Show what will buy -->
@@ -755,7 +769,7 @@
   <!-- EN: Auto build transport pod -->
   <AutoBuildTransportPod>ساخت خودکار کپسول حمل و نقل</AutoBuildTransportPod>
   <!-- EN: If on, your colonists will automatically build a new transport pod when possible. -->
-  <AutoBuildTransportPodDesc>اگر روشن باشد، مهاجران شما در صورت امکان به طور خودکار یک کپسول حمل و نقل جدید خواهند ساخت.</AutoBuildTransportPodDesc>
+  <AutoBuildTransportPodDesc>در صورت روشن بودن، استعمارگران شما در صورت امکان به طور خودکار یک کپسول حمل‌ونقل جدید خواهند ساخت.</AutoBuildTransportPodDesc>
   
   <!-- Hacking gizmo -->
   <!-- EN: Hack... -->

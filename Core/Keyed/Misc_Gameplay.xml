@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Various -->
@@ -15,7 +15,7 @@
   <!-- EN: In prison cell: For prisoner use -->
   <InPrisonCell>در سلول زندان: برای استفاده زندانی</InPrisonCell>
   <!-- EN: For colonist use -->
-  <ForColonistUse>برای استفاده مهاجر</ForColonistUse>
+  <ForColonistUse>برای استفاده استعمارگر</ForColonistUse>
   <!-- EN: Medical -->
   <MedicalBed>پزشکی</MedicalBed>
   <!-- EN: Owner -->
@@ -23,7 +23,7 @@
   <!-- EN: Owners -->
   <Owners>صاحبان</Owners>
   <!-- EN: Assigned colonist -->
-  <AssignedColonist>مهاجر اختصاص‌یافته</AssignedColonist>
+  <AssignedColonist>استعمارگر اختصاص‌یافته</AssignedColonist>
   <!-- EN: Uncomfortable room temperature -->
   <BedUncomfortableTemperature>دمای اتاق ناراحت‌کننده</BedUncomfortableTemperature>
   <!-- EN: Unsafe room temperature -->
@@ -95,7 +95,7 @@
   <!-- EN: Drop -->
   <DropThing>رها کردن</DropThing>
   <!-- EN: Temporary faction members will not drop their items. -->
-  <DropThingLodger>اعضای موقت جناح آیتم‌های خود را رها نمی‌کنند.</DropThingLodger>
+  <DropThingLodger>اعضای موقت گروه اقلام خود را رها نمی‌کنند.</DropThingLodger>
   <!-- EN: This person refuses to drop this. -->
   <DropThingLocked>این شخص از رها کردن این مورد خودداری می‌کند.</DropThingLocked>
   <!-- EN: Rename -->
@@ -103,13 +103,15 @@
   <!-- EN: Rename animal -->
   <RenameAnimal>تغییر نام حیوان</RenameAnimal>
   <!-- EN: Rename colonist -->
-  <RenameColonist>تغییر نام مهاجر</RenameColonist>
+  <RenameColonist>تغییر نام استعمارگر</RenameColonist>
   <!-- EN: Renounce title -->
   <RenounceTitle>انصراف از عنوان</RenounceTitle>
   <!-- EN: Execute -->
   <Execute>اعدام</Execute>
   <!-- EN: Execute guilty colonist\n\nIf you toggle this on, a warden will proceed to execute this person. -->
-  <ExecuteColonist>اعدام مهاجر گناهکار\n\nاگر این گزینه را فعال کنید، یک زندانبان اقدام به اعدام این شخص خواهد کرد.</ExecuteColonist>
+  <ExecuteColonist>اعدام استعمارگر مجرم
+
+اگر این گزینه را روشن کنید، یک نگهبان اقدام به اعدام این شخص خواهد کرد.</ExecuteColonist>
   <!-- EN: {0_labelShort} is now marked for execution. The next available warden will go execute {0_objective}. -->
   <MessageColonistMarkedForExecution>{0_labelShort} اکنون برای اعدام علامت‌گذاری شده است. زندانبان بعدی در دسترس {0_objective} را اعدام خواهد کرد.</MessageColonistMarkedForExecution>
   <!-- EN: {0} of {1} -->
@@ -463,15 +465,20 @@
   <!-- EN: Required -->
   <Required>مورد نیاز</Required>
   <!-- EN: Warning: You cannot complete trade requests by using transport pods.\nIf you send the goods, the settlement will accept them as gifts but they will not reward you.\n\nFor trading, approach the settlement with a caravan!\n\nAre you sure you want to gift the loaded goods to the faction? -->
-  <GiveGiftViaTransportPodsTradeRequestWarning>هشدار: شما نمی‌توانید درخواست‌های تجاری را با استفاده از کپسول‌های حمل و نقل تکمیل کنید.\nاگر کالاها را ارسال کنید، سکونتگاه آنها را به عنوان هدیه می‌پذیرد اما به شما پاداشی نمی‌دهد.\n\nبرای تجارت، با یک کاروان به سکونتگاه نزدیک شوید!\n\nآیا مطمئن هستید که می‌خواهید کالاهای بارگیری شده را به جناح هدیه دهید؟</GiveGiftViaTransportPodsTradeRequestWarning>
+  <GiveGiftViaTransportPodsTradeRequestWarning>هشدار: نمی‌توانید درخواست‌های تجاری را با استفاده از کپسول‌های حمل‌ونقل تکمیل کنید.
+اگر کالاها را ارسال کنید، سکونتگاه آن‌ها را به عنوان هدیه می‌پذیرد اما پاداشی به شما نمی‌دهد.
+
+برای تجارت، با یک کاروان به سکونتگاه بروید!
+
+آیا مطمئن هستید که می‌خواهید کالاهای بارگیری‌شده را به گروه هدیه دهید؟</GiveGiftViaTransportPodsTradeRequestWarning>
   <!-- EN: prisoner -->
   <PrisonerLower>زندانی</PrisonerLower>
   <!-- EN: prisoners -->
   <PrisonersLower>زندانیان</PrisonersLower>
   <!-- EN: Click to view this quest in quests tab -->
-  <ClickToViewInQuestsTab>برای مشاهده این ماموریت در تب ماموریت‌ها کلیک کنید</ClickToViewInQuestsTab>
+  <ClickToViewInQuestsTab>برای مشاهده این مأموریت در برگه مأموریت‌ها کلیک کنید</ClickToViewInQuestsTab>
   <!-- EN: Mood -->
-  <Mood>خلق و خو</Mood>
+  <Mood>روحیه</Mood>
   <!-- EN: Quest -->
   <Quest>ماموریت</Quest>
   <!-- EN: Brings raids every {0} -->
@@ -537,7 +544,9 @@
   <!-- EN: Natural goodwill range -->
   <NaturalGoodwillRange>محدوده حسن نیت طبیعی</NaturalGoodwillRange>
   <!-- EN: Natural goodwill is based on faction identities and beliefs. If current goodwill is far from natural goodwill, it will slowly shift towards natural goodwill over time.\n\nAll goodwill effects are multiplied by {0} when moving towards natural goodwill. -->
-  <NaturalGoodwillDescription>حسن نیت طبیعی بر اساس هویت و باورهای جناح است. اگر حسن نیت فعلی از حسن نیت طبیعی دور باشد، به مرور زمان به سمت حسن نیت طبیعی تغییر می‌کند.\n\nتمام اثرات حسن نیت هنگام حرکت به سمت حسن نیت طبیعی در {0} ضرب می‌شوند.</NaturalGoodwillDescription>
+  <NaturalGoodwillDescription>حسن نیت طبیعی بر اساس هویت و باورهای گروه است. اگر حسن نیت فعلی از حسن نیت طبیعی دور باشد، به مرور زمان به سمت حسن نیت طبیعی تغییر می‌کند.
+
+تمام اثرات حسن نیت هنگام حرکت به سمت حسن نیت طبیعی در {0} ضرب می‌شوند.</NaturalGoodwillDescription>
   <!-- EN: reducing resistance of {0_nameIndef} -->
   <JobReport_ReduceResistance>کاهش مقاومت {0_nameIndef}</JobReport_ReduceResistance>
   <!-- EN: Too large -->
@@ -573,7 +582,7 @@
   <!-- EN: Click to open research window -->
   <ClickToOpenResearchTab>برای باز کردن پنجره تحقیق کلیک کنید</ClickToOpenResearchTab>
   <!-- EN: Target belongs to another faction. -->
-  <TargetBelongsToNPCFaction>هدف متعلق به جناح دیگری است.</TargetBelongsToNPCFaction>
+  <TargetBelongsToNPCFaction>هدف متعلق به گروه دیگری است.</TargetBelongsToNPCFaction>
   <!-- EN: more -->
   <MoreLower>بیشتر</MoreLower>
   <!-- EN: Requires -->
@@ -633,7 +642,7 @@
   <!-- EN: Prevent cutting -->
   <PreventCutting>جلوگیری از برش</PreventCutting>
   <!-- EN: When on, colonists won't cut this plant. -->
-  <PreventCuttingDesc>وقتی روشن است، مهاجران این گیاه را قطع نمی‌کنند.</PreventCuttingDesc>
+  <PreventCuttingDesc>وقتی روشن است، استعمارگران این گیاه را قطع نمی‌کنند.</PreventCuttingDesc>
 
   <!-- EN: Resulting from trait -->
   <ComesFromTrait>ناشی از ویژگی</ComesFromTrait>
@@ -818,11 +827,11 @@
   <!-- EN: Features -->
   <Features_Label>ویژگی‌ها</Features_Label>
   <!-- EN: Faction -->
-  <Faction_Label>جناح</Faction_Label>
+  <Faction_Label>گروه</Faction_Label>
   <!-- EN: Relationship -->
   <Relationship_Label>رابطه</Relationship_Label>
   <!-- EN: Colonists -->
-  <CaravanColonists_Label>مهاجران</CaravanColonists_Label>
+  <CaravanColonists_Label>استعمارگران</CaravanColonists_Label>
   <!-- EN: Status -->
   <CaravanStatus_Label>وضعیت</CaravanStatus_Label>
   <!-- EN: Time to destination -->
@@ -879,9 +888,9 @@
   <!-- EN: Order activation -->
   <OrderActivation>دستور فعال‌سازی</OrderActivation>
   <!-- EN: Order a colonist to activate {THING_definite}. -->
-  <OrderActivationDesc>دستور به یک مهاجر برای فعال‌سازی {THING_definite}.</OrderActivationDesc>
+  <OrderActivationDesc>به یک استعمارگر دستور دهید {THING_definite} را فعال کند.</OrderActivationDesc>
   <!-- EN: Send a colonist to activate this. -->
-  <MustBeActivatedByColonist>ارسال یک مهاجر برای فعال‌سازی این.</MustBeActivatedByColonist>
+  <MustBeActivatedByColonist>یک استعمارگر بفرستید تا این را فعال کند.</MustBeActivatedByColonist>
   <!-- EN: No nearby fire -->
   <NoNearbyFire>آتش نزدیکی نیست</NoNearbyFire>
   <!-- EN: No nearby fire. No fuel was used. -->
@@ -1027,11 +1036,11 @@
   <!-- EN: {2_lifeStageAdjective} {0} -->
   <PawnMainDescLifestageWrap>{0} {2_lifeStageAdjective}</PawnMainDescLifestageWrap>
   <!-- EN: Faction -->
-  <Faction>جناح</Faction>
+  <Faction>گروه</Faction>
   <!-- EN: The faction {PAWN_labelShort} currently belongs to. -->
-  <FactionDesc>جناحی که {PAWN_labelShort} در حال حاضر به آن تعلق دارد.</FactionDesc>
+  <FactionDesc>گروهی که {PAWN_labelShort} در حال حاضر به آن تعلق دارد.</FactionDesc>
   <!-- EN: The faction {PAWN_labelShort} originally belongs to. -->
-  <ExtraFactionDesc>جناحی که {PAWN_labelShort} در اصل به آن تعلق دارد.</ExtraFactionDesc>
+  <ExtraFactionDesc>گروهی که {PAWN_labelShort} در اصل به آن تعلق دارد.</ExtraFactionDesc>
   <!-- EN: Equipped -->
   <Equipped>مجهز شده</Equipped>
   <!-- EN: nothing -->
@@ -1265,9 +1274,17 @@
   <!-- EN: Toggle room stats display.\n\nDisplays room stats of the room where the cursor is pointing. -->
   <ShowRoomStatsToggleButton>تغییر وضعیت نمایش آمار اتاق.\n\nآمار اتاقی که اشاره‌گر در آن قرار دارد را نمایش می‌دهد.</ShowRoomStatsToggleButton>
   <!-- EN: Toggle colonist bar.\n\nDisplays icons and basic status for all colonists along the top of the screen.\n\nYou can reorder the colonists in the colonist bar by right-click and dragging them. -->
-  <ShowColonistBarToggleButton>تغییر وضعیت نوار مهاجران.\n\nآیکون‌ها و وضعیت اولیه همه مهاجران را در بالای صفحه نمایش می‌دهد.\n\nمی‌توانید با راست کلیک و کشیدن مهاجران، ترتیب آنها را در نوار مهاجران تغییر دهید.</ShowColonistBarToggleButton>
+  <ShowColonistBarToggleButton>تغییر وضعیت نوار استعمارگران.
+
+تصاویر و وضعیت پایه همه استعمارگران را در بالای صفحه نمایش می‌دهد.
+
+می‌توانید با راست‌کلیک و کشیدن استعمارگران، ترتیب آن‌ها را در نوار تغییر دهید.</ShowColonistBarToggleButton>
   <!-- EN: Toggle colonist bar.\n\nDisplays icons and basic status for all colonists along the top of the screen.\n\nYou can reorder the colonists in the colonist bar by pressing the left trigger button and dragging them. -->
-  <ShowColonistBarToggleButtonController>تغییر وضعیت نوار مهاجران.\n\nآیکون‌ها و وضعیت اولیه همه مهاجران را در بالای صفحه نمایش می‌دهد.\n\nمی‌توانید با فشار دادن دکمه تریگر چپ و کشیدن آنها، ترتیب مهاجران را در نوار مهاجران تغییر دهید.</ShowColonistBarToggleButtonController>
+  <ShowColonistBarToggleButtonController>تغییر وضعیت نوار استعمارگران.
+
+تصاویر و وضعیت پایه همه استعمارگران را در بالای صفحه نمایش می‌دهد.
+
+می‌توانید با نگه داشتن دکمه ماشه چپ و کشیدن آن‌ها، ترتیبشان را تغییر دهید.</ShowColonistBarToggleButtonController>
   <!-- EN: Toggle automatically expanding the home area around new constructions. -->
   <AutoHomeAreaToggleButton>تغییر وضعیت گسترش خودکار منطقه خانه در اطراف ساخت و سازهای جدید.</AutoHomeAreaToggleButton>
   <!-- EN: Toggle automatic rebuild of destroyed structures in the home area. -->
@@ -1289,11 +1306,13 @@
   <!-- EN: Toggle displaying expanding icons for settlements belonging to other factions. -->
   <ShowBasesExpandingIconsToggleButton>تغییر وضعیت نمایش آیکون‌های گسترش‌یافته برای سکونتگاه‌های متعلق به سایر جناح‌ها.</ShowBasesExpandingIconsToggleButton>
   <!-- EN: Toggle displaying expanding icons for important locations, such as your colony, quest locations, and active maps. -->
-  <ShowImportantExpandingIconsToggleButton>تغییر وضعیت نمایش آیکون‌های گسترش‌یافته برای مکان‌های مهم، مانند کلونی شما، مکان‌های ماموریت و نقشه‌های فعال.</ShowImportantExpandingIconsToggleButton>
+  <ShowImportantExpandingIconsToggleButton>تغییر وضعیت نمایش آیکون‌های گسترش‌یافته برای مکان‌های مهم، مانند مستعمره شما، مکان‌های مأموریت و نقشه‌های فعال.</ShowImportantExpandingIconsToggleButton>
   <!-- EN: Toggle visibility of names of landforms. -->
   <ShowWorldFeaturesToggleButton>تغییر وضعیت نمایش نام عوارض زمین.</ShowWorldFeaturesToggleButton>
   <!-- EN: Toggle heat overlay. This shows the air temperature in each room and outdoors.\n\nColonists will be unhappy if the temperature is too high or too low. Exposure to extreme temperatures can lead to hypothermia, frostbite, heatstroke, burns, and death. -->
-  <ShowTemperatureOverlayToggleButton>تغییر وضعیت نمایش گرما. این دمای هوا را در هر اتاق و فضای باز نشان می‌دهد.\n\nمهاجران اگر دما خیلی بالا یا خیلی پایین باشد ناراحت خواهند شد. قرار گرفتن در معرض دماهای شدید می‌تواند منجر به هیپوترمی، سرمازدگی، گرمازدگی، سوختگی و مرگ شود.</ShowTemperatureOverlayToggleButton>
+  <ShowTemperatureOverlayToggleButton>تغییر وضعیت نمای دما. دمای هوا را در هر اتاق و فضای باز نشان می‌دهد.
+
+اگر دما خیلی بالا یا خیلی پایین باشد استعمارگران ناراحت خواهند شد. قرار گرفتن در معرض دماهای شدید می‌تواند منجر به سرمازدگی (هیپوترمی)، یخ‌زدگی، گرمازدگی، سوختگی و مرگ شود.</ShowTemperatureOverlayToggleButton>
 
   <!-- Hotkeys -->
   <!-- EN: Hotkey -->
@@ -1375,7 +1394,9 @@
   <!-- EN: Contains -->
   <CasketContains>حاوی</CasketContains>
   <!-- EN: Warning!\n\n{PAWN_nameDef} is your last free-standing colonist! If you let {PAWN_objective} step into that casket, you may not be able to continue playing. Are you sure you want to proceed? -->
-  <CasketWarning>هشدار!\n\n{PAWN_nameDef} آخرین مهاجر آزاد شماست! اگر اجازه دهید {PAWN_objective} وارد آن تابوت شود، ممکن است نتوانید به بازی ادامه دهید. آیا مطمئن هستید که می‌خواهید ادامه دهید؟</CasketWarning>
+  <CasketWarning>هشدار!
+
+{PAWN_nameDef} آخرین استعمارگر آزاد شماست! اگر اجازه دهید {PAWN_objective} وارد آن تابوت شود، ممکن است نتوانید به بازی ادامه دهید. آیا مطمئن هستید که می‌خواهید ادامه دهید؟</CasketWarning>
 
   <!-- Ship launch report -->
   <!-- EN: Cannot launch. -->
@@ -1387,7 +1408,7 @@
   <!-- EN: requires -->
   <ShipReportMissingPartRequires>نیاز دارد به</ShipReportMissingPartRequires>
   <!-- EN: No full cryptosleep caskets -->
-  <ShipReportNoFullPods>هیچ تابوت خواب مصنوعی پر نیست</ShipReportNoFullPods>
+  <ShipReportNoFullPods>هیچ کپسول کریپتوخواب پری وجود ندارد</ShipReportNoFullPods>
   <!-- EN: Hibernating component -->
   <ShipReportHibernating>قطعه در حال خواب زمستانی</ShipReportHibernating>
   <!-- EN: Component not yet ready -->
@@ -1471,9 +1492,13 @@
   <!-- EN: Your machine persona will now try to guide the ship to a safe place. It might find a prosperous planet in this system. Or, it may undertake a centuries-long journey to another star. It might even decide to hide under ice on an asteroid for a few thousand years, waiting for someone to build a new glitterworld here.\n\nYou'll find out when you wake up. -->
   <GameOverShipLaunchedEnding>شخصیت ماشینی شما اکنون سعی خواهد کرد کشتی را به مکانی امن هدایت کند. ممکن است سیاره‌ای مرفه در این سیستم پیدا کند. یا ممکن است سفری چند قرنی به ستاره‌ای دیگر را آغاز کند. حتی ممکن است تصمیم بگیرد برای چند هزار سال زیر یخ روی یک سیارک پنهان شود و منتظر بماند تا کسی یک دنیای پر زرق و برق جدید در اینجا بسازد.\n\nوقتی بیدار شدید متوجه خواهید شد.</GameOverShipLaunchedEnding>
   <!-- EN: These colonists escaped:\n\n{0} -->
-  <GameOverColonistsEscaped>این مهاجران فرار کردند:\n\n{0}</GameOverColonistsEscaped>
+  <GameOverColonistsEscaped>این استعمارگران فرار کردند:
+
+{0}</GameOverColonistsEscaped>
   <!-- EN: These colonists were left behind:\n\n{0} -->
-  <GameOverColonistsLeft>این مهاجران جا ماندند:\n\n{0}</GameOverColonistsLeft>
+  <GameOverColonistsLeft>این استعمارگران جا ماندند:
+
+{0}</GameOverColonistsLeft>
   <!-- EN: In memory of:\n -->
   <GameOverInMemoryOf>به یاد:\n</GameOverInMemoryOf>
   <!-- EN: Keep watching -->
@@ -1483,11 +1508,13 @@
   <!-- EN: Create new wanderers -->
   <GameOverCreateNewWanderers>ایجاد سرگردان‌های جدید</GameOverCreateNewWanderers>
   <!-- EN: Everyone is dead or gone. Perhaps someone will find a use for the ruins of this place.\n\nChoose new wanderers arrive at your colony and continue the story. -->
-  <GameOverCreateNewWanderersText>همه مرده‌اند یا رفته‌اند. شاید کسی برای ویرانه‌های این مکان استفاده‌ای پیدا کند.\n\nانتخاب کنید که سرگردان‌های جدید به کلونی شما برسند و داستان را ادامه دهند.</GameOverCreateNewWanderersText>
+  <GameOverCreateNewWanderersText>همه مرده‌اند یا رفته‌اند. شاید کسی برای ویرانه‌های این مکان استفاده‌ای پیدا کند.
+
+سرگردان‌های جدیدی را انتخاب کنید تا به مستعمره شما برسند و داستان را ادامه دهند.</GameOverCreateNewWanderersText>
   <!-- EN: Main menu -->
   <GameOverMainMenu>منوی اصلی</GameOverMainMenu>
   <!-- EN: No colony -->
-  <NoColony>بدون کلونی</NoColony>
+  <NoColony>بدون مستعمره</NoColony>
   <!-- EN: cannot reach any destination -->
   <NoWandererDestination>نمی‌تواند به هیچ مقصدی برسد</NoWandererDestination>
   <!-- EN: must wait {0}h -->
@@ -1581,7 +1608,7 @@
   <!-- EN: Learning helper -->
   <LearningHelper>راهنمای یادگیری</LearningHelper>
   <!-- EN: In-game tutor that aims to teach you information about topics relevant to your colony's current state -->
-  <LearningHelperTooltip>معلم درون بازی که هدف آن آموزش اطلاعات مربوط به موضوعات مرتبط با وضعیت فعلی کلونی شماست.</LearningHelperTooltip>
+  <LearningHelperTooltip>آموزشگر درون‌بازی که هدفش آموزش اطلاعات مرتبط با وضعیت فعلی مستعمره شماست</LearningHelperTooltip>
   <!-- EN: Mark as learned -->
   <MarkLearned>علامت‌گذاری به عنوان یاد گرفته شده</MarkLearned>
   <!-- EN: Already learned -->
@@ -1687,7 +1714,7 @@
   <!-- EN: you will receive (total value {1}):\n\n{0} -->
   <Reward_Items_Caravan>شما دریافت خواهید کرد (ارزش کل {1}):\n\n{0}</Reward_Items_Caravan>
   <!-- EN: your faction relations with {0_name} will improve by {1} -->
-  <Reward_Goodwill>روابط جناح شما با {0_name} به میزان {1} بهبود می‌یابد</Reward_Goodwill>
+  <Reward_Goodwill>روابط گروه شما با {0_name} به میزان {1} بهبود می‌یابد</Reward_Goodwill>
   <!-- EN: you will be taken to the stars -->
   <Reward_PassageOffworld>شما به ستارگان برده خواهید شد</Reward_PassageOffworld>
   <!-- EN: Passage offworld -->
@@ -1839,7 +1866,9 @@
   <!-- EN: Some of the selected participants are sleeping. They will wake up once you start the event. -->
   <RitualBeginSleepingWarning>برخی از شرکت‌کنندگان انتخاب شده خواب هستند. آنها پس از شروع رویداد بیدار خواهند شد.</RitualBeginSleepingWarning>
   <!-- EN: This position is best done by a colonist holding the social role of {0}.\n\nIf someone without this role fills this position, you won't get the following bonus(es) -->
-  <RitualRoleRequiresSocialRole>این موقعیت بهتر است توسط یک مهاجر که نقش اجتماعی {0} را دارد انجام شود.\n\nاگر کسی بدون این نقش این موقعیت را پر کند، پاداش(های) زیر را دریافت نخواهید کرد</RitualRoleRequiresSocialRole>
+  <RitualRoleRequiresSocialRole>بهتر است این جایگاه توسط استعمارگری با نقش اجتماعی {0} انجام شود.
+
+اگر کسی بدون این نقش آن را بر عهده بگیرد، پاداش(های) زیر را دریافت نخواهید کرد</RitualRoleRequiresSocialRole>
   <!-- EN: No substitute available for the role of {0}. -->
   <RitualRoleCantSubstitute>جایگزینی برای نقش {0} موجود نیست.</RitualRoleCantSubstitute>
   <!-- EN: {0} progress -->
@@ -1855,13 +1884,15 @@
   <!-- EN: Ritual ambience sound -->
   <RitualAmbienceSound>صدای محیطی مراسم</RitualAmbienceSound>
   <!-- EN: Total {0} quality is below {1}. Proceeding will most likely negatively impact your colony.\n\nAre you sure? -->
-  <RitualQualityLowWarning>کیفیت کل {0} کمتر از {1} است. ادامه دادن به احتمال زیاد تأثیر منفی بر کلونی شما خواهد گذاشت.\n\nآیا مطمئن هستید؟</RitualQualityLowWarning>
+  <RitualQualityLowWarning>کیفیت کل {0} کمتر از {1} است. ادامه دادن به احتمال زیاد تأثیر منفی بر مستعمره شما خواهد گذاشت.
+
+آیا مطمئن هستید؟</RitualQualityLowWarning>
   <!-- EN: No reachable appropriate place to speak. -->
   <AbilitySpeechDisabledNoSpot>مکان مناسب قابل دسترسی برای صحبت کردن وجود ندارد.</AbilitySpeechDisabledNoSpot>
   <!-- EN: {0_labelShort} is incapable of {1}. -->
   <AbilityDisabledNoCapacity>{0_labelShort} قادر به {1} نیست.</AbilityDisabledNoCapacity>
   <!-- EN: Everyone participating in the ritual gains {0} mood for {1} days. -->
-  <RitualOutcomeExtraDesc_Mood>همه شرکت‌کنندگان در مراسم {0} خلق و خو برای {1} روز دریافت می‌کنند.</RitualOutcomeExtraDesc_Mood>
+  <RitualOutcomeExtraDesc_Mood>همه شرکت‌کنندگان در مراسم {0} روحیه برای {1} روز دریافت می‌کنند.</RitualOutcomeExtraDesc_Mood>
   <!-- EN: This ritual has no quality offsets, so the best outcome is always expected -->
   <RitualOutcomeNoQuality>این مراسم هیچ افست کیفیتی ندارد، بنابراین همیشه بهترین نتیجه انتظار می‌رود</RitualOutcomeNoQuality>
 
@@ -1976,7 +2007,7 @@
   <ShieldPersonalTip>یک سپر شخصی که سعی می‌کند پرتابه‌ها یا ترکش‌های ورودی را متوقف کند. این سپر مانع از شلیک پوشنده به بیرون می‌شود و در صورت برخورد با EMP فوراً خاموش می‌شود.</ShieldPersonalTip>
 
   <!-- EN: {PAWN_nameDef} is so loyal to {PAWN_possessive} home that {PAWN_pronoun} will refuse to be recruited if taken prisoner. -->
-  <UnrecruitableDesc>{PAWN_nameDef} آنقدر به خانه {PAWN_possessive} وفادار است که اگر اسیر شود، از جذب شدن خودداری خواهد کرد.</UnrecruitableDesc>
+  <UnrecruitableDesc>{PAWN_nameDef} آن‌قدر به خانه {PAWN_possessive} وفادار است که اگر اسیر شود، {PAWN_pronoun} از جذب شدن خودداری خواهد کرد.</UnrecruitableDesc>
 
   <!-- EN: Random -->
   <Random>تصادفی</Random>
@@ -2121,7 +2152,7 @@
   <!-- EN: Jump to location -->
   <WorldJumpTo>پرش به مکان</WorldJumpTo>
   <!-- EN: Find a colony, caravan, or quest location on the world map. -->
-  <WorldJumpToDesc>پیدا کردن یک کلونی، کاروان یا مکان ماموریت در نقشه جهان.</WorldJumpToDesc>
+  <WorldJumpToDesc>پیدا کردن یک مستعمره، کاروان یا مکان مأموریت در نقشه جهان.</WorldJumpToDesc>
   <!-- EN: Nothing to jump to. -->
   <NothingToJumpTo>چیزی برای پرش به آن وجود ندارد.</NothingToJumpTo>
   <!-- EN: cannot function in {0} -->
@@ -2183,7 +2214,7 @@
   <!-- EN: Cannot accept this quest {GERUND} {LAYER}. -->
   <CannotAcceptQuestFromLayer>نمی‌توان این ماموریت را {GERUND} {LAYER} پذیرفت.</CannotAcceptQuestFromLayer>
   <!-- EN: Cannot accept this quest without a permanent colony. -->
-  <CannotAcceptQuestNoMap>نمی‌توان این ماموریت را بدون یک کلونی دائمی پذیرفت.</CannotAcceptQuestNoMap>
+  <CannotAcceptQuestNoMap>نمی‌توان این مأموریت را بدون یک مستعمره دائمی پذیرفت.</CannotAcceptQuestNoMap>
 
   <!-- EN: {0} of {1} -->
   <GuildTradeShipName>{0} از {1}</GuildTradeShipName>

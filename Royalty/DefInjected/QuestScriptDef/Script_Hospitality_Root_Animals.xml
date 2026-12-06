@@ -62,11 +62,11 @@
     <li>threatsInfo1(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersSingleAnimal] [enemyGroupsParagraph]</li>
     <li>threatsInfo1(generateThreats==false)-></li>
     <li>questDescription(askerIsNull==true,lodgersCount>=2)->یک سازمان نجات حیوانات از شما می‌خواهد که از [lodgersCount] [lodgersLabelPlural] در [map_definite] برای [shuttleDelayTicks_duration] مراقبت کنید. [healthInfo][threatsInfo2][commonDescEnding]</li>
-    <li>قربانی->کودک</li>
-    <li>قربانی->زن</li>
-    <li> قربانی->مرد</li>
-    <li> قربانی->[PersonJob]</li>
-    <li>قربانی(generateThreats==true,threatType==Raids)->دوست [enemyFaction_leaderTitle] [enemyFaction_name]</li>
+    <li>victim->کودک</li>
+    <li>victim->زن</li>
+    <li>victim->مرد</li>
+    <li>victim->[PersonJob]</li>
+    <li>victim(generateThreats==true,threatType==Raids)->دوست [enemyFaction_leaderTitle] [enemyFaction_name]</li>
     <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\nمتاسفانه، این [lodgersLabelPlural] اخیراً در مرگ [victim] نقش داشته است. اکنون [enemyFaction_pawnsPlural] از [enemyFaction_name] آنها را برای انتقام آیینی شکار می‌کند. اگر [lodgersLabelPlural]، [enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsMultiAnimal] [enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersMultiAnimal] [enemyGroupsParagraph]</li>

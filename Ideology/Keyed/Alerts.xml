@@ -4,18 +4,18 @@
   <!-- EN: Need slave beds -->
   <NeedSlaveBeds>نیاز به تخت برده</NeedSlaveBeds>
   <!-- EN: You have more slaves than you have slave beds. Someone will lack a place to sleep.\n\nEither make more beds, or change a colonist or prisoner bed to a slave bed.\n\nIf you have no resources, sleeping spots are free and can be placed instantly. -->
-  <NeedSlaveBedsDesc>شما بیشتر از تعداد تخت‌های برده، برده دارید. کسی جای خواب نخواهد داشت.\n\nیا تخت‌های بیشتری بسازید، یا تخت مستعمره‌نشین یا زندانی را به تخت برده تغییر دهید.\n\nاگر منابعی ندارید، نقاط خواب رایگان هستند و می‌توانند فوراً قرار داده شوند.</NeedSlaveBedsDesc>
+  <NeedSlaveBedsDesc>شما تعداد بیشتری برده نسبت به تخت‌های برده دارید. کسی جای خواب نخواهد داشت.\n\nیا تخت‌های بیشتری بسازید، یا تخت استعمارگر یا زندانی را به تخت برده تغییر دهید.\n\nاگر منابعی ندارید، نقاط خواب رایگان هستند و می‌توانند فوراً قرار داده شوند.</NeedSlaveBedsDesc>
 
   <!-- EN: Slave unsuppressed -->
   <SlavesUnsuppressedLabel>برده سرکوب نشده</SlavesUnsuppressedLabel>
   <!-- EN: {0_nameDef}'s suppression level is dangerously low. There is a good chance {0_pronoun} will rebel.\n\nMake sure there is a colonist assigned to warden work. Wardens will suppress slaves periodically to stop them from rebelling. -->
-  <SlavesUnsuppressedDesc>سطح سرکوب {0_nameDef} به طور خطرناکی پایین است. احتمال زیادی وجود دارد که {0_pronoun} شورش کند.\n\nمطمئن شوید که یک مستعمره‌نشین به کار نگهبانی اختصاص داده شده است. نگهبانان بردگان را به صورت دوره‌ای سرکوب خواهند کرد تا از شورش آن‌ها جلوگیری کنند.</SlavesUnsuppressedDesc>
+  <SlavesUnsuppressedDesc>سطح سرکوب {0_nameDef} به طور خطرناکی پایین است. احتمال زیادی وجود دارد که {0_pronoun} شورش کند.\n\nمطمئن شوید که یک استعمارگر به کار نگهبانی اختصاص داده شده است. نگهبانان بردگان را به صورت دوره‌ای سرکوب خواهند کرد تا از شورش آن‌ها جلوگیری کنند.</SlavesUnsuppressedDesc>
   <!-- EN: Slave unattended -->
   <SlaveUnattendedLabel>برده بدون مراقبت</SlaveUnattendedLabel>
   <!-- EN: Slaves unattended -->
   <SlaveUnattendedMultipleLabel>بردگان بدون مراقبت</SlaveUnattendedMultipleLabel>
   <!-- EN: Some slaves are alone on a map with no able-bodied colonists around.\n\nSlaves left unattended like this are very likely to rebel within days or hours. -->
-  <SlavesUnattendedDesc>برخی بردگان در نقشه‌ای تنها هستند و هیچ مستعمره‌نشین سالم در اطراف نیست.\n\nبردگانی که اینگونه بدون مراقبت رها می‌شوند، احتمال شورش آن‌ها در عرض چند روز یا ساعت بسیار زیاد است.</SlavesUnattendedDesc>
+  <SlavesUnattendedDesc>برخی بردگان در نقشه‌ای تنها هستند و هیچ استعمارگر سالم در اطراف نیست.\n\nبردگانی که اینگونه بدون مراقبت رها می‌شوند، احتمال شورش آن‌ها در عرض چند روز یا ساعت بسیار زیاد است.</SlavesUnattendedDesc>
 
   <!-- EN: {0} opportunity -->
   <RitualOpportunity>فرصت {0}</RitualOpportunity>
@@ -37,7 +37,7 @@
   <!-- EN: {0} desired -->
   <IdeoBuildingMissing>{0} مورد نظر</IdeoBuildingMissing>
   <!-- EN: {IDEO_name} requires that you have a {0} in your colony as long as {2} or higher.\n\n{0} is a variant of {BASEBUILDING_label}.{BUILDINGINFO}\n\nThis requirement is only active if {IDEO_name} is your faction's primary ideoligion, or there are {MINBELIEVERS} believers in your faction.{4}\n\nIf the requirement isn't met, these believers will become unhappy:\n{3} -->
-  <IdeoBuildingMissingDesc>{IDEO_name} نیاز دارد که شما یک {0} در مستعمره خود داشته باشید تا زمانی که {2} یا بالاتر باشد.\n\n{0} یک نوع از {BASEBUILDING_label} است.{BUILDINGINFO}\n\nاین نیاز فقط در صورتی فعال است که {IDEO_name} ایدئولوژی اصلی جناح شما باشد، یا {MINBELIEVERS} معتقد در جناح شما وجود داشته باشد.{4}\n\nاگر نیاز برآورده نشود، این معتقدان ناراضی خواهند شد:\n{3}</IdeoBuildingMissingDesc>
+  <IdeoBuildingMissingDesc>آیین {IDEO_name} نیاز دارد که شما یک {0} در مستعمره خود داشته باشید تا زمانی که {2} یا بالاتر باشد.\n\n{0} یک نوع از {BASEBUILDING_label} است.{BUILDINGINFO}\n\nاین نیاز فقط در صورتی فعال است که {IDEO_name} آیین اصلی گروه‌های شما باشد، یا {MINBELIEVERS} معتقد در گروه‌های شما وجود داشته باشد.{4}\n\nاگر نیاز برآورده نشود، این استعمارگران ناراضی خواهند شد:\n{3}</IdeoBuildingMissingDesc>
   <!-- EN:  You can find it by opening the '{TABNAME}' tab of the architect menu. -->
   <IdeoBuildingArchitectTabDesc> می‌توانید آن را با باز کردن تب '{TABNAME}' از منوی معمار پیدا کنید.</IdeoBuildingArchitectTabDesc>
   <!-- EN:  It can be created at:\n{0}. -->
@@ -55,7 +55,7 @@
   <!-- EN: Raids arriving in {0} -->
   <QuestPartRaidsDelay>حملات در {0} می‌رسند</QuestPartRaidsDelay>
   <!-- EN: Raids will start arriving in {0}.\n\nThe raiders will target the spacedrone and attempt to destroy it. Protect the spacedrone so your colonists can hack its computer and retrieve the data. -->
-  <QuestPartRaidsDelayDesc>حملات در {0} شروع به رسیدن خواهند کرد.\n\nمهاجمان فضاپیمای بدون سرنشین را هدف قرار داده و سعی در نابودی آن خواهند داشت. از فضاپیمای بدون سرنشین محافظت کنید تا مستعمره‌نشینان شما بتوانند کامپیوتر آن را هک کرده و داده‌ها را بازیابی کنند.</QuestPartRaidsDelayDesc>
+  <QuestPartRaidsDelayDesc>حملات در {0} شروع به رسیدن خواهند کرد.\n\nغارتگران فضاپیمای بدون سرنشین را هدف قرار داده و سعی در نابودی آن خواهند داشت. از فضاپیمای بدون سرنشین محافظت کنید تا مستعمارگران شما بتوانند کامپیوتر آن را هک کرده و داده‌ها را بازیابی کنند.</QuestPartRaidsDelayDesc>
 
   <!-- EN: {0} role unfilled -->
   <IdeoRoleEmpty>نقش {0} پر نشده</IdeoRoleEmpty>
@@ -81,7 +81,7 @@
   <!-- EN: Age reversal demanded -->
   <AlertAgeReversalDemandNear>معکوس کردن سن مطالبه شد</AlertAgeReversalDemandNear>
   <!-- EN: Because of their beliefs, some of your colonists demand regular age reversal treatments in a biosculpter pod. If they don't get the treatments, they will be displeased.\n\nThe following people demand age reversal treatment -->
-  <AlertAgeReversalDemandDesc>به دلیل باورهایشان، برخی از مستعمره‌نشینان شما درمان‌های منظم معکوس کردن سن را در کپسول بایواسکالپتر مطالبه می‌کنند. اگر درمان‌ها را دریافت نکنند، ناراضی خواهند شد.\n\nافراد زیر درمان معکوس کردن سن را مطالبه می‌کنند</AlertAgeReversalDemandDesc>
+  <AlertAgeReversalDemandDesc>به دلیل باورهایشان، برخی از استعمارگران شما درمان‌های منظم معکوس کردن سن را در کپسول بایواسکالپتر مطالبه می‌کنند. اگر درمان‌ها را دریافت نکنند، ناراضی خواهند شد.\n\nافراد زیر درمان معکوس کردن سن را مطالبه می‌کنند</AlertAgeReversalDemandDesc>
   <!-- EN: {PAWN} joined {FACTION} recently, and wants to begin age reversal treatments in {DURATION}. -->
   <AlertAgeReversalDemandDesc_Recruit>{PAWN} اخیراً به {FACTION} پیوسته است و می‌خواهد درمان معکوس کردن سن را در {DURATION} آغاز کند.</AlertAgeReversalDemandDesc_Recruit>
   <!-- EN: {PAWN} wants their next treatment in {DURATION}. -->
@@ -119,9 +119,9 @@
   <AlertHostilesWakingUpDesc>یک یا چند {0_pawnsPlural} در حال بیداری هستند.\n\nاگر شما را پیدا کنند حمله خواهند کرد.</AlertHostilesWakingUpDesc>
 
   <!-- EN: Cryptosleep caskets opening in {0} -->
-  <AlertCasketOpening>کپسول‌های کریپتوسلیپ در {0} باز می‌شوند</AlertCasketOpening>
+  <AlertCasketOpening>کپسول‌های کریپتوخواب در {0} باز می‌شوند</AlertCasketOpening>
   <!-- EN: Cryptosleep caskets containing unknown threats are opening soon. -->
-  <AlertCasketOpeningDesc>کپسول‌های کریپتوسلیپ حاوی تهدیدات ناشناخته به زودی باز می‌شوند.</AlertCasketOpeningDesc>
+  <AlertCasketOpeningDesc>کپسول‌های کریپتوخواب حاوی تهدیدات ناشناخته به زودی باز می‌شوند.</AlertCasketOpeningDesc>
 
   <!-- EN: Slave rebellion likely -->
   <AlertSlaveRebellionLikely>شورش بردگان محتمل است</AlertSlaveRebellionLikely>

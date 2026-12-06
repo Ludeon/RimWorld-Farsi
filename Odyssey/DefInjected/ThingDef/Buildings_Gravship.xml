@@ -13,7 +13,7 @@
   <!-- EN: fuel optimizer -->
   <FuelOptimizer.label>بهینه ساز سوخت</FuelOptimizer.label>
   <!-- EN: A gravtech unit that allows grav engine lift to coordinate more efficiently with traditional thrusters. It reduces the fuel needed for gravship flight.\n\nA gravship can support two fuel optimizers. -->
-  <FuelOptimizer.description>یک واحد gravtech که به بالابر موتور گراو اجازه می‌دهد تا به طور موثرتری با پیشرانه های سنتی هماهنگ شود. سوخت مورد نیاز برای پرواز با کشتی را کاهش می‌دهد.\n\nیک کشتی گیر می‌تواند از دو بهینه‌ساز سوخت پشتیبانی کند.</FuelOptimizer.description>
+  <FuelOptimizer.description>یک واحد gravtech که به بالابر موتور گرانشی اجازه می‌دهد تا به طور موثرتری با پیشرانه‌های سنتی هماهنگ شود. سوخت مورد نیاز برای پرواز با کپسول حمل‌ونقل را کاهش می‌دهد.\n\n یک کپسول حمل‌ونقل می‌تواند از دو بهینه‌ساز سوخت پشتیبانی کند.</FuelOptimizer.description>
   
   <!-- EN: grav anchor -->
   <GravAnchor.label>لنگر گراو</GravAnchor.label>
@@ -21,7 +21,7 @@
   <GravAnchor.description>از نابودی نقشه محلی در حین پرتاب گرانشی جلوگیری می‌کند.\n\nلنگرهای گرانشی به طور غیرفعال برش گرانشی ناپایدار را در یک منطقه بزرگ کاهش می‌دهند، که از اثرات مخرب پرتاب گرانشی جلوگیری می‌کند. نمی‌توان آن را روی خود قایق ساخت زیرا به طور کامل از پرواز جلوگیری می‌کند.</GravAnchor.description>
   
   <!-- EN: gravcore power cell -->
-  <GravcorePowerCell.label>سلول قدرت gravcore</GravcorePowerCell.label>
+  <GravcorePowerCell.label>باتری هسته گرانشی</GravcorePowerCell.label>
   <!-- EN: A power generator that passively draws a small amount of energy from gravitational waves passing through the gravship. -->
   <GravcorePowerCell.description>یک مولد برق که به طور غیرفعال مقدار کمی انرژی را از امواج گرانشی عبوری از کشتی گرانشی می‌گیرد.</GravcorePowerCell.description>
   

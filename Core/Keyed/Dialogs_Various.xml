@@ -150,9 +150,9 @@
   
   <!-- Player faction naming -->
   <!-- EN: Since it looks like you'll be here for a while, {0} thinks that you should give your faction a name. What should your faction be called? -->
-  <NamePlayerFactionMessage>از آنجایی که به نظر می‌رسد مدتی اینجا خواهید بود، {0} فکر می‌کند که باید به جناح خود نامی بدهید. جناح شما چه نامی داشته باشد؟</NamePlayerFactionMessage>
+  <NamePlayerFactionMessage>از آنجایی که به نظر می‌رسد مدتی اینجا خواهید بود، {0} فکر می‌کند باید به گروه خود نامی بدهید. گروه شما چه نامی داشته باشد؟</NamePlayerFactionMessage>
   <!-- EN: Your faction is now known as {0}. -->
-  <PlayerFactionGainsName>جناح شما اکنون با نام {0} شناخته می‌شود.</PlayerFactionGainsName>
+  <PlayerFactionGainsName>گروه شما اکنون با نام {0} شناخته می‌شود.</PlayerFactionGainsName>
   <!-- EN: That name isn't valid. -->
   <PlayerFactionNameIsInvalid>این نام معتبر نیست.</PlayerFactionNameIsInvalid>
 
@@ -168,7 +168,7 @@
   <!-- EN: {0} also thinks that you should give this settlement a name. What should this local settlement be called? -->
   <NamePlayerFactionBaseMessage_NameFactionContinuation>{0} همچنین فکر می‌کند که باید به این سکونتگاه نامی بدهید. این سکونتگاه محلی چه نامی داشته باشد؟</NamePlayerFactionBaseMessage_NameFactionContinuation>
   <!-- EN: Your faction is now known as {0}, and this community is now known as {1}. -->
-  <PlayerFactionAndBaseGainsName>جناح شما اکنون با نام {0} و این جامعه با نام {1} شناخته می‌شود.</PlayerFactionAndBaseGainsName>
+  <PlayerFactionAndBaseGainsName>گروه شما اکنون با نام {0} و این جامعه با نام {1} شناخته می‌شود.</PlayerFactionAndBaseGainsName>
   
   <!-- Renaming -->
   <!-- EN: Please enter a valid name. -->
@@ -553,7 +553,10 @@
   <!-- EN: Nuzzle interval -->
   <NuzzleInterval>فاصله زمانی نوازش</NuzzleInterval>
   <!-- EN: How often an animal will nuzzle friendly colonists, on average.\n\nNuzzling is a behavior shared by many animal species, where the animal presses its nose or muzzle against a friend as a sign of affection.\nMost humans find this cute and it will leave them in a good mood for a period of time. -->
-  <NuzzleIntervalExplanation>به طور متوسط هر چند وقت یک بار حیوان مهاجران دوستانه را نوازش می‌کند.\n\nنوازش رفتاری است که بسیاری از گونه‌های حیوانی در آن بینی یا پوزه خود را به دوست فشار می‌دهند به نشانه محبت.\nبیشتر انسان‌ها این را بامزه می‌دانند و برای مدتی آنها را در حالت روحی خوبی قرار می‌دهد.</NuzzleIntervalExplanation>
+  <NuzzleIntervalExplanation>به طور متوسط هر چند وقت یک‌بار حیوان به استعمارگران دوست‌داشتنی پوزه می‌مالد.
+
+نوازش با پوزه رفتاری است در بسیاری از گونه‌های حیوانی که طی آن حیوان بینی یا پوزه خود را به نشانه محبت به دوستش می‌مالد.
+بیشتر انسان‌ها این کار را بامزه می‌دانند و برای مدتی روحیه خوبی به آن‌ها می‌دهد.</NuzzleIntervalExplanation>
   <!-- EN: Revenge chance on harm -->
   <HarmedRevengeChance>شانس انتقام در صورت آسیب</HarmedRevengeChance>
   <!-- EN: The chance this creature will attack when harmed.\n\nThis chance increases up to three times if the attacker is closer.\n\nThis chance is applied each time damage is taken. This means that slower-firing, higher-damage weapons are less likely to trigger it while hunting. -->
@@ -593,7 +596,7 @@
   <!-- EN: Click to learn more. -->
   <ClickToLearnMore>برای یادگیری بیشتر کلیک کنید.</ClickToLearnMore>
   <!-- EN: Click to view factions. -->
-  <ClickToViewFactions>برای مشاهده جناح‌ها کلیک کنید.</ClickToViewFactions>
+  <ClickToViewFactions>برای مشاهده گروه‌ها کلیک کنید.</ClickToViewFactions>
   <!-- EN: meditation focus types -->
   <MeditationFocuses>انواع تمرکز مدیتیشن</MeditationFocuses>
   <!-- EN: Unlocks meditation focus types -->
@@ -631,7 +634,9 @@
   <!-- EN: For this item, this price is {0}. -->
   <PriceTypeDesc>برای این آیتم، این قیمت {0} است.</PriceTypeDesc>
   <!-- EN: How many of this item the colony has ready to trade.\n\nYou can only sell items to orbital traders if they are near an orbital trade beacon. -->
-  <ColonyCount>تعداد این آیتم که کلونی برای تجارت آماده دارد.\n\nشما فقط می‌توانید اقلام را به تاجران مداری بفروشید اگر نزدیک یک فانوس تجاری مداری باشند.</ColonyCount>
+  <ColonyCount>تعداد این قلم کالا که مستعمره برای تجارت آماده دارد.
+
+تنها در صورتی می‌توانید اقلام را به تاجران مداری بفروشید که نزدیک یک فانوس تجاری مداری باشند.</ColonyCount>
   <!-- EN: How many of this item the trader has to trade. -->
   <TraderCount>تعداد این آیتم که تاجر برای تجارت دارد.</TraderCount>
   <!-- EN: Accept -->
@@ -683,15 +688,15 @@
   <!-- EN: Your negotiator bonus -->
   <YourNegotiatorBonus>پاداش مذاکره‌کننده شما</YourNegotiatorBonus>
   <!-- EN: Trading with faction base bonus -->
-  <TradeWithFactionBaseBonus>پاداش تجارت با پایگاه جناح</TradeWithFactionBaseBonus>
+  <TradeWithFactionBaseBonus>پاداش تجارت با پایگاه گروه</TradeWithFactionBaseBonus>
   <!-- EN: Joins as slave -->
   <JoinsAsSlave>به عنوان برده می‌پیوندد</JoinsAsSlave>
   <!-- EN: Joins as colonist -->
-  <JoinsAsColonist>به عنوان مهاجر می‌پیوندد</JoinsAsColonist>
+  <JoinsAsColonist>به عنوان استعمارگر می‌پیوندد</JoinsAsColonist>
   <!-- EN: If purchased, this person will join your colony as a slave. -->
-  <JoinsAsSlaveDesc>در صورت خرید، این شخص به عنوان برده به کلونی شما خواهد پیوست.</JoinsAsSlaveDesc> <!--  -->
+  <JoinsAsSlaveDesc>در صورت خرید، این شخص به عنوان برده به مستعمره شما خواهد پیوست.</JoinsAsSlaveDesc> <!--  -->
   <!-- EN: If purchased, this person will join your colony as a colonist. -->
-  <JoinsAsColonistDesc>در صورت خرید، این شخص به عنوان مهاجر به کلونی شما خواهد پیوست.</JoinsAsColonistDesc>
+  <JoinsAsColonistDesc>در صورت خرید، این شخص به عنوان استعمارگر به مستعمره شما خواهد پیوست.</JoinsAsColonistDesc>
   <!-- EN: Trading drugs bonus -->
   <TradingDrugsBonus>پاداش تجارت مواد مخدر</TradingDrugsBonus>
   <!-- EN: minimum -->
@@ -721,11 +726,11 @@
   
   <!-- Select caravan settlement -->
   <!-- EN: Select colony to send caravan -->
-  <SelectCaravanOrigin>انتخاب کلونی برای ارسال کاروان</SelectCaravanOrigin> 
+  <SelectCaravanOrigin>انتخاب مستعمره برای اعزام کاروان</SelectCaravanOrigin> 
   <!-- EN: Send a caravan from {0}. -->
   <SelectCaravanDesc>ارسال کاروان از {0}.</SelectCaravanDesc> 
   <!-- EN: Colonists -->
-  <SelectCaravanColonists>مهاجران</SelectCaravanColonists>
+  <SelectCaravanColonists>استعمارگران</SelectCaravanColonists>
   
   <!-- Form caravan -->
   <!-- EN: Form caravan -->
@@ -745,19 +750,19 @@
   <!-- EN: Travel supplies -->
   <TravelSupplies>تدارکات سفر</TravelSupplies>
   <!-- EN: You must assign at least one non-downed colonist. -->
-  <CaravanMustHaveAtLeastOneColonist>شما باید حداقل یک مهاجر غیر زخمی را اختصاص دهید.</CaravanMustHaveAtLeastOneColonist>
+  <CaravanMustHaveAtLeastOneColonist>باید حداقل یک استعمارگر سرپا اختصاص دهید.</CaravanMustHaveAtLeastOneColonist>
   <!-- EN: The chosen exit location ({0}) is inaccessible. -->
   <CaravanCouldNotFindExitSpot>مکان خروج انتخاب شده ({0}) غیرقابل دسترسی است.</CaravanCouldNotFindExitSpot>
   <!-- EN: Could not find any valid packing spot. Make sure that the chosen exit location ({0}) is accessible. -->
   <CaravanCouldNotFindPackingSpot>هیچ نقطه بسته‌بندی معتبری یافت نشد. اطمینان حاصل کنید که مکان خروج انتخاب شده ({0}) قابل دسترسی است.</CaravanCouldNotFindPackingSpot>
   <!-- EN: Warning: Some of the assigned colonists are unable to reach the exit location ({0}). -->
-  <CaravanCouldNotFindReachableExitSpot>هشدار: برخی از مهاجران اختصاص داده شده قادر به رسیدن به مکان خروج ({0}) نیستند.</CaravanCouldNotFindReachableExitSpot>
+  <CaravanCouldNotFindReachableExitSpot>هشدار: برخی از استعمارگران اختصاص‌یافته قادر به رسیدن به نقطه خروج ({0}) نیستند.</CaravanCouldNotFindReachableExitSpot>
   <!-- EN: {1_labelShort} is unable to reach the packing spot or the exit location when led by any of the assigned colonists. -->
-  <CaravanRoamerCannotReachSpots>{1_labelShort} قادر به رسیدن به نقطه بسته‌بندی یا مکان خروج نیست زمانی که توسط هر یک از مهاجران اختصاص داده شده هدایت می‌شود.</CaravanRoamerCannotReachSpots>
+  <CaravanRoamerCannotReachSpots>{1_labelShort} هنگامی که توسط هر یک از استعمارگران اختصاص‌یافته هدایت می‌شود، قادر به رسیدن به نقطه بارگیری یا محل خروج نیست.</CaravanRoamerCannotReachSpots>
   <!-- EN: None of the assigned colonists are able to reach the {0}. -->
-  <CaravanItemIsUnreachableSingle>هیچ یک از مهاجران اختصاص داده شده قادر به رسیدن به {0} نیستند.</CaravanItemIsUnreachableSingle>
+  <CaravanItemIsUnreachableSingle>هیچ‌یک از استعمارگران اختصاص‌یافته قادر به رسیدن به {0} نیستند.</CaravanItemIsUnreachableSingle>
   <!-- EN: None of the assigned colonists are able to reach {0}x {1}. -->
-  <CaravanItemIsUnreachableMulti>هیچ یک از مهاجران اختصاص داده شده قادر به رسیدن به {0}x {1} نیستند.</CaravanItemIsUnreachableMulti>
+  <CaravanItemIsUnreachableMulti>هیچ‌یک از استعمارگران اختصاص‌یافته قادر به رسیدن به {0}x {1} نیستند.</CaravanItemIsUnreachableMulti>
   <!-- EN: The caravan can't carry that much. -->
   <TooBigCaravanMassUsage>کاروان نمی‌تواند این مقدار را حمل کند.</TooBigCaravanMassUsage>
   <!-- EN: Includes carried items and equipped items. Carrying less than the maximum gives a speed bonus. -->
@@ -825,11 +830,11 @@
   <!-- EN: Inventory mass -->
   <InventoryMass>جرم موجودی</InventoryMass>
   <!-- EN: Your colonists will now gather the items and leave the area. -->
-  <CaravanFormationProcessStarted>مهاجران شما اکنون اقلام را جمع‌آوری کرده و منطقه را ترک خواهند کرد.</CaravanFormationProcessStarted>
+  <CaravanFormationProcessStarted>استعمارگران شما اکنون اقلام را جمع‌آوری کرده و منطقه را ترک خواهند کرد.</CaravanFormationProcessStarted>
   <!-- EN: Reform caravan -->
   <ReformCaravan>تشکیل مجدد کاروان</ReformCaravan>
   <!-- EN: Colonists -->
-  <ColonistsSection>مهاجران</ColonistsSection>
+  <ColonistsSection>استعمارگران</ColonistsSection>
   <!-- EN: Prisoners -->
   <PrisonersSection>زندانیان</PrisonersSection>
   <!-- EN: Capture -->
@@ -871,7 +876,7 @@
   <!-- EN: Foraged nutrition per day -->
   <ForagedNutritionPerDay>تغذیه جستجو شده در روز</ForagedNutritionPerDay>
   <!-- EN: Faction type -->
-  <FactionType>نوع جناح</FactionType>
+  <FactionType>نوع گروه</FactionType>
   <!-- EN: Total body size -->
   <TotalBodySize>اندازه کلی بدن</TotalBodySize>
   <!-- EN: Automatically select travel supplies -->
@@ -883,13 +888,15 @@
   <!-- EN: Split caravan -->
   <SplitCaravan>تقسیم کاروان</SplitCaravan>
   <!-- EN: You must leave at least one non-downed colonist. -->
-  <SourceCaravanMustHaveAtLeastOneColonist>شما باید حداقل یک مهاجر غیر زخمی را ترک کنید.</SourceCaravanMustHaveAtLeastOneColonist>
+  <SourceCaravanMustHaveAtLeastOneColonist>باید حداقل یک استعمارگر سرپا باقی بگذارید.</SourceCaravanMustHaveAtLeastOneColonist>
   <!-- EN: How many of this item the caravan has ready to give to the new caravan. -->
   <SplitCaravanThingCountTip>تعداد این آیتم که کاروان برای دادن به کاروان جدید آماده دارد.</SplitCaravanThingCountTip>
   
   <!-- Caravan misc -->
   <!-- EN: Are you sure you want to attack {0}?\n\nThis will make {1} hostile to you, and they will eventually start raiding your colony! -->
-  <ConfirmAttackFriendlyFaction>آیا مطمئن هستید که می‌خواهید به {0} حمله کنید؟\n\nاین باعث می‌شود {1} با شما دشمن شوند و در نهایت شروع به حمله به کلونی شما خواهند کرد!</ConfirmAttackFriendlyFaction>
+  <ConfirmAttackFriendlyFaction>آیا مطمئن هستید که می‌خواهید به {0} حمله کنید؟
+
+این کار باعث می‌شود {1} با شما دشمن شوند و در نهایت به مستعمره شما حمله کنند!</ConfirmAttackFriendlyFaction>
   
   <!-- Load transporters -->
   <!-- EN: Load {0} -->
@@ -915,7 +922,7 @@
   <!-- EN: There is no path between the shuttle and {0}x {1}. -->
   <TransporterSingleItemIsUnreachableMulti>هیچ مسیری بین شاتل و {0}x {1} وجود ندارد.</TransporterSingleItemIsUnreachableMulti>
   <!-- EN: Only {0} colonists maximum allowed. -->
-  <TransporterSingleTooManyColonists>حداکثر فقط {0} مهاجر مجاز است.</TransporterSingleTooManyColonists>
+  <TransporterSingleTooManyColonists>حداکثر فقط {0} استعمارگر مجاز است.</TransporterSingleTooManyColonists>
   
   <!-- Comms -->
   <!-- EN: Social skill: {0} -->
@@ -959,7 +966,7 @@
   <!-- EN: Rename this policy. -->
   <RenamePolicyTip>این سیاست را تغییر نام دهید.</RenamePolicyTip>
   <!-- EN: Make this policy the default policy given to new colonists. -->
-  <DefaultPolicyTip>این سیاست را به عنوان سیاست پیش‌فرض برای مهاجران جدید تنظیم کنید.</DefaultPolicyTip>
+  <DefaultPolicyTip>این سیاست را به عنوان سیاست پیش‌فرض برای استعمارگران جدید تنظیم کنید.</DefaultPolicyTip>
   <!-- EN: Are you sure you want to delete the policy: {0}? -->
   <DeletePolicyConfirm>آیا مطمئن هستید که می‌خواهید سیاست: {0} را حذف کنید؟</DeletePolicyConfirm>
   <!-- EN: Delete -->
@@ -971,7 +978,7 @@
   <!-- EN: Apparel policies -->
   <ApparelPolicyTitle>سیاست‌های لباس</ApparelPolicyTitle>
   <!-- EN: Create and manage templates for controlling what apparel items colony members can wear. -->
-  <ApparelPolicyTip>قالب‌هایی برای کنترل اینکه اعضای کلونی چه اقلام لباسی می‌توانند بپوشند ایجاد و مدیریت کنید.</ApparelPolicyTip>
+  <ApparelPolicyTip>قالب‌هایی برای کنترل اینکه اعضای مستعمره چه لباس‌هایی می‌توانند بپوشند ایجاد و مدیریت کنید.</ApparelPolicyTip>
   <!-- EN: Apparel policy -->
   <ApparelPolicy>سیاست لباس</ApparelPolicy>
   <!-- EN: Apparel policy is in use by {0}. -->
@@ -981,7 +988,7 @@
   <!-- EN: Drug policies -->
   <DrugPolicyTitle>سیاست‌های دارو</DrugPolicyTitle>
   <!-- EN: Create and manage templates for controlling which drugs your colonists are allowed to consume. -->
-  <DrugPolicyTip>قالب‌هایی برای کنترل اینکه مهاجران شما مجاز به مصرف چه داروهایی هستند ایجاد و مدیریت کنید.</DrugPolicyTip>
+  <DrugPolicyTip>قالب‌هایی برای کنترل اینکه استعمارگران شما مجاز به مصرف چه داروهایی هستند ایجاد و مدیریت کنید.</DrugPolicyTip>
   <!-- EN: Drug policy -->
   <DrugPolicy>سیاست دارو</DrugPolicy>
   <!-- EN: Drugs policy is in use by {0}. -->
@@ -1015,11 +1022,11 @@
   <!-- EN: The name of a drug. -->
   <DrugNameColumnDesc>نام یک دارو.</DrugNameColumnDesc>
   <!-- EN: How often the colonists should try to take this drug. -->
-  <FrequencyColumnDesc>هر چند وقت یک بار مهاجران باید سعی کنند این دارو را مصرف کنند.</FrequencyColumnDesc>
+  <FrequencyColumnDesc>هر چند وقت یک‌بار استعمارگران باید این دارو را مصرف کنند.</FrequencyColumnDesc>
   <!-- EN: The colonists will take this drug only if their mood level is below this threshold. -->
-  <MoodThresholdColumnDesc>مهاجران این دارو را فقط در صورتی مصرف خواهند کرد که سطح حالت روحی آنها پایین‌تر از این آستانه باشد.</MoodThresholdColumnDesc>
+  <MoodThresholdColumnDesc>استعمارگران این دارو را فقط در صورتی مصرف خواهند کرد که سطح روحیه آن‌ها پایین‌تر از این آستانه باشد.</MoodThresholdColumnDesc>
   <!-- EN: The colonists will take this drug only if their recreation level is below this threshold. -->
-  <JoyThresholdColumnDesc>مهاجران این دارو را فقط در صورتی مصرف خواهند کرد که سطح تفریح آنها پایین‌تر از این آستانه باشد.</JoyThresholdColumnDesc>
+  <JoyThresholdColumnDesc>استعمارگران این دارو را فقط در صورتی مصرف خواهند کرد که سطح تفریح آن‌ها پایین‌تر از این آستانه باشد.</JoyThresholdColumnDesc>
   <!-- EN: An amount of the drug to pick up extra when gathering it for consumption, in order to avoid having to visit the drug stockpile every time. -->
   <TakeToInventoryColumnDesc>مقداری از دارو را برای برداشتن اضافی هنگام جمع‌آوری برای مصرف، به منظور جلوگیری از نیاز به مراجعه به انبار دارو هر بار.</TakeToInventoryColumnDesc>
   <!-- EN: For addictions\n\nUse this drug to feed already-established addiction needs.\n\nEven if disabled, some characters with specific traits, or on mental breaks, may use the drug anyway. -->
@@ -1033,7 +1040,7 @@
   <!-- EN: Food policies -->
   <FoodPolicyTitle>سیاست‌های غذا</FoodPolicyTitle>
   <!-- EN: Create and manage templates for controlling what food items colony members can eat. -->
-  <FoodPolicyTip>قالب‌هایی برای کنترل اینکه اعضای کلونی چه اقلام غذایی می‌توانند بخورند ایجاد و مدیریت کنید.</FoodPolicyTip>
+  <FoodPolicyTip>قالب‌هایی برای کنترل اینکه اعضای مستعمره چه اقلام غذایی می‌توانند بخورند ایجاد و مدیریت کنید.</FoodPolicyTip>
   <!-- EN: Food policy -->
   <FoodPolicy>سیاست غذا</FoodPolicy>
   <!-- EN: Allow food -->
@@ -1055,7 +1062,7 @@
   <!-- EN: Reading policies -->
   <ReadingPolicyTitle>سیاست‌های خواندن</ReadingPolicyTitle>
   <!-- EN: Create and manage templates for controlling which books colony members are allowed to read. -->
-  <ReadingPolicyTip>قالب‌هایی برای کنترل اینکه اعضای کلونی مجاز به خواندن چه کتاب‌هایی هستند ایجاد و مدیریت کنید.</ReadingPolicyTip>
+  <ReadingPolicyTip>قالب‌هایی برای کنترل اینکه اعضای مستعمره مجاز به خواندن چه کتاب‌هایی هستند ایجاد و مدیریت کنید.</ReadingPolicyTip>
   <!-- EN: Reading policy -->
   <ReadingPolicy>سیاست خواندن</ReadingPolicy>
   <!-- EN: Reading policy is in use. -->
@@ -1078,50 +1085,52 @@
   <!-- EN: Default medicine settings -->
   <DefaultMedicineSettings>تنظیمات پیش‌فرض دارو</DefaultMedicineSettings>
   <!-- EN: These medical settings are assigned to creatures when they first join a given group. You can manually assign a setting to an individual in their health tab.\n\nNote: If the creature joins a new group, they will always take the settings of that group, even if you previously assigned them a setting. -->
-  <DefaultMedicineSettingsDesc>این تنظیمات پزشکی به موجودات هنگام پیوستن به یک گروه مشخص اختصاص داده می‌شود. می‌توانید به صورت دستی یک تنظیم را در تب سلامتی آنها به یک فرد اختصاص دهید.\n\nتوجه: اگر موجود به گروه جدیدی بپیوندد، همیشه تنظیمات آن گروه را خواهد گرفت، حتی اگر قبلاً به آنها تنظیمی اختصاص داده باشید.</DefaultMedicineSettingsDesc>
+  <DefaultMedicineSettingsDesc>این تنظیمات پزشکی هنگام پیوستن موجودات به یک گروه مشخص اعمال می‌شود. می‌توانید به صورت دستی در برگه سلامتی هر فرد تنظیماتش را تغییر دهید.
+
+توجه: اگر موجودی به گروه جدیدی بپیوندد، همیشه تنظیمات آن گروه را می‌گیرد، حتی اگر قبلاً تنظیمی به او اختصاص داده باشید.</DefaultMedicineSettingsDesc>
   
   <!-- EN: Defaults -->
   <MedGroupDefaults>پیش‌فرض‌ها</MedGroupDefaults>
   
   <!-- EN: Colonists -->
-  <MedGroupColonists>مهاجران</MedGroupColonists>
+  <MedGroupColonists>استعمارگران</MedGroupColonists>
   <!-- EN: Free members of your colony -->
-  <MedGroupColonistsDesc>اعضای آزاد کلونی شما</MedGroupColonistsDesc>
+  <MedGroupColonistsDesc>اعضای آزاد مستعمره شما</MedGroupColonistsDesc>
   
   <!-- EN: Prisoners -->
   <MedGroupPrisoners>زندانیان</MedGroupPrisoners>
   <!-- EN: Prisoners in your colony, regardless of faction. -->
-  <MedGroupPrisonersDesc>زندانیان در کلونی شما، صرف نظر از جناح.</MedGroupPrisonersDesc>
+  <MedGroupPrisonersDesc>زندانیان مستعمره شما، صرف نظر از گروه.</MedGroupPrisonersDesc>
 
   <!-- EN: Tamed animals -->
   <MedGroupTamedAnimals>حیوانات اهلی شده</MedGroupTamedAnimals>
   <!-- EN: Animals which have been tamed by your colony. -->
-  <MedGroupTamedAnimalsDesc>حیواناتی که توسط کلونی شما اهلی شده‌اند.</MedGroupTamedAnimalsDesc>
+  <MedGroupTamedAnimalsDesc>حیواناتی که توسط مستعمره شما رام شده‌اند.</MedGroupTamedAnimalsDesc>
 
   <!-- EN: Friendly faction members -->
-  <MedGroupFriendlyFaction>اعضای جناح دوستانه</MedGroupFriendlyFaction>
+  <MedGroupFriendlyFaction>اعضای گروه دوست</MedGroupFriendlyFaction>
   <!-- EN: Humans or animals who are part of a faction which is friendly with your faction (goodwill above 75). -->
-  <MedGroupFriendlyFactionDesc>انسان‌ها یا حیواناتی که بخشی از جناحی هستند که با جناح شما دوستانه است (حسن نیت بالای 75).</MedGroupFriendlyFactionDesc>
+  <MedGroupFriendlyFactionDesc>انسان‌ها یا حیواناتی که بخشی از گروهی هستند که با گروه شما دوست است (حسن نیت بالای ۷۵).</MedGroupFriendlyFactionDesc>
   
   <!-- EN: Neutral faction members -->
-  <MedGroupNeutralFaction>جناح بی‌طرف</MedGroupNeutralFaction>
+  <MedGroupNeutralFaction>اعضای گروه بی‌طرف</MedGroupNeutralFaction>
   <!-- EN: Humans or animals who are part of a faction which is neutral with your faction (between -75 and 75 goodwill). -->
-  <MedGroupNeutralFactionDesc>انسان‌ها یا حیواناتی که بخشی از جناحی هستند که با جناح شما بی‌طرف است (بین -75 و 75 حسن نیت).</MedGroupNeutralFactionDesc>
+  <MedGroupNeutralFactionDesc>انسان‌ها یا حیواناتی که بخشی از گروهی هستند که با گروه شما بی‌طرف است (حسن نیت بین -۷۵ تا ۷۵).</MedGroupNeutralFactionDesc>
 
   <!-- EN: Hostile faction members -->
-  <MedGroupHostileFaction>جناح متخاصم</MedGroupHostileFaction>
+  <MedGroupHostileFaction>اعضای گروه متخاصم</MedGroupHostileFaction>
   <!-- EN: Humans or animals who are part of a faction which is hostile with your faction (goodwill below -75). -->
-  <MedGroupHostileFactionDesc>انسان‌ها یا حیواناتی که بخشی از جناحی هستند که با جناح شما متخاصم است (حسن نیت زیر -75).</MedGroupHostileFactionDesc>
+  <MedGroupHostileFactionDesc>انسان‌ها یا حیواناتی که بخشی از گروهی هستند که با گروه شما متخاصم است (حسن نیت زیر -۷۵).</MedGroupHostileFactionDesc>
 
   <!-- EN: Other humans -->
   <MedGroupNoFaction>سایر انسان‌ها</MedGroupNoFaction>
   <!-- EN: Humans who are not members of any faction. -->
-  <MedGroupNoFactionDesc>انسان‌هایی که عضو هیچ جناحی نیستند.</MedGroupNoFactionDesc>
+  <MedGroupNoFactionDesc>انسان‌هایی که عضو هیچ گروهی نیستند.</MedGroupNoFactionDesc>
   
   <!-- EN: Wildlife -->
   <MedGroupWildlife>حیات وحش</MedGroupWildlife>
   <!-- EN: Animals and other creatures which are not members of any faction. -->
-  <MedGroupWildlifeDesc>حیوانات و سایر موجوداتی که عضو هیچ جناحی نیستند.</MedGroupWildlifeDesc>
+  <MedGroupWildlifeDesc>حیوانات و سایر موجوداتی که عضو هیچ گروهی نیستند.</MedGroupWildlifeDesc>
 
   <!-- Growing -->
   <!-- EN: {0} requires {1} skill in Growing to sow.\n\nNone of your non-downed growers have this skill, so this plant will not be sown. -->
@@ -1235,9 +1244,9 @@
   <!-- EN: {0_labelShort} can't get an inspiration right now. -->
   <AbilityCantGetInspiredNow>{0_labelShort} در حال حاضر نمی‌تواند الهام بگیرد.</AbilityCantGetInspiredNow>
   <!-- EN: {0_labelShort} must be of a different ideoligion than {1_labelShort}. -->
-  <AbilityMustBeNotSameIdeo>{0_labelShort} باید از ایدئولوژی متفاوتی نسبت به {1_labelShort} باشد.</AbilityMustBeNotSameIdeo>
+  <AbilityMustBeNotSameIdeo>{0_labelShort} باید آیینی متفاوت از {1_labelShort} داشته باشد.</AbilityMustBeNotSameIdeo>
   <!-- EN: {0_labelShort} must be of same ideoligion as {1_labelShort}. -->
-  <AbilityMustBeSameIdeo>{0_labelShort} باید از همان ایدئولوژی {1_labelShort} باشد.</AbilityMustBeSameIdeo>
+  <AbilityMustBeSameIdeo>{0_labelShort} باید آیینی یکسان با {1_labelShort} داشته باشد.</AbilityMustBeSameIdeo>
   <!-- EN: {0_labelShort} must be sick or injured. -->
   <AbilityMustBeSickOrInjured>{0_labelShort} باید بیمار یا مجروح باشد.</AbilityMustBeSickOrInjured>
   <!-- EN: {0} can only counsel {1}s. -->
@@ -1290,7 +1299,7 @@
   <!-- EN: Other -->
   <AutoSlaugtherHeaderColOther>دیگر</AutoSlaugtherHeaderColOther> <!-- this is the count of the "cannot-auto-slaughter" animals -->
   <!-- EN: Colonists first slaughter non-pregnant animals in order from oldest to youngest, then pregnant animals from most recent to least recent pregnancy. -->
-  <AutoSlaugtherTip>مهاجران ابتدا حیوانات غیر باردار را به ترتیب از پیرترین به جوان‌ترین ذبح می‌کنند، سپس حیوانات باردار را از جدیدترین بارداری به کمترین بارداری.</AutoSlaugtherTip>
+  <AutoSlaugtherTip>استعمارگران ابتدا حیوانات غیرباردار را به ترتیب از پیرترین به جوان‌ترین ذبح می‌کنند، سپس حیوانات باردار را از تازه‌ترین بارداری به قدیمی‌ترین.</AutoSlaugtherTip>
   <!-- EN: Male adult -->
   <AnimalMaleAdult>نر بالغ</AnimalMaleAdult>
   <!-- EN: Male young -->
@@ -1309,31 +1318,41 @@
   <!-- EN: The animal to be automatically slaughtered. -->
   <AutoSlaugtherHeaderTooltipLabel>حیوانی که به طور خودکار ذبح خواهد شد.</AutoSlaugtherHeaderTooltipLabel>
   <!-- EN: The current number of animals in the colony, both male and female. -->
-  <AutoSlaugtherHeaderTooltipCurrentTotal>تعداد فعلی حیوانات در کلونی، هم نر و هم ماده.</AutoSlaugtherHeaderTooltipCurrentTotal>
+  <AutoSlaugtherHeaderTooltipCurrentTotal>تعداد فعلی حیوانات در مستعمره، هم نر و هم ماده.</AutoSlaugtherHeaderTooltipCurrentTotal>
   <!-- EN: The maximum number of animals in the colony, both male and female.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaugtherHeaderTooltipMaxTotal>حداکثر تعداد حیوانات در کلونی، هم نر و هم ماده.\n\nکارگران به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxTotal>
+  <AutoSlaugtherHeaderTooltipMaxTotal>حداکثر تعداد حیوانات در مستعمره، هم نر و هم ماده.
+
+رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxTotal>
   <!-- EN: The current number of males of breeding age in the colony. -->
-  <AutoSlaugtherHeaderTooltipCurrentMales>تعداد فعلی نرهای در سن تولید مثل در کلونی.</AutoSlaugtherHeaderTooltipCurrentMales>
+  <AutoSlaugtherHeaderTooltipCurrentMales>تعداد فعلی نرهای در سن تولید مثل در مستعمره.</AutoSlaugtherHeaderTooltipCurrentMales>
   <!-- EN: The current number of baby and juvenile males in the colony. -->
-  <AutoSlaughterHeaderTooltipCurrentMalesYoung>تعداد فعلی نرهای نوزاد و جوان در کلونی.</AutoSlaughterHeaderTooltipCurrentMalesYoung>
+  <AutoSlaughterHeaderTooltipCurrentMalesYoung>تعداد فعلی نرهای نوزاد و جوان در مستعمره.</AutoSlaughterHeaderTooltipCurrentMalesYoung>
   <!-- EN: The maximum number of males of breeding age in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaugtherHeaderTooltipMaxMales>حداکثر تعداد نرهای در سن تولید مثل در کلونی.\n\nکارگران به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxMales>
+  <AutoSlaugtherHeaderTooltipMaxMales>حداکثر تعداد نرهای در سن تولید مثل در مستعمره.
+
+رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxMales>
   <!-- EN: The maximum number of baby and juvenile males in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaughterHeaderTooltipMaxMalesYoung>حداکثر تعداد نرهای نوزاد و جوان در کلونی.\n\nکارگران به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxMalesYoung>
+  <AutoSlaughterHeaderTooltipMaxMalesYoung>حداکثر تعداد نرهای نوزاد و جوان در مستعمره.
+
+رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxMalesYoung>
   <!-- EN: The current number of females of breeding age in the colony. -->
-  <AutoSlaugtherHeaderTooltipCurrentFemales>تعداد فعلی ماده‌های در سن تولید مثل در کلونی.</AutoSlaugtherHeaderTooltipCurrentFemales>
+  <AutoSlaugtherHeaderTooltipCurrentFemales>تعداد فعلی ماده‌های در سن تولید مثل در مستعمره.</AutoSlaugtherHeaderTooltipCurrentFemales>
   <!-- EN: The current number of baby and juvenile females in the colony. -->
-  <AutoSlaugtherHeaderTooltipCurrentFemalesYoung>تعداد فعلی ماده‌های نوزاد و جوان در کلونی.</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
+  <AutoSlaugtherHeaderTooltipCurrentFemalesYoung>تعداد فعلی ماده‌های نوزاد و جوان در مستعمره.</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
   <!-- EN: The maximum number of females in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaugtherHeaderTooltipMaxFemales>حداکثر تعداد ماده‌ها در کلونی.\n\nکارگران به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxFemales>
+  <AutoSlaugtherHeaderTooltipMaxFemales>حداکثر تعداد ماده‌ها در مستعمره.
+
+رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxFemales>
   <!-- EN: The maximum number of baby and juvenile females in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaughterHeaderTooltipMaxFemalesYoung>حداکثر تعداد ماده‌های نوزاد و جوان در کلونی.\n\nکارگران به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
+  <AutoSlaughterHeaderTooltipMaxFemalesYoung>حداکثر تعداد ماده‌های نوزاد و جوان در مستعمره.
+
+رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
   <!-- EN: The current number of pregnant animals in the colony. -->
-  <AutoSlaughterHeaderTooltipCurrentPregnant>تعداد فعلی حیوانات باردار در کلونی.</AutoSlaughterHeaderTooltipCurrentPregnant>
+  <AutoSlaughterHeaderTooltipCurrentPregnant>تعداد فعلی حیوانات باردار در مستعمره.</AutoSlaughterHeaderTooltipCurrentPregnant>
   <!-- EN: Allow pregnant animals to be slaughtered along with other females of the same species. -->
   <AutoSlaughterHeaderTooltipAllowSlaughterPregnant>اجازه ذبح حیوانات باردار همراه با سایر ماده‌های همان گونه.</AutoSlaughterHeaderTooltipAllowSlaughterPregnant>
   <!-- EN: The current number of bonded animals in the colony. -->
-  <AutoSlaughterHeaderTooltipCurrentBonded>تعداد فعلی حیوانات پیوند خورده در کلونی.</AutoSlaughterHeaderTooltipCurrentBonded>
+  <AutoSlaughterHeaderTooltipCurrentBonded>تعداد فعلی حیوانات پیوندخورده در مستعمره.</AutoSlaughterHeaderTooltipCurrentBonded>
   <!-- EN: Allow bonded animals to be slaughtered. -->
   <AutoSlaughterHeaderTooltipAllowSlaughterBonded>اجازه ذبح حیوانات پیوند خورده.</AutoSlaughterHeaderTooltipAllowSlaughterBonded>
 
@@ -1443,7 +1462,7 @@
   <!-- UNUSED -->
   <MapTemperatureDangerWarning>هشدار: شما در محیطی یخ‌زده فرود خواهید آمد. بقا ممکن است سخت یا تقریباً غیرممکن باشد. اگر قصد رویارویی با چالش شدید را ندارید، مکان یا فصل دیگری را انتخاب کنید.</MapTemperatureDangerWarning>
   <ConfirmSendNotCompletelyLoadedPods>گروه کپسول‌ها به طور کامل بارگیری نشده است. {1_labelShort} جا مانده است. در هر صورت پرتاب شود؟</ConfirmSendNotCompletelyLoadedPods>
-  <AutoSlaughterHeaderTooltipCurrentFemalesYoung>تعداد فعلی ماده‌های نوزاد و جوان در کلونی.</AutoSlaughterHeaderTooltipCurrentFemalesYoung>
+  <AutoSlaughterHeaderTooltipCurrentFemalesYoung>تعداد فعلی ماده‌های نوزاد و جوان در مستعمره.</AutoSlaughterHeaderTooltipCurrentFemalesYoung>
   <Outfit>لباس</Outfit>
   <SelectOutfit>انتخاب لباس...</SelectOutfit>
   <NewOutfit>لباس جدید</NewOutfit>
@@ -1461,9 +1480,9 @@
   <NewFoodRestriction>محدودیت غذای جدید</NewFoodRestriction>
   <DeleteFoodRestriction>حذف محدودیت غذا</DeleteFoodRestriction>
   <NoFoodRestrictionSelected>هیچ محدودیت غذایی انتخاب نشده است</NoFoodRestrictionSelected>
-  <MedGroupColonist>مهاجر</MedGroupColonist>
-  <MedGroupImprisonedColonist>مهاجر زندانی</MedGroupImprisonedColonist>
-  <MedGroupColonyAnimal>حیوان کلونی</MedGroupColonyAnimal>
+  <MedGroupColonist>استعمارگر</MedGroupColonist>
+  <MedGroupImprisonedColonist>استعمارگر زندانی</MedGroupImprisonedColonist>
+  <MedGroupColonyAnimal>حیوان مستعمره</MedGroupColonyAnimal>
   <MedGroupNeutralAnimal>حیوان بی‌طرف</MedGroupNeutralAnimal>
 
 </LanguageData>

@@ -13,13 +13,13 @@
   <!-- EN: Slave -->
   <TabSlave>برده</TabSlave>
   <!-- EN: The faction goodwill you will gain if you release a slave. This is affected by the slaves's physical and mental health. -->
-  <SlaveReleaseRelationGainsDesc>حسن نیت جناحی که در صورت آزاد کردن برده به دست خواهید آورد. این تحت تأثیر سلامت جسمی و روانی برده است.</SlaveReleaseRelationGainsDesc>
+  <SlaveReleaseRelationGainsDesc>حسن نیت گروه که در صورت آزاد کردن برده به دست خواهید آورد. این تحت تأثیر سلامت جسمی و روانی برده است.</SlaveReleaseRelationGainsDesc>
   <!-- EN: Relations gain on release -->
   <SlaveReleasePotentialRelationGains>کسب رابطه در زمان آزادی</SlaveReleasePotentialRelationGains>
   <!-- EN: Slave rebellion interval -->
   <SlaveRebellionMTBDays>فاصله شورش بردگان</SlaveRebellionMTBDays>
   <!-- EN: The average number of days between slave rebellion attempts. Only time awake is counted. This is affected by suppression, mood, health, proximity to weapons, the number of slaves on the map, and the presence of colonists on the map. -->
-  <SlaveRebellionMTBDaysDescription>میانگین تعداد روزها بین تلاش‌های شورش بردگان. فقط زمان بیداری محاسبه می‌شود. این تحت تأثیر سرکوب، خلق و خو، سلامتی، نزدیکی به سلاح‌ها، تعداد بردگان روی نقشه و حضور مستعمره‌نشینان روی نقشه است.</SlaveRebellionMTBDaysDescription>
+  <SlaveRebellionMTBDaysDescription>میانگین تعداد روزها بین تلاش‌های شورش بردگان. فقط زمان بیداری محاسبه می‌شود. این تحت تأثیر سرکوب، روحیه، سلامتی، نزدیکی به سلاح‌ها، تعداد بردگان روی نقشه و حضور استعمارگران روی نقشه است.</SlaveRebellionMTBDaysDescription>
 
   <!-- Slave tab -->
   <!-- EN: Suppression -->
@@ -50,7 +50,7 @@
   <!-- EN: Suppression -->
   <SuppressionFactor>ضریب سرکوب</SuppressionFactor>
   <!-- EN: Mood -->
-  <SuppressionMoodFactor>ضریب خلق و خو</SuppressionMoodFactor>
+  <SuppressionMoodFactor>روحیه</SuppressionMoodFactor>
   <!-- EN: Slave count -->
   <SuppressionSlaveCountFactor>ضریب تعداد برده</SuppressionSlaveCountFactor>
   <!-- EN: Escape route -->
@@ -71,19 +71,19 @@
   <!-- EN: {0} base will -->
   <WillFromPawnKind>اراده پایه {0}</WillFromPawnKind>
   <!-- EN: Target ideoligion -->
-  <IdeoConversionTarget>ایدئولوژی هدف</IdeoConversionTarget>
+  <IdeoConversionTarget>آیین هدف</IdeoConversionTarget>
   <!-- EN: The ideoligion your wardens will attempt to convert this prisoner to. -->
-  <IdeoConversionTargetDesc>ایدئولوژی که نگهبانان شما سعی خواهند کرد این زندانی را به آن تبدیل کنند.</IdeoConversionTargetDesc>
+  <IdeoConversionTargetDesc>آیینی که نگهبانان شما سعی خواهند کرد این زندانی را به آن تبدیل کنند. در صورت موفقیت، زندانی مذهبی می‌شود.</IdeoConversionTargetDesc>
 
   <!-- Social -->
   <!-- EN: Change per day due to mood -->
-  <CertaintyChangePerDay>تغییر در روز به دلیل خلق و خو</CertaintyChangePerDay>
+  <CertaintyChangePerDay>تغییر در روز به دلیل روحیه</CertaintyChangePerDay>
   <!-- EN: Change rate based on mood -->
-  <MoodChangeRate>نرخ تغییر بر اساس خلق و خو</MoodChangeRate>
+  <MoodChangeRate>نرخ تغییر بر اساس روحیه</MoodChangeRate>
   <!-- EN: {PAWN_nameDef}'s certainty in {IDEO_name} -->
   <CertaintyInIdeo>اطمینان {PAWN_nameDef} به {IDEO_name}</CertaintyInIdeo>
   <!-- EN: A special status this person holds in their ideoligion. If you change or take away this role, they will become unhappy. -->
-  <RoleDesc>وضعیت ویژه‌ای که این فرد در ایدئولوژی خود دارد. اگر این نقش را تغییر دهید یا از او بگیرید، ناراضی خواهد شد.</RoleDesc>
+  <RoleDesc>نقشی ویژه که این فرد در آیین خود دارد. اگر این نقش را تغییر دهید یا از او بگیرید، روحیه او پایین می‌آید.</RoleDesc>
   <!-- EN: Changing roles requires a role change ritual. Select any ritual spot or altar and press 'Begin role change'. -->
   <RoleAssignmentTip>تغییر نقش‌ها نیاز به مراسم تغییر نقش دارد. هر نقطه مراسم یا محرابی را انتخاب کرده و 'شروع تغییر نقش' را فشار دهید.</RoleAssignmentTip>
   <!-- EN: Conversion attempts will be weaker because of trait/meme agreement -->

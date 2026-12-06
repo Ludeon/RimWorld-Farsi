@@ -40,12 +40,12 @@
   <!-- EN: neural heat limit offset -->
   <PsychicEntropyMaxOffset.label>جبران حد حرارت عصبی</PsychicEntropyMaxOffset.label>
   <!-- EN: An offset applied to the user's neural heat limit. -->
-  <PsychicEntropyMaxOffset.description>یک افست برای محدودیت حرارت عصبی کاربر اعمال می‌شود.</PsychicEntropyMaxOffset.description>
+  <PsychicEntropyMaxOffset.description>یک تأثیر یا ضریب برای محدودیت حرارت عصبی کاربر اعمال می‌شود.</PsychicEntropyMaxOffset.description>
   
   <!-- EN: neural heat recovery rate offset -->
   <PsychicEntropyRecoveryRateOffset.label>نرخ بازیابی حرارت عصبی جبران می‌شود</PsychicEntropyRecoveryRateOffset.label>
   <!-- EN: An offset applied to the user's neural heat recovery rate. -->
-  <PsychicEntropyRecoveryRateOffset.description>یک افست برای نرخ بازیابی حرارت عصبی کاربر اعمال می‌شود.</PsychicEntropyRecoveryRateOffset.description>
+  <PsychicEntropyRecoveryRateOffset.description>یک تأثیر یا ضریب برای نرخ بازیابی حرارت عصبی کاربر اعمال می‌شود.</PsychicEntropyRecoveryRateOffset.description>
   <!-- EN: {0}/s -->
   <PsychicEntropyRecoveryRateOffset.formatString>{0}/s</PsychicEntropyRecoveryRateOffset.formatString>
   
@@ -57,6 +57,6 @@
   <!-- EN: psychic sensitivity offset -->
   <PsychicSensitivityOffset.label>جبران حساسیت روانی</PsychicSensitivityOffset.label>
   <!-- EN: An offset applied to the user's psychic sensitivity. -->
-  <PsychicSensitivityOffset.description>یک افست برای حساسیت روانی کاربر اعمال می‌شود.</PsychicSensitivityOffset.description>
+  <PsychicSensitivityOffset.description>یک تأثیر یا ضریب که به حساسیت روانی کاربر اعمال می‌شود.</PsychicSensitivityOffset.description>
   
 </LanguageData>

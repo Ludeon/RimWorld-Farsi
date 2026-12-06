@@ -43,12 +43,12 @@
     <li>buildReason->برای ارج نهادن به [asker_possessive] [PersonFamily]</li>
     <li>buildReason->برای ارج نهادن به کار [PersonJob]s</li>
     <li>buildReason->برای پخش تصاویر [asker_possessive] [glory] در سراسر زمین</li>
-    <li>شکوه->شکوه</li>
-    <li>شکوه->افتخار رزمی</li>
-    <li>شکوه->پیروزی‌ها</li>
-    <li>شکوه->تخت</li>
+    <li>glory->شکوه</li>
+    <li>glory->افتخار رزمی</li>
+    <li>glory->پیروزی‌ها</li>
+    <li>glory->تخت</li>
     <li>glory->کشتی بزرگ</li>
-    <li>شکوه->ثروت</li>
+    <li>glory->ثروت</li>
     <li>glory->خانواده</li>
     <li>failLetterEndingCommon(askerIsNull==true,priority=1)->شما در ماموریت "[resolvedQuestName]" شکست خورده اید.</li>
     <li>failLetterEndingCommon->شما در ماموریت "[resolvedQuestName]" شکست خوردید.\n\nروابط شما با [asker_faction_name] تا [goodwillPenalty] کاهش یافته است.</li>
@@ -104,10 +104,10 @@
     <li>constAdj->درخشنده</li>
     <li>constAdj->درخشش</li>
     <li>constAdj->شگفت انگیز</li>
-    <li>ساختمان(p=3)->ساخت</li>
-    <li>ساختار(p=2)->ساختار</li>
-    <li>ساختمان(p=2)->ساختمان</li>
-    <li>ساختمان-> بنای یادبود</li>
+    <li>construction(p=3)->ساخت</li>
+    <li>construction(p=2)->ساختار</li>
+    <li>construction(p=2)->ساختمان</li>
+    <li>construction->بنای یادبود</li>
     <li>construction->عمارت</li>
     <li>construction->طرح‌نامه</li>
     <li>construction->مونتاژ</li>

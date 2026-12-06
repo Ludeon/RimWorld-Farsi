@@ -25,7 +25,7 @@
   <!-- EN: {0} days left, costs {1} {FACTION_royalFavorLabel} -->
   <CommandCallRoyalAidFavorOption>{0} روز باقی مانده، هزینه {1} {FACTION_royalFavorLabel}</CommandCallRoyalAidFavorOption>
   <!-- EN: You are about to call for aid, but there are people from factions whom {0_name} is not hostile to. Any soldiers you call will not attack them: {1} -->
-  <CommandCallRoyalAidWarningNonHostileFactions>شما در شرف فراخوانی کمک هستید، اما افرادی از جناح‌هایی وجود دارند که {0_name} با آن‌ها خصمانه نیست. هر سربازی که فراخوانید به آن‌ها حمله نخواهد کرد: {1}</CommandCallRoyalAidWarningNonHostileFactions>
+  <CommandCallRoyalAidWarningNonHostileFactions>شما در شرف فراخوانی کمک هستید، اما افرادی از گروه‌ها وجود دارند که {0_name} با آن‌ها خصمانه نیست. هر سربازی که فراخوانید به آن‌ها حمله نخواهد کرد: {1}</CommandCallRoyalAidWarningNonHostileFactions>
   <!-- EN: Not enough honor. -->
   <CommandCallRoyalAidNotEnoughFavor>افتخار کافی نیست.</CommandCallRoyalAidNotEnoughFavor>
   <!-- EN: {FACTION_name} cannot reach this area. -->
@@ -37,7 +37,7 @@
   <!-- EN: Call laborers -->
   <CommandCallLaborers>فراخوانی کارگران</CommandCallLaborers>
   <!-- EN: Use a special permit to call for a group of laborers from your ally. These workers can only do labor tasks, but you can control them like they were your own colonists. You are required to keep them safe. -->
-  <CommandCallLaborersDesc>از مجوز ویژه برای فراخوانی گروهی از کارگران از متحد خود استفاده کنید. این کارگران فقط می‌توانند کارهای کارگری انجام دهند، اما می‌توانید آن‌ها را مانند مستعمره‌نشینان خود کنترل کنید. شما موظف هستید آن‌ها را ایمن نگه دارید.</CommandCallLaborersDesc>
+  <CommandCallLaborersDesc>از مجوز ویژه برای فراخوانی گروهی از استعمارگران از متحد خود استفاده کنید. این استعمارگران فقط می‌توانند کارهای کارگری انجام دهند، اما می‌توانید آن‌ها را مانند استعمارگران خودتان کنترل کنید. شما موظف هستید آن‌ها را ایمن نگه دارید.</CommandCallLaborersDesc>
   <!-- EN: On cooldown. {0} days left. -->
   <CommandOnCooldown>در زمان بازیابی. {0} روز باقی مانده.</CommandOnCooldown>
   <!-- EN: {0} laborers -->
@@ -47,17 +47,17 @@
   <!-- EN: Neural heat would overflow. Disable the neural heat limiter to cast. -->
   <CommandPsycastWouldExceedEntropy>گرمای عصبی سرریز خواهد شد. محدود کننده گرمای عصبی را برای اجرا غیرفعال کنید.</CommandPsycastWouldExceedEntropy>
   <!-- EN: {PSYCASTNAME} consumes {0} psyfocus but {CASTERNAME} only has {1}. -->
-  <CommandPsycastNotEnoughPsyfocus>{PSYCASTNAME} {0} پسافوکوس مصرف می‌کند اما {CASTERNAME} فقط {1} دارد.</CommandPsycastNotEnoughPsyfocus>
+  <CommandPsycastNotEnoughPsyfocus>{PSYCASTNAME} {0} تمرکز روانی مصرف می‌کند اما {CASTERNAME} فقط {1} دارد.</CommandPsycastNotEnoughPsyfocus>
   <!-- EN: {PSYCASTNAME} needs {0} psyfocus to stop {1}'s mental break but {CASTERNAME} only has {2} psyfocus. -->
-  <CommandPsycastNotEnoughPsyfocusForMentalBreak>{PSYCASTNAME} برای توقف فروپاشی روانی {1} به {0} پسافوکوس نیاز دارد اما {CASTERNAME} فقط {2} پسافوکوس دارد.</CommandPsycastNotEnoughPsyfocusForMentalBreak>
+  <CommandPsycastNotEnoughPsyfocusForMentalBreak>{PSYCASTNAME} برای توقف فروپاشی روانی {1} به {0} تمرکز روانی نیاز دارد اما {CASTERNAME} فقط {2} تمرکز روانی دارد.</CommandPsycastNotEnoughPsyfocusForMentalBreak>
   <!-- EN: level {0} psylink is required. -->
-  <CommandPsycastHigherLevelPsylinkRequired>پسالینک سطح {0} لازم است.</CommandPsycastHigherLevelPsylinkRequired>
+  <CommandPsycastHigherLevelPsylinkRequired>پیوند روانی سطح {0} لازم است.</CommandPsycastHigherLevelPsylinkRequired>
   <!-- EN: Zero psychic sensitivity. -->
   <CommandPsycastZeroPsychicSensitivity>حساسیت روانی صفر.</CommandPsycastZeroPsychicSensitivity>
   <!-- EN: Ability user is unconscious. -->
   <CommandPsycastPawnIsUnconscious>کاربر توانایی بیهوش است.</CommandPsycastPawnIsUnconscious>
   <!-- EN: Need at least {0} psyfocus to cast this. -->
-  <CommandPsycastLowPsyfocus>برای اجرای این، حداقل {0} پسافوکوس لازم است.</CommandPsycastLowPsyfocus>
+  <CommandPsycastLowPsyfocus>برای اجرای این کار، حداقل {0} تمرکز روانی لازم است.</CommandPsycastLowPsyfocus>
   <!-- EN: Psychic insanity immune. -->
   <CommandPsycastInsanityImmune>مصون از جنون روانی.</CommandPsycastInsanityImmune>
   <!-- EN: H -->

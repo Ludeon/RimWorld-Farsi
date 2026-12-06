@@ -11,7 +11,7 @@
   <!-- EN: berserk trance -->
   <BerserkTrance.label>خلسه خشمگین</BerserkTrance.label>
   <!-- EN: The caster fills themself with anger over ideological grievances. This strengthens the body past normal limits, but also means losing control and attacking every enemy nearby in an unstoppable rage. The berserk state will last for 3 hours. -->
-  <BerserkTrance.description>استفاده‌کننده خود را با خشم نسبت به نارضایتی‌های ایدئولوژیک پر می‌کند. این بدن را فراتر از محدودیت‌های عادی تقویت می‌کند، اما به معنای از دست دادن کنترل و حمله به هر دشمن نزدیک در یک خشم مهار ناپذیر است. حالت خشمگین به مدت ۳ ساعت ادامه خواهد داشت.</BerserkTrance.description>
+  <BerserkTrance.description>استفاده‌کننده خود را با خشم نسبت به نارضایتی‌های آیین[ZWNJ]ی پر می‌کند. این بدن را فراتر از محدودیت‌های عادی تقویت می‌کند، اما به معنای از دست دادن کنترل و حمله به هر دشمن نزدیک در یک خشم مهار ناپذیر است. حالت خشمگین به مدت ۳ ساعت ادامه خواهد داشت.</BerserkTrance.description>
   
   <!-- EN: combat command -->
   <CombatCommand.label>فرمان نبرد</CombatCommand.label>
@@ -21,12 +21,12 @@
   <!-- EN: conversion ritual -->
   <ConversionRitual.label>مراسم تغییر کیش</ConversionRitual.label>
   <!-- EN: Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.\n\nTo start this ritual at a specific place, select a ritual spot or matching altar/ideogram. -->
-  <ConversionRitual.description>سعی کنید کسی را متقاعد کنید تا باورهای شما را بپذیرد. اگر خوب پیش برود، آنها مقداری از اطمینان خود در ایدئولوژی‌شان را از دست خواهند داد و ممکن است تغییر کیش دهند. اگر برعکس عمل کند، آنها اطمینان بیشتری به باورهای قدیمی خود پیدا خواهند کرد.\n\nبرای شروع این مراسم در مکان خاص، یک مکان مراسم یا محراب/نماد مناسب را انتخاب کنید.</ConversionRitual.description>
+  <ConversionRitual.description>سعی کنید کسی را متقاعد کنید تا باورهای شما را بپذیرد. اگر خوب پیش برود، آنها مقداری از اطمینان خود در آیین‌شان را از دست خواهند داد و ممکن است تغییر کیش دهند. اگر برعکس عمل کند، آنها اطمینان بیشتری به باورهای قدیمی خود پیدا خواهند کرد.\n\nبرای شروع این مراسم در مکان خاص، یک مکان مراسم یا محراب/نماد مناسب را انتخاب کنید.</ConversionRitual.description>
   
   <!-- EN: convert -->
   <Convert.label>تغییر کیش دادن</Convert.label>
   <!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability. -->
-  <Convert.description>تلاش کنید کسی را به ایدئولوژی سخنران تغییر کیش دهید. این اطمینان هدف را در باورهای خودش کاهش خواهد داد. کاهش اطمینان به توانایی مذاکره سخنران بستگی دارد.</Convert.description>
+  <Convert.description>تلاش کنید کسی را به آیین سخنران تغییر کیش دهید. این اطمینان هدف را در باورهای خودش کاهش خواهد داد. کاهش اطمینان به توانایی مذاکره سخنران بستگی دارد.</Convert.description>
   <!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
   <Convert.comps.CompAbilityEffect_Convert.failMessage>{INITIATOR_labelShort} نتوانست {RECIPIENT_labelShort} را تغییر کیش دهد. {RECIPIENT_labelShort} از این تلاش ناراحت شد، اما اطمینان {RECIPIENT_possessive} از {CERTAINTYBEFORE} به {CERTAINTYAFTER} کاهش یافت.</Convert.comps.CompAbilityEffect_Convert.failMessage>
   <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
@@ -71,7 +71,7 @@
   <!-- EN: preach health -->
   <PreachHealth.label>موعظه سلامتی</PreachHealth.label>
   <!-- EN: Preach moral strength to a sick or wounded person through the concepts of your ideology. This will improve their rate of wound healing and immunity gain. -->
-  <PreachHealth.description>قدرت معنوی را از طریق مفاهیم ایدئولوژی شما به فرد بیمار یا مجروح موعظه کنید. این نرخ بهبود زخم و دریافت ایمنی آنها را بهبود خواهد بخشید.</PreachHealth.description>
+  <PreachHealth.description>قدرت معنوی را از طریق مفاهیم آیین شما به فرد بیمار یا مجروح موعظه کنید. این نرخ بهبود زخم و دریافت ایمنی آنها را بهبود خواهد بخشید.</PreachHealth.description>
   
   <!-- EN: production command -->
   <ProductionCommand.label>فرمان تولید</ProductionCommand.label>

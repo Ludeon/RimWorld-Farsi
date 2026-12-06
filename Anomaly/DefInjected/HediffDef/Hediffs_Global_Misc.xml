@@ -60,7 +60,7 @@
   <!-- EN: crumbling mind -->
   <CrumblingMind.label>ذهن در حال فروپاشی</CrumblingMind.label>
   <!-- EN: This person is experiencing a rapidly decaying mental state. Within a few days, they will be incapable of most work. With sufficient technology, like a healer mech serum, the condition can still be reversed. However, it will soon become permanent. -->
-  <CrumblingMind.description>این شخص وضعیت روانی در حال فروپاشی سریع را تجربه می‌کند. ظرف چند روز، قادر به بیشتر کارها نخواهد بود. با تکنولوژی کافی، مانند سرم درمانگر mech، وضعیت هنوز قابل معکوس شدن است. با اینحال، به زودی دائمی خواهد شد.</CrumblingMind.description>
+  <CrumblingMind.description>این فرد در حال تجربه یک وضعیت روانی در حال وخیم شدن است. در عرض چند روز، او قادر به انجام بیشتر کارها نخواهد بود. با استفاده از فناوری کافی، مانند سرم رباتیک، این وضعیت هنوز قابل معکوس شدن است. با این حال، به زودی دائمی خواهد شد.</CrumblingMind.description>
   <!-- EN: {PAWN_nameDef}'s cognitive condition has become permanent. -->
   <CrumblingMind.comps.HediffComp_ReplaceHediff.message>وضعیت شناختی {PAWN_nameDef} دائمی شده است.</CrumblingMind.comps.HediffComp_ReplaceHediff.message>
   <!-- EN: mild -->
@@ -77,7 +77,9 @@
   <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will soon cause severe mental degradation. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
   <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} نشان‌های اولیه وضعیت جدی را نشان می‌دهد که به زودی کاهش روانی شدید ایجاد خواهد کرد. {SURGEON_nameDef} هنوز نمی‌تواند با دقیق آن را تشخیص دهد، اما {PAWN_nameDef} طی چند روز آینده بسیار بیمار خواهد شد.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
   <!-- EN: {PAWN_nameDef} has begun experiencing pounding headaches and begs for help. {PAWN_pronoun} can't think straight and is losing {PAWN_possessive} cognitive function. {PAWN_nameDef} claims that {PAWN_pronoun} has seen a vision of the future. Within a matter of days, {PAWN_possessive} mind will crumble and {PAWN_pronoun} will become incapable of most tasks.\n\nThe condition is currently reversible with sufficient technology, like a healer mech serum, but will soon become permanent. -->
-  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} شروع به تجربه سردردهای شدید کرده و التماس کمک می‌کند. {PAWN_pronoun} نمی‌تواند صحیح فکر کند و عملکرد شناختی‌اش کاهش می‌یابد. {PAWN_nameDef} ادعا می‌کند که {PAWN_pronoun} تصویری از آینده دیده است. ظرف چند روز، ذهن {PAWN_possessive} فرو می‌پاشد و {PAWN_pronoun} قادر به بیشتر کارها نخواهد بود.\n\nوضعیت در حال حاضر با تکنولوژی کافی مانند سرم درمانگر mech قابل معکوس شدن است، اما به زودی دائمی خواهد شد.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
+  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} دچار سردردهای کوبنده شده است و درخواست کمک می‌کند. {PAWN_pronoun} نمی‌تواند درست فکر کند و عملکرد شناختی‌اش را از دست می‌دهد. {PAWN_nameDef} ادعا می‌کند که رؤیایی از آینده دیده است. ظرف چند روز، ذهنش فرو می‌پاشد و از انجام بیشتر کارها ناتوان خواهد شد.
+
+این وضعیت فعلاً با فناوری کافی مانند سرم شفابخش مکانیکی قابل بازگشت است، اما به‌زودی دائمی خواهد شد.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
   <!-- EN: Crumbling mind: {PAWN_nameDef} -->
   <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>فروپاشی ذهن: {PAWN_nameDef}</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>
   <!-- EN: diagnosed -->
@@ -129,7 +131,9 @@
   <!-- EN: This person is upset that their cube sculptures have been destroyed. Continuing to destroy their sculptures may cause them to become violent. -->
   <CubeRage.description>این شخص نسبت به تخریب مجسمه‌های مکعب‌یش ناراحت است. ادامه تخریب مجسمه‌ها ممکن است او را خشنونت‌آمیز کند.</CubeRage.description>
   <!-- EN: {PAWN_nameDef} can no longer control {PAWN_possessive} anger. Too many of {PAWN_possessive} precious cube sculptures have been destroyed.\n\n{PAWN_nameDef} has flown into a berserk rage! -->
-  <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>{PAWN_nameDef} نمی‌تواند خشمش را کنترل کند. تعداد زیادی از مجسمه‌های گرانبها مکعب‌یش تخریب شده‌اند.\n\n{Cube_nameDef} وارد خشم خشمگینانه شده است!</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>
+  <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>{PAWN_nameDef} دیگر نمی‌تواند خشم خود را کنترل کند. بسیاری از مجسمه‌های مکعبی ارزشمندش نابود شده‌اند.
+
+{PAWN_nameDef} دچار جنون خشمگینانه شده است!</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>
   <!-- EN: Cube rage: {PAWN_nameDef} -->
   <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterLabel>خشم مکعب: {PAWN_nameDef}</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterLabel>
   
@@ -157,12 +161,12 @@
   <!-- EN: death refusal -->
   <DeathRefusal.label>امتناع مرگ</DeathRefusal.label>
   <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
-  <DeathRefusal.description>این شخص با هسته‌ای از ماشین‌های معمارتکی نانومتری تزریق شده است که می‌توانند زندگی را بازسازی کنند. پس از مرگشان، معمارتک‌ها ذهن را حفظ خواهند کرد و، هنگامی که انتخاب کنند، بدن را بازسازی خواهند کرد. گوشت به کندی بازسازی خواهد شد، اندام گم شده را جایگزین می‌کند و زخم‌ها را cure می‌کند. فرآیند کامل نیست و ممکن است scarring یا مشکلات سلامت دیگر ایجاد کند. این فقط برای تعداد خاصی می‌تواند انجام شود.</DeathRefusal.description>
+  <DeathRefusal.description>این شخص با هسته‌ای از ماشین‌های معمارتکی نانومتری تزریق شده است که می‌توانند زندگی را بازسازی کنند. پس از مرگشان، معمارتک‌ها ذهن را حفظ خواهند کرد و، هنگامی که انتخاب کنند، بدن را بازسازی خواهند کرد. گوشت به کندی بازسازی خواهد شد، اندام‌های گم‌شده را جایگزین می‌کند و زخم‌ها را درمان می‌کند. فرآیند کامل نیست و ممکن است جای زخم یا مشکلات سلامت دیگر ایجاد کند. این فقط برای تعداد محدودی قابل انجام است.</DeathRefusal.description>
   
   <!-- EN: death refusal -->
   <DeathRefusalCreepJoiner.label>امتناع مرگ</DeathRefusalCreepJoiner.label>
   <!-- EN: This person is infused with a seed of nanoscale archotech machines that can recreate life. After they die, the archites will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. This can only be done a certain number of times. -->
-  <DeathRefusalCreepJoiner.description>این شخص با هسته‌ای از ماشین‌های معمارتکی نانومتری تزریق شده است که می‌توانند زندگی را بازسازی کنند. پس از مرگشان، معمارتک‌ها ذهن را حفظ خواهند کرد و، هنگامی که انتخاب کنند، بدن را بازسازی خواهند کرد. گوشت به کندی بازسازی خواهد شد، اندام گم شده را جایگزین می‌کند و زخم‌ها را cure می‌کند. فرآیند کامل نیست و ممکن است scarring یا مشکلات سلامت دیگر ایجاد کند. این فقط برای تعداد خاصی می‌تواند انجام شود.</DeathRefusalCreepJoiner.description>
+  <DeathRefusalCreepJoiner.description>این شخص با هسته‌ای از ماشین‌های معمارتکی نانومتری تزریق شده است که می‌توانند زندگی را بازسازی کنند. پس از مرگشان، معمارتک‌ها ذهن را حفظ خواهند کرد و، هنگامی که انتخاب کنند، بدن را بازسازی خواهند کرد. گوشت به کندی بازسازی خواهد شد، اندام‌های گم‌شده را جایگزین می‌کند و زخم‌ها را درمان می‌کند. فرآیند کامل نیست و ممکن است جای زخم یا مشکلات سلامت دیگر ایجاد کند. این فقط برای تعداد محدودی قابل انجام است.</DeathRefusalCreepJoiner.description>
   
   <!-- EN: death refusal sickness -->
   <DeathRefusalSickness.label>عوارض جانبی امتناع مرگ</DeathRefusalSickness.label>
@@ -283,7 +287,7 @@
   <!-- EN: psychic trance -->
   <PsychicTrance.label>خلسه روانی</PsychicTrance.label>
   <!-- EN: This person's mind is linked with an ambient psychic field from a distant archotech. They have been placed in a trance-like state. The unnatural influence sustains them - they have almost no need for food or rest. -->
-  <PsychicTrance.description>ذهن این شخص با میدان روانی ambientes از معمارتک دور لینک شده است. نیروی غیرطبیعی او را حفظ می‌کند - او تقریباً نیاز به غذا یا استراحت ندارد.</PsychicTrance.description>
+  <PsychicTrance.description>ذهن این فرد به یک میدان روانی دوردست از تکنولوژی پیشرفته متصل است. او در یک حالت مانند خواب قرار گرفته است. این تأثیر غیرطبیعی، او را زنده نگه داشته است - او تقریباً نیازی به غذا یا استراحت ندارد.</PsychicTrance.description>
   
   <!-- EN: psychophage -->
   <Psychophage.label>روانخوار</Psychophage.label>
@@ -307,12 +311,12 @@
   <!-- EN: revenant hypnosis -->
   <RevenantHypnosis.label>هیپنوتیزم روانگو</RevenantHypnosis.label>
   <!-- EN: This person has been hypnotized by a revenant and remains linked to it. They ramble about nightmarish creatures while their unblinking eyes stare at invisible horrors.\n\nAfter hypnotizing a victim, the revenant will hibernate somewhere on the same map as its victim.\n\nKilling the revenant will end the hypnosis. A hidden revenant can be revealed by disruptor flares, explosives, EMP, firefoam, or fire. -->
-  <RevenantHypnosis.description>این شخص توسط روانگو هیپنوتیزم شده و به آن متصل باقی مانده است. آنها درباره موجودات جهنمی وراجی می‌کنند در حالی که چشمانشان به وحشته‌های نامرئی خیره شده‌اند.\n\nپس از هیپنوتیزم victime، روانگو در جایی در همان نقشه hibergen می‌کند.\n\nکشتن روانگو هیپنوتیزم را پایان می‌دهد. روانگو پنهان قابل کشف توسط نورافکن‌های مختل‌کننده، مواد انفجاری، EMP، firefoam، یا آتش است.</RevenantHypnosis.description>
+  <RevenantHypnosis.description>این شخص توسط یک موجود غایب (Revenant) زیر تاثیر قرار گرفته و همچنان به آن وابسته است. او در مورد موجودات کابوس‌وار صحبت می‌کند، در حالی که چشمان بی‌حرکتش به وحشت‌های نامرئی خیره شده‌اند. \n\n پس از زیر تاثیر قرار دادن یک قربانی، موجود غایب در جایی از همان نقشه که قربانی در آن است، به خواب می‌رود. \n\n کشتن موجود غایب، تاثیر را متوقف می‌کند. می‌توان با استفاده از فلاش‌های متلاشی‌کننده، مواد منفجره، EMP، فوم آتش یا آتش، موجود غایب پنهان را آشکار کرد.</RevenantHypnosis.description>
   
   <!-- EN: shard holder -->
   <ShardHolder.label>نگهدار خرده</ShardHolder.label>
   <!-- EN: This creature will drop a shard when defeated. This text is visible in dev mode only. -->
-  <ShardHolder.description>این موجود هنگامی که شکست خورد خرده‌ای خواهد انداخت. این متن فقط در حالت توسعه visible است.</ShardHolder.description>
+  <ShardHolder.description>این موجود در هنگام شکست، یک تکه را برمی‌دارد. این متن فقط در حالت توسعه قابل مشاهده است.</ShardHolder.description>
   
   <!-- EN: sleep suppression -->
   <SleepSuppression.label>سرکوب خواب</SleepSuppression.label>
@@ -330,7 +334,7 @@
   <!-- EN: void shock -->
   <VoidShock.label>شوک خلاء</VoidShock.label>
   <!-- EN: This individual has witnessed the void. Their mind reels from the shock, overflowing with visions of infinite roiling, squirming, searing darkness stretching into the bottomless abyss from every surface and every screaming face. -->
-  <VoidShock.description>این فرد خلاء را مشاهده کرده است. ذهنش از شوک reeling می‌شود، سرشار از visions of infinite roiling، creeping، searing تاریکی stretching into the bottomless abyss از هر سطح and هر چهره screaming.</VoidShock.description>
+  <VoidShock.description>این فرد، خلاء را دیده است. ذهن او به دلیل این شوک، پر از تصاویر بی‌نهایت از تاریکی، چرخش و تحرک، و همچنین چهره‌های فریادزنان است که از هر سطح و هر گوشه به درون یک سیاهی بی‌انتها کشیده می‌شوند.</VoidShock.description>
   
   <!-- EN: voidsight -->
   <Voidsight.label>بینش خلاء</Voidsight.label>
@@ -340,6 +344,6 @@
   <!-- EN: void touched -->
   <VoidTouched.label>لمس شده توسط خلاء</VoidTouched.label>
   <!-- EN: This person has seen the depths of the void and drank from its essence. It lives inside them still, guiding their actions and twisting their flesh. It has turned their hair brittle and white. They no longer need sleep or comfort. The void provides for them. -->
-  <VoidTouched.description>این شخص عمق خلاء را دیده و از essence‌اش نوشیده است. هنوز در او زندگی می‌کند، اعمالش را هدایت می‌کند و گوشتش را می‌پیچاند. موهایش را شکننده و سفید کرده است. دیگر نیازی به خواب یا راحتی ندارند. خلاء برایشان تامین کننده است.</VoidTouched.description>
+  <VoidTouched.description>این شخص، اعماق خلاء را دیده و از آن تغذیه کرده است. هنوز در درون او زندگی می‌کند و اعمال او را هدایت و بافت او را تغییر می‌دهد. موهایش را خشک و سفید کرده است. دیگر نیازی به خواب یا آرامش ندارند. خلاء برای آنها فراهم می‌کند.</VoidTouched.description>
   
 </LanguageData>

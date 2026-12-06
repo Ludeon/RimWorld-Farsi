@@ -124,7 +124,7 @@
   <!-- EN: {RECIPIENT_labelShort}'s opinion of {INITIATOR_labelShort} -->
   <AbilityIdeoConvertBreakdownOpinion>نظر {RECIPIENT_labelShort} در مورد {INITIATOR_labelShort}</AbilityIdeoConvertBreakdownOpinion>
   <!-- EN: {PAWN_nameDef}'s ideoligion -->
-  <AbilityIdeoConvertBreakdownPawnIdeo>ایدئولوژی {PAWN_nameDef}</AbilityIdeoConvertBreakdownPawnIdeo>
+  <AbilityIdeoConvertBreakdownPawnIdeo>آیین {PAWN_nameDef}</AbilityIdeoConvertBreakdownPawnIdeo>
   <!-- EN: {MEME} vs {TRAIT} trait -->
   <AbilityIdeoConvertBreakdownMemeVsTrait>میم {MEME} در مقابل ویژگی {TRAIT}</AbilityIdeoConvertBreakdownMemeVsTrait>
 
@@ -134,9 +134,9 @@
   <!-- EN: Reform... -->
   <ReformIdeo>اصلاح...</ReformIdeo>
   <!-- EN: Reform ideoligion -->
-  <ReformIdeoligion>اصلاح ایدئولوژی</ReformIdeoligion>
+  <ReformIdeoligion>اصلاح آیین</ReformIdeoligion>
   <!-- EN: Reform your ideoligion by changing its structure, memes or style. -->
-  <ReformIdeoligionDesc>ایدئولوژی خود را با تغییر ساختار، میم‌ها یا سبک آن اصلاح کنید.</ReformIdeoligionDesc>
+  <ReformIdeoligionDesc>اصلاح آیین با تغییر ساختار، میم‌ها یا سبک آن انجام می‌شود.</ReformIdeoligionDesc>
   <!-- EN: Change styles -->
   <ReformIdeoChangeStyles>تغییر سبک‌ها</ReformIdeoChangeStyles>
   <!-- EN: Add or remove a meme -->
@@ -150,7 +150,7 @@
   <!-- EN: Change any of the following -->
   <ReformIdeoChangeAny>تغییر هر یک از موارد زیر</ReformIdeoChangeAny>
   <!-- EN: The relic {0} will not be venerated by your colonists after reforming this ideoligion. Since the quest '{0}' is searching for this relic, it will be deactivated. -->
-  <ReformIdeoRelicHuntQuestEnd>یادگار {0} پس از اصلاح این ایدئولوژی توسط مستعمره‌نشینان شما مورد احترام قرار نخواهد گرفت. از آنجایی که مأموریت '{0}' به دنبال این یادگار است، غیرفعال خواهد شد.</ReformIdeoRelicHuntQuestEnd>
+  <ReformIdeoRelicHuntQuestEnd>یادگار {0} پس از اصلاح این آیین توسط استعمارگران شما مورد احترام قرار نخواهد گرفت. از آنجایی که مأموریت '{0}' به دنبال این یادگار است، غیرفعال خواهد شد.</ReformIdeoRelicHuntQuestEnd>
   <!-- EN: The ritual {0} is in progress and will be cancelled. -->
   <ReformIdeoCancelRituals>مراسم {0} در حال انجام است و لغو خواهد شد.</ReformIdeoCancelRituals>
   <!-- EN: Do you wish to continue? -->
@@ -166,7 +166,7 @@
   <!-- EN: {0_nameDef} refuses to sell people into slavery according to {0_possessive} beliefs. -->
   <NegotiatorWillNotTradeSlaves>{0_nameDef} طبق باورهای {0_possessive} از فروش افراد به بردگی خودداری می‌کند.</NegotiatorWillNotTradeSlaves>
   <!-- EN: The negotiator, {0_nameDef}, will not people into slavery due to {0_possessive} belief in {1}.\n\nNote that {0_nameDef} is willing to ransom someone back to {0_possessive} own faction, but isn't willing to sell someone to a different faction. -->
-  <NegotiatorWillNotTradeSlavesTip>مذاکره‌کننده، {0_nameDef}، به دلیل باور {0_possessive} به {1}، افراد را به بردگی نخواهد فروخت.\n\nتوجه داشته باشید که {0_nameDef} مایل است کسی را به جناح خودش باج دهد، اما مایل به فروش کسی به جناح دیگری نیست.</NegotiatorWillNotTradeSlavesTip>
+  <NegotiatorWillNotTradeSlavesTip>مذاکره‌کننده، {0_nameDef}، به دلیل باور استعمارگر / استعمارگران {0_possessive} به {1}، افراد را به بردگی نخواهد فروخت.\n\nتوجه داشته باشید که {0_nameDef} مایل است کسی را به گروه خودش باج دهد، اما مایل به فروش کسی به گروه دیگری نیست.</NegotiatorWillNotTradeSlavesTip>
 
   <!-- EN: Last human meat -->
   <LastHumanMeat>آخرین گوشت انسان</LastHumanMeat>
@@ -179,7 +179,7 @@
   <!-- EN: You must assign at least one non-slave colonist who can walk. -->
   <CaravanMustHaveAtLeastOneNonSlaveColonist>شما باید حداقل یک مستعمره‌نشین غیر برده که می‌تواند راه برود اختصاص دهید.</CaravanMustHaveAtLeastOneNonSlaveColonist>
   <!-- EN: You must leave at least non-slave colonist who can walk. -->
-  <SourceCaravanMustHaveAtLeastOneNonSlaveColonist>شما باید حداقل یک مستعمره‌نشین غیر برده که می‌تواند راه برود باقی بگذارید.</SourceCaravanMustHaveAtLeastOneNonSlaveColonist>
+  <SourceCaravanMustHaveAtLeastOneNonSlaveColonist>شما باید حداقل یک مستعمره‌نشین غیر برده که بتواند راه برود، باقی بگذارید.</SourceCaravanMustHaveAtLeastOneNonSlaveColonist>
 
   <!-- Style -->
   <!-- EN: Style -->
@@ -275,19 +275,19 @@
 
   <!-- Archonexus -->
   <!-- EN: Choose who to convert to your ideoligion -->
-  <ChooseColonistsForIdeoTitle>انتخاب کنید چه کسی را به ایدئولوژی خود تبدیل کنید</ChooseColonistsForIdeoTitle>
+  <ChooseColonistsForIdeoTitle>انتخاب کنید چه کسی را به آیین خود تبدیل کنید</ChooseColonistsForIdeoTitle>
   <!-- EN: You may convert people to your primary ideoligion when setting up a new colony. -->
-  <ChooseColonistsForIdeoDesc>شما می‌توانید هنگام راه‌اندازی مستعمره جدید، افراد را به ایدئولوژی اصلی خود تبدیل کنید.</ChooseColonistsForIdeoDesc>
+  <ChooseColonistsForIdeoDesc>شما می‌توانید هنگام راه‌اندازی مستعمره جدید، افراد را به آیین اصلی خود تبدیل کنید.</ChooseColonistsForIdeoDesc>
   <!-- EN: New Colony -->
   <ChooseThingsForNewColonyTitle>مستعمره جدید</ChooseThingsForNewColonyTitle>
   <!-- EN: Choose which colonists, animals and relics to bring to the new colony. -->
-  <ChooseThingsForNewColonyDesc>انتخاب کنید کدام مستعمره‌نشینان، حیوانات و یادگارها را به مستعمره جدید ببرید.</ChooseThingsForNewColonyDesc>
+  <ChooseThingsForNewColonyDesc>انتخاب کنید کدام استعمارگران، حیوانات و یادگارها را به مستعمره جدید ببرید.</ChooseThingsForNewColonyDesc>
   <!-- EN: Choose up to {0} {1}. -->
   <ChooseThingsDesc>حداکثر {0} {1} را انتخاب کنید.</ChooseThingsDesc>
   <!-- EN: Choose up to {0} people. -->
   <ChoosePeopleDesc>حداکثر {0} نفر را انتخاب کنید.</ChoosePeopleDesc>
   <!-- EN: If you only select slaves, you will play them as colonists in the next colony. -->
-  <ChooseOnlySlavesInfo>اگر فقط بردگان را انتخاب کنید، در مستعمره بعدی آن‌ها را به عنوان مستعمره‌نشین بازی خواهید کرد.</ChooseOnlySlavesInfo>
+  <ChooseOnlySlavesInfo>اگر فقط بردگان را انتخاب کنید، در مستعمره بعدی آن‌ها را به عنوان استعمارگر بازی خواهید کرد.</ChooseOnlySlavesInfo>
   <!-- EN: Confirm decisions -->
   <ConfirmDecisionsTitle>تأیید تصمیمات</ConfirmDecisionsTitle>
   <!-- EN: The hibernating starship reported by the AI (*Name)Charlon Whitestone(/Name) will fly away by the time the new colony is established. It will no longer be possible to escape the planet by traveling to this ship. -->
@@ -297,15 +297,15 @@
   <!-- EN: {0} out of a possible {1} items were selected to be brought to the new colony. -->
   <ArchonexusItemsNotChosen>{0} از {1} آیتم ممکن برای بردن به مستعمره جدید انتخاب شدند.</ArchonexusItemsNotChosen>
   <!-- EN: The colony's purchasers will only allow you to take one relic. Any other relics will be left behind (even if equipped by a colonist), including: -->
-  <RemoveEquippedRelicsDescription>خریداران مستعمره فقط به شما اجازه می‌دهند یک یادگار ببرید. هر یادگار دیگری (حتی اگر توسط مستعمره‌نشین مجهز شده باشد) باقی خواهد ماند، از جمله:</RemoveEquippedRelicsDescription>
+  <RemoveEquippedRelicsDescription>خریداران مستعمره فقط به شما اجازه می‌دهند یک یادگار ببرید. هر یادگار دیگری (حتی اگر توسط استعمارگر مجهز شده باشد) باقی خواهد ماند، از جمله:</RemoveEquippedRelicsDescription>
   <!-- EN: Would you like to proceed? Past this point, there's no going back. -->
   <WantToProceed>آیا می‌خواهید ادامه دهید؟ از این نقطه به بعد، راه بازگشتی نیست.</WantToProceed>
   <!-- EN: Convert -->
-  <ConvertToPlayerIdeoligion>تبدیل به ایدئولوژی بازیکن</ConvertToPlayerIdeoligion>
+  <ConvertToPlayerIdeoligion>تبدیل</ConvertToPlayerIdeoligion>
   <!-- EN: Revert -->
-  <RevertToPreviousIdeoligion>بازگشت به ایدئولوژی قبلی</RevertToPreviousIdeoligion>
+  <RevertToPreviousIdeoligion>بازگشت</RevertToPreviousIdeoligion>
   <!-- EN: Existing follower -->
-  <ExistingFollowerOfPlayerIdeoligion>پیرو موجود ایدئولوژی بازیکن</ExistingFollowerOfPlayerIdeoligion>
+  <ExistingFollowerOfPlayerIdeoligion>پیرو موجود استعمارگر</ExistingFollowerOfPlayerIdeoligion>
   <!-- EN: You are abandoning a site that contains archotech structures which you have not yet fully studied.\n\nYou will be able to resettle here later, but your colony will be wiped away. -->
   <AbandonArchotechStructuresWarningDialog>شما در حال رها کردن مکانی هستید که حاوی ساختارهای آرکوتک است که هنوز به طور کامل مطالعه نکرده‌اید.\n\nبعداً می‌توانید اینجا دوباره مستقر شوید، اما مستعمره شما پاک خواهد شد.</AbandonArchotechStructuresWarningDialog>
   <!-- EN: {0} quantity that can be brought to the new colony.\n\nThe maximum allowed quantity is: {1} -->

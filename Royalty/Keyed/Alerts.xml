@@ -48,12 +48,12 @@
   <!-- EN: Need meditation spot -->
   <NeedMeditationSpotAlert>نیاز به نقطه مدیتیشن</NeedMeditationSpotAlert>
   <!-- EN: These colonists have a psyfocus need or are scheduled to meditate, but don't have any meditation spots available for them.\n{0}\n\nPlace a meditation spot and ensure it is reachable and usable. Colonists will prefer the meditation spot near the best focus object they can use. Colonists won't meditate in another colonist's bedroom. -->
-  <NeedMeditationSpotAlertDesc>این مستعمره‌نشینان نیاز به پسافوکوس دارند یا برای مدیتیشن برنامه‌ریزی شده‌اند، اما هیچ نقطه مدیتیشن در دسترس برای آن‌ها وجود ندارد.\n{0}\n\nیک نقطه مدیتیشن قرار دهید و اطمینان حاصل کنید که قابل دسترسی و قابل استفاده است. مستعمره‌نشینان نقطه مدیتیشن نزدیک بهترین شیء تمرکزی که می‌توانند استفاده کنند را ترجیح خواهند داد.</NeedMeditationSpotAlertDesc>
+  <NeedMeditationSpotAlertDesc>این استعمارگران نیاز به تمرکز روانی دارند یا برای مدیتیشن برنامه‌ریزی شده‌اند، اما هیچ نقطه مدیتیشن در دسترس برای آن‌ها وجود ندارد.\n{0}\n\nیک نقطه مدیتیشن قرار دهید و اطمینان حاصل کنید که قابل دسترسی و قابل استفاده است. استعمارگران نقطه مدیتیشن نزدیک بهترین شیء تمرکزی که می‌توانند استفاده کنند را ترجیح خواهند داد. استعمارگران در اتاق خواب استعمارگران دیگر مدیتیشن نمی‌کنند.</NeedMeditationSpotAlertDesc>
 
   <!-- EN: Unusable meditation focus -->
   <UnusableMeditationFocusAlert>تمرکز مدیتیشن غیرقابل استفاده</UnusableMeditationFocusAlert>
   <!-- EN: These colonists are meditating near a focus object they can't use.\n{0}\n\nEach person can meditate to different objects, depending on their meditation focus types. A person's focus types depend on their backstories, traits, and titles. To see a person's meditation focus types, look at their details window by selecting them and clicking the 'i' button. -->
-  <UnusableMeditationFocusAlertDesc>این مستعمره‌نشینان نزدیک شیء تمرکزی مدیتیشن می‌کنند که نمی‌توانند از آن استفاده کنند.\n{0}\n\nهر فرد می‌تواند به اشیاء مختلفی مدیتیشن کند، بسته به انواع تمرکز مدیتیشن آن‌ها. انواع تمرکز فرد بستگی به پیش‌زمینه‌ها، ویژگی‌ها و عناوین او دارد. برای دیدن انواع تمرکز مدیتیشن فرد، با انتخاب او و کلیک روی دکمه 'i' به پنجره جزئیات او نگاه کنید.</UnusableMeditationFocusAlertDesc>
+  <UnusableMeditationFocusAlertDesc>این استعمارگران نزدیک شیء تمرکزی مدیتیشن می‌کنند که نمی‌توانند از آن استفاده کنند.\n{0}\n\nهر فرد می‌تواند به اشیاء مختلفی مدیتیشن کند، بسته به انواع تمرکز روانی آن‌ها. انواع تمرکز فرد بستگی به پیش‌زمینه‌ها، ویژگی‌ها و عناوین او دارد. برای دیدن انواع تمرکز روانی فرد، با انتخاب او و کلیک روی دکمه 'i' به پنجره جزئیات او نگاه کنید.</UnusableMeditationFocusAlertDesc>
 
   <!-- EN: Permit choice ready -->
   <PermitChoiceReadyAlert>انتخاب مجوز آماده</PermitChoiceReadyAlert>
@@ -68,8 +68,8 @@
   <!-- EN: Anima linking ceremony ready -->
   <AnimaLinkingReadyLabel>مراسم پیوند آنیما آماده</AnimaLinkingReadyLabel>
   <!-- EN: An anima tree has enough anima grass to carry out the linking ceremony and level up psylink for these colonists -->
-  <AnimaLinkingReadyDesc>یک درخت آنیما به اندازه کافی چمن آنیما برای انجام مراسم پیوند و ارتقا سطح پسالینک برای این مستعمره‌نشینان دارد</AnimaLinkingReadyDesc>
+  <AnimaLinkingReadyDesc>یک درخت آنیما به اندازه کافی چمن آنیما برای انجام مراسم پیوند و ارتقا سطح پیوند روانی برای این استعمارگران دارد</AnimaLinkingReadyDesc>
   <!-- EN: In order to start the ceremony, select a colonist, click the 'begin anima tree linking' button and select the anima tree you want to use. -->
-  <AnimaLinkingReadyDescExtra>برای شروع مراسم، یک مستعمره‌نشین را انتخاب کرده، روی دکمه 'شروع پیوند درخت آنیما' کلیک کنید و درخت آنیمایی که می‌خواهید استفاده کنید را انتخاب کنید.</AnimaLinkingReadyDescExtra>
+  <AnimaLinkingReadyDescExtra>برای شروع مراسم، یک استعمارگر را انتخاب کرده، روی دکمه 'شروع پیوند درخت آنیما' کلیک کنید و درخت آنیمایی که می‌خواهید استفاده کنید را انتخاب کنید.</AnimaLinkingReadyDescExtra>
   
 </LanguageData>

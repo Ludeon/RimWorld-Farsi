@@ -9,24 +9,24 @@
   <!-- EN: Bills tab -->
   <BillsTab.label>برگه قبوض</BillsTab.label>
   <!-- EN: To make colonists work at a table, select the table and open the Bills tab. Here, you can say what meals to cook, what things to craft, what creatures to butcher. -->
-  <BillsTab.helpText>برای اینکه مستعمره‌ها روی میز کار کنند، جدول را انتخاب کرده و تب Bills را باز کنید. در اینجا می‌توانید بگویید چه غذاهایی بپزید، چه چیزهایی درست کنید، چه موجوداتی را قصاب کنید.</BillsTab.helpText>
+  <BillsTab.helpText>برای اینکه استعمارگران روی میز کار کنند، میز را انتخاب کرده و تب Bills را باز کنید. در اینجا می‌توانید مشخص کنید چه غذاهایی بپزید، چه چیزهایی درست کنید، و چه موجوداتی را قصابی کنید.</BillsTab.helpText>
   
   <!-- EN: books -->
   <Books.label>کتاب‌ها</Books.label>
   <!-- EN: Colonists read books for recreation, to gain skills, to unlock research, and more. You can see a specific book's effects by selecting it and opening its 'Details' tab.\n\nTo choose what colonists will read, open the ASSIGN tab and configure READING POLICIES.\n\nStore books in bookcases to passively enhance intellectual and reading work done nearby, and increase the beauty of the bookcase. Bookcases passively increase research speed, XP gained from reading, and recreation gained from reading in the same room. -->
-  <Books.helpText>مستعمره‌نشین‌ها برای تفریح، کسب مهارت‌ها، باز کردن قفل تحقیقات و غیره کتاب می‌خوانند. می‌توانید جلوه‌های یک کتاب خاص را با انتخاب آن و باز کردن برگه «جزئیات» آن مشاهده کنید.\n\nبرای انتخاب مواردی که مستعمره‌نشین‌ها می‌خوانند، برگه ASSIGN را باز کنید و READING POLICIES را پیکربندی کنید.\n\nکتاب‌ها را در قفسه‌های کتاب ذخیره کنید تا به صورت غیرفعال کارهای فکری و خواندنی انجام شده در آن نزدیکی را تقویت کنید و زیبایی قفسه کتاب را افزایش دهید. قفسه های کتاب به طور غیر فعال سرعت تحقیق، XP به دست آمده از مطالعه، و تفریح ​​به دست آمده از مطالعه در همان اتاق را افزایش می‌دهند.</Books.helpText>
+  <Books.helpText>مستعمره‌نشین‌ها برای تفریح، کسب مهارت‌ها، باز کردن قفل تحقیقات و موارد دیگر کتاب می‌خوانند. می‌توانید جلوه‌های یک کتاب خاص را با انتخاب آن و باز کردن برگه «جزئیات» آن مشاهده کنید.\n\nبرای انتخاب مواردی که مستعمره‌نشین‌ها می‌خوانند، برگه ASSIGN را باز کنید و سیاست‌های مطالعه (READING POLICIES) را پیکربندی کنید.\n\nکتاب‌ها را در قفسه‌های کتاب ذخیره کنید تا به صورت غیرفعال کارهای فکری و خواندنی انجام شده در آن نزدیکی را تقویت کنید و زیبایی قفسه کتاب را افزایش دهید. قفسه‌های کتاب به طور غیرفعال سرعت تحقیق، XP به دست آمده از مطالعه، و تفریح به دست آمده از مطالعه در همان اتاق را افزایش می‌دهند.</Books.helpText>
   
   <!-- EN: Build orbital trade beacon -->
   <BuildOrbitalTradeBeacon.label>چراغ تجارت مداری بسازید</BuildOrbitalTradeBeacon.label>
   <!-- EN: To send items or silver to orbital traders, you must build an ORBITAL TRADE BEACON and place a stockpile of items near it. -->
-  <BuildOrbitalTradeBeacon.helpText>برای ارسال اقلام یا نقره به معامله‌گران مداری، باید یک ORBITAL TRADE BEACON بسازید و انباری از اقلام را در نزدیکی آن قرار دهید.</BuildOrbitalTradeBeacon.helpText>
+  <BuildOrbitalTradeBeacon.helpText>برای ارسال اقلام یا نقره به معامله‌گران مداری، باید یک کپسول حمل‌ونقل بسازید و انباری از اقلام را در نزدیکی آن قرار دهید.</BuildOrbitalTradeBeacon.helpText>
   
   <!-- EN: Capturing -->
   <Capturing.label>گرفتن</Capturing.label>
   <!-- EN: When an enemy is downed on the ground but not dead, you can CAPTURE them.\n\nTo capture, select a colonist, right-click on the incapacitated enemy, and select Capture.\n\nYou'll need an extra bed marked for prisoner use. -->
-  <Capturing.helpText>وقتی دشمنی روی زمین سرنگون می‌شود اما نمرده است، می‌توانید او را دستگیر کنید.\n\nبرای دستگیری، یک مستعمره‌نشین را انتخاب کنید، روی دشمن ناتوان کلیک راست کرده و Capture را انتخاب کنید.\n\nبه یک تخت اضافی نیاز دارید که برای استفاده زندانیان علامت‌گذاری شده باشد.</Capturing.helpText>
+  <Capturing.helpText>وقتی دشمنی روی زمین سرنگون می‌شود اما نمرده است، می‌توانید او را دستگیر کنید.\n\nبرای دستگیری، یک استعمارگر را انتخاب کنید، روی دشمن ناتوان کلیک راست کرده و Capture را انتخاب کنید.\n\nبه یک تخت اضافی نیاز دارید که برای استفاده زندانیان علامت‌گذاری شده باشد.</Capturing.helpText>
   <!-- EN: When an enemy is downed on the ground but not dead, you can CAPTURE them.\n\nTo capture, select a colonist, press the left trigger button on the incapacitated enemy, and select Capture.\n\nYou'll need an extra bed marked for prisoner use. -->
-  <Capturing.helpTextController>وقتی دشمنی روی زمین سرنگون می‌شود اما نمرده است، می‌توانید او را دستگیر کنید.\n\nبرای گرفتن، یک مستعمره‌نشین را انتخاب کنید، دکمه ماشه سمت چپ را روی دشمن ناتوان فشار دهید و Capture را انتخاب کنید.\n\nبه یک تخت اضافی که برای استفاده زندانیان علامت‌گذاری شده است نیاز دارید.</Capturing.helpTextController>
+  <Capturing.helpTextController>وقتی دشمنی روی زمین سرنگون می‌شود اما هنوز زنده است، می‌توانید او را دستگیر کنید.\n\nبرای دستگیری، یک استعمارگر را انتخاب کنید، دکمه ماشه سمت چپ را روی دشمن ناتوان فشار دهید و گزینه Capture را انتخاب کنید.\n\nبه یک تخت اضافی که برای استفاده زندانیان علامت‌گذاری شده است نیاز دارید.</Capturing.helpTextController>
   
   <!-- EN: Door opening speeds -->
   <DoorOpenSpeed.label>سرعت باز شدن درب</DoorOpenSpeed.label>
@@ -36,7 +36,7 @@
   <!-- EN: Drafting for combat -->
   <Drafting.label>پیش نویس برای مبارزه</Drafting.label>
   <!-- EN: To control colonists directly for combat, Draft them by selecting them and hitting the DRAFT button.\n\nA drafted colonist will do only what you tell them, and can only take combat actions. Those with weapons will use them when possible.\n\nDon't leave colonists Drafted forever - they'll starve and become unhappy. -->
-  <Drafting.helpText>برای کنترل مستعمره‌نشین‌ها به‌طور مستقیم برای نبرد، با انتخاب آنها و زدن دکمه DRAFT، آنها را پیش‌نویس کنید.\n\nیک مستعمره‌نشین پیش‌نویس فقط کاری را که شما به آنها می‌گویید انجام می‌دهد و فقط می‌تواند اقدامات جنگی انجام دهد. کسانی که اسلحه دارند در صورت امکان از آنها استفاده خواهند کرد.\n\nاستعمارگران را برای همیشه در خدمت سربازی رها نکنید - آنها گرسنگی خواهند مرد و ناراضی خواهند شد.</Drafting.helpText>
+  <Drafting.helpText>برای کنترل مستقیم استعمارگران در نبرد، آنها را پیش‌نویس کنید با انتخابشان و زدن دکمه DRAFT.\n\nیک استعمارگر پیش‌نویس فقط کاری را که به او دستور می‌دهید انجام می‌دهد و فقط می‌تواند اقدامات جنگی انجام دهد. استعمارگرانی که سلاح دارند، در صورت امکان از آنها استفاده خواهند کرد.\n\nاستعمارگران را برای همیشه در حالت آماده‌باش نظامی رها نکنید - آنها گرسنه می‌شوند و ناراضی خواهند شد.</Drafting.helpText>
   
   <!-- EN: Drug addiction -->
   <DrugAddiction.label>اعتیاد به مواد مخدر</DrugAddiction.label>
@@ -46,12 +46,12 @@
   <!-- EN: Drug burning -->
   <DrugBurning.label>سوزاندن مواد مخدر</DrugBurning.label>
   <!-- EN: Drugs can be useful, but can also lead to harmful addictions.\n\nIf you want to avoid drugs in your colony, you have the option of burning them at a campfire. -->
-  <DrugBurning.helpText>مواد مخدر می‌توانند مفید باشند، اما می‌توانند به اعتیادهای مضر نیز منجر شوند.\n\nاگر می‌خواهید از مواد مخدر در کلنی خود اجتناب کنید، می‌توانید آنها را در آتش کمپ بسوزانید.</DrugBurning.helpText>
+  <DrugBurning.helpText>مواد مخدر می‌توانند مفید باشند، اما می‌توانند به اعتیادهای مضر نیز منجر شوند.\n\nاگر می‌خواهید از مواد مخدر در مستعمره خود اجتناب کنید، می‌توانید آنها را در آتش کمپ بسوزانید.</DrugBurning.helpText>
   
   <!-- EN: Drug policies -->
   <DrugPolicies.label>سیاست های دارویی</DrugPolicies.label>
   <!-- EN: You can assign colonists to take specific drugs on a specific schedule. For example, you can make them take infection-blocking drugs regularly, or drink a beer a day to stay happy.\n\nOpen the ASSIGN tab and press the 'Manage drug policies' button. Create a new drug policy. Then, you can assign this policy to colonists.\n\nColonists can still take drugs not in their policy. You can tell them what to do, but they also follow their own desires! -->
-  <DrugPolicies.helpText>شما می‌توانید مستعمره نشینان را به مصرف داروهای خاص بر اساس یک برنامه زمانی مشخص اختصاص دهید. به‌عنوان مثال، می‌توانید آنها را وادار کنید به طور منظم داروهای مسدودکننده عفونت مصرف کنند یا برای شاد ماندن یک آبجو در روز بنوشند.\n\nبرگه ASSIGN را باز کنید و دکمه «مدیریت خط‌مشی‌های دارویی» را فشار دهید. ایجاد یک سیاست دارویی جدید سپس، می‌توانید این خط‌مشی را به مستعمره‌نشینان اختصاص دهید.\n\nاستعمارگران همچنان می‌توانند داروهایی را مصرف کنند که در خط‌مشی آنها نیست. شما می‌توانید به آنها بگویید چه کاری انجام دهند، اما آنها نیز به دنبال خواسته های خود هستند!</DrugPolicies.helpText>
+  <DrugPolicies.helpText>شما می‌توانید استعمارگران را به مصرف داروهای خاص بر اساس یک برنامه زمانی مشخص اختصاص دهید. به‌عنوان مثال، می‌توانید آنها را وادار کنید به طور منظم داروهای مسدودکننده عفونت مصرف کنند یا برای شاد ماندن یک آبجو در روز بنوشند.\n\nبرگه ASSIGN را باز کنید و دکمه «مدیریت خط‌مشی‌های دارویی» را فشار دهید. یک خط‌مشی دارویی جدید ایجاد کنید. سپس، می‌توانید این خط‌مشی را به استعمارگران اختصاص دهید.\n\nاستعمارگران همچنان می‌توانند داروهایی را مصرف کنند که در خط‌مشی آنها نیست. شما می‌توانید به آنها بگویید چه کاری انجام دهند، اما آنها نیز به دنبال خواسته‌های خود هستند!</DrugPolicies.helpText>
   
   <!-- EN: Positioning fighters -->
   <GroupGotoHereDragging.label>جنگنده های موقعیت یابی</GroupGotoHereDragging.label>
@@ -63,26 +63,26 @@
   <!-- EN: Interacting with traders -->
   <InteractingWithTraders.label>تعامل با معامله گران</InteractingWithTraders.label>
   <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and right-click on the character with ? attached to their head. -->
-  <InteractingWithTraders.helpText>می‌توانید با مردم صحبت کنید؟ بالای سرشان.\n\nیک مستعمره‌نشین را انتخاب کنید و روی شخصیت با؟ به سرشان چسبیده است.</InteractingWithTraders.helpText>
+  <InteractingWithTraders.helpText>می‌توانید با مردم صحبت کنید؟ بالای سرشان؟\n\nیک استعمارگر را انتخاب کنید و روی شخصیتی که علامت ؟ بالای سرش است، کلیک راست کنید.</InteractingWithTraders.helpText>
   <!-- EN: You can talk to people with ? over their heads.\n\nSelect a colonist and press the left trigger button on the character with ? attached to their head. -->
-  <InteractingWithTraders.helpTextController>می‌توانید با مردم صحبت کنید؟ بالای سر آنها.\n\nیک مستعمره‌نشین را انتخاب کنید و دکمه ماشه سمت چپ شخصیت را با؟ به سرشان چسبیده است.</InteractingWithTraders.helpTextController>
+  <InteractingWithTraders.helpTextController>می‌توانید با مردم صحبت کنید؟ بالای سر آنها؟\n\nیک استعمارگر را انتخاب کنید و دکمه ماشه سمت چپ شخصیت را با علامت ؟ بالای سرش فشار دهید.</InteractingWithTraders.helpTextController>
   
   <!-- EN: Using the comms console -->
-  <OpeningComms.label>با استفاده از کنسول comms</OpeningComms.label>
+  <OpeningComms.label>استفاده از کنسول ارتباطی</OpeningComms.label>
   <!-- EN: To communicate, select a colonist and right-click on the comms console. -->
-  <OpeningComms.helpText>برای برقراری ارتباط، یک مستعمره را انتخاب کنید و بر روی کنسول coms کلیک راست کنید.</OpeningComms.helpText>
+  <OpeningComms.helpText>برای برقراری ارتباط، یک استعمارگر را انتخاب کنید و بر روی کنسول ارتباطی کلیک راست کنید.</OpeningComms.helpText>
   <!-- EN: To communicate, select a colonist and press the left trigger button on the comms console. -->
-  <OpeningComms.helpTextController>برای برقراری ارتباط، یک مستعمره‌کننده را انتخاب کنید و دکمه ماشه سمت چپ را در کنسول comms فشار دهید.</OpeningComms.helpTextController>
+  <OpeningComms.helpTextController>برای برقراری ارتباط، یک استعمارگر را انتخاب کنید و دکمه ماشه سمت چپ را در کنسول ارتباطی فشار دهید.</OpeningComms.helpTextController>
   
   <!-- EN: Prisoner tab -->
   <PrisonerTab.label>برگه زندانی</PrisonerTab.label>
   <!-- EN: Look in a prisoner's 'Prisoner' tab to set how they'll be treated.\n\nYou can set whether they'll be recruited, ignored, or executed, and what kind of medical care they get. You can set food restrictions for the prisoner in their health tab.\n\nColonists with the Warden work type will interact with the prisoner. -->
-  <PrisonerTab.helpText>به برگه «زندانی» زندانی نگاه کنید تا نحوه رفتار با آنها را تنظیم کنید.\n\nمی‌توانید تعیین کنید که آیا آنها استخدام شوند، نادیده گرفته شوند یا اعدام شوند و چه نوع مراقبت‌های پزشکی دریافت می‌کنند. می‌توانید در برگه سلامتی زندانی محدودیت‌های غذایی تعیین کنید.\n\nاستعمارگران با نوع کاری Warden با زندانی تعامل خواهند داشت.</PrisonerTab.helpText>
+  <PrisonerTab.helpText>به برگه «زندانی» زندانی نگاه کنید تا نحوه رفتار با او را تنظیم کنید.\n\nمی‌توانید تعیین کنید که آیا او استخدام شود، نادیده گرفته شود یا اعدام شود و چه نوع مراقبت‌های پزشکی دریافت می‌کند. می‌توانید محدودیت‌های غذایی را در برگه سلامتی زندانی تعیین کنید.\n\nاستعمارگران با نوع کار Warden با زندانی تعامل خواهند داشت.</PrisonerTab.helpText>
   
   <!-- EN: Order queueing -->
   <QueueOrders.label>صف سفارش</QueueOrders.label>
   <!-- EN: When giving commands to pawns, you can queue up multiple orders by holding "shift". This also works when giving jobs to undrafted pawns. -->
-  <QueueOrders.helpText>هنگام دادن فرمان به پیاده‌ها، می‌توانید با نگه داشتن "shift" چندین دستور را در صف قرار دهید. این همچنین در هنگام دادن کار به پیاده‌های بدون نقشه نیز کار می‌کند.</QueueOrders.helpText>
+  <QueueOrders.helpText>هنگام دادن فرمان به استعمارگران، می‌توانید با نگه داشتن «shift» چندین دستور را در صف قرار دهید. این همچنین در هنگام دادن کار به استعمارگران بدون نقشه نیز کار می‌کند.</QueueOrders.helpText>
   <!-- EN: When giving commands to pawns, you can queue up multiple orders by holding {Key:QueueOrder}. This also works when giving jobs to undrafted pawns. -->
   <QueueOrders.helpTextController>هنگام دادن فرمان به پیاده‌ها، می‌توانید با نگه داشتن {Key:QueueOrder} چندین دستور را در صف قرار دهید. این همچنین در هنگام دادن کار به پیاده‌های بدون نقشه نیز کار می‌کند.</QueueOrders.helpTextController>
   

@@ -2,13 +2,13 @@
 <LanguageData>
 
   <!-- EN: Customize ideoligion -->
-  <CustomizeIdeoligion>سفارشی‌سازی ایدئولوژی</CustomizeIdeoligion>
+  <CustomizeIdeoligion>سفارشی‌سازی آیین</CustomizeIdeoligion>
   <!-- EN: Choose your ideoligion -->
-  <ChooseYourIdeoligion>ایدئولوژی خود را انتخاب کنید</ChooseYourIdeoligion>
+  <ChooseYourIdeoligion>آیین خود را انتخاب کنید</ChooseYourIdeoligion>
   <!-- EN: A random structure will be used for your ideoligion. -->
-  <RandomStructureTip>یک ساختار تصادفی برای ایدئولوژی شما استفاده خواهد شد.</RandomStructureTip>
+  <RandomStructureTip>یک ساختار تصادفی برای آیین شما استفاده خواهد شد.</RandomStructureTip>
   <!-- EN: A random style will be used for your ideoligion. -->
-  <RandomStyleTip>یک سبک تصادفی برای ایدئولوژی شما استفاده خواهد شد.</RandomStyleTip>
+  <RandomStyleTip>یک سبک تصادفی برای آیین شما استفاده خواهد شد.</RandomStyleTip>
   <!-- EN: Ideology system inactive -->
   <PlayClassic>بازی کلاسیک</PlayClassic>
   <!-- EN: Create custom\n(fluid) -->
@@ -16,13 +16,13 @@
   <!-- EN: Create custom\n(fixed) -->
   <CreateCustomFixed>ایجاد سفارشی\n(ثابت)</CreateCustomFixed>
   <!-- EN: Custom ideoligions -->
-  <CustomIdeoligions>ایدئولوژی‌های سفارشی</CustomIdeoligions>
+  <CustomIdeoligions>آیین‌های سفارشی</CustomIdeoligions>
   <!-- EN: Load saved -->
   <LoadSaved>بارگذاری ذخیره شده</LoadSaved>
   <!-- EN: Structure -->
   <Structure>ساختار</Structure>
   <!-- EN: What should your starting colonists believe? These beliefs affect gameplay and visuals. You'll be able to recruit others to your beliefs, or take on their beliefs. -->
-  <ChooseYourIdeoligionDesc>مستعمره‌نشینان اولیه شما به چه چیزی باید اعتقاد داشته باشند؟ این باورها بر گیم‌پلی و ظاهر تأثیر می‌گذارند. شما قادر خواهید بود دیگران را به باورهای خود جذب کنید، یا باورهای آن‌ها را بپذیرید.</ChooseYourIdeoligionDesc>
+  <ChooseYourIdeoligionDesc>مستعمره‌نشینان اولیه شما به چه آیین باور داشته باشند؟ این باورها بر گیم‌پلی و ظاهر تأثیر می‌گذارند. شما می‌توانید دیگران را به باورهای خود جذب کنید، یا باورهای آن‌ها را بپذیرید.</ChooseYourIdeoligionDesc>
   <!-- EN: Create custom -->
   <CreateCustom>ایجاد سفارشی</CreateCustom>
   <!-- EN: Delete custom -->
@@ -34,17 +34,17 @@
   <!-- EN: Load existing -->
   <LoadExisting>بارگذاری موجود</LoadExisting>
   <!-- EN: Create custom ideoligion -->
-  <CreateCustomIdeoligion>ایجاد ایدئولوژی سفارشی</CreateCustomIdeoligion>
+  <CreateCustomIdeoligion>ایجاد آیین سفارشی</CreateCustomIdeoligion>
   <!-- EN: Custom ideoligion -->
-  <CustomIdeoligionSectionHeader>ایدئولوژی سفارشی</CustomIdeoligionSectionHeader>
+  <CustomIdeoligionSectionHeader>آیین سفارشی</CustomIdeoligionSectionHeader>
   <!-- EN: Faction ideoligions -->
-  <FactionIdeoligionSectionHeader>ایدئولوژی‌های جناح</FactionIdeoligionSectionHeader>
+  <FactionIdeoligionSectionHeader>آیین‌های گروه‌ها</FactionIdeoligionSectionHeader>
   <!-- EN: Load saved ideoligion -->
-  <LoadExistingIdeoligion>بارگذاری ایدئولوژی ذخیره شده</LoadExistingIdeoligion>
+  <LoadExistingIdeoligion>بارگذاری آیین ذخیره شده</LoadExistingIdeoligion>
   <!-- EN: Select an ideoligion for your faction on the left, or -->
-  <SelectAnIdeo>یک ایدئولوژی برای جناح خود در سمت چپ انتخاب کنید، یا</SelectAnIdeo>
+  <SelectAnIdeo>یک آیین برای گروه خود در سمت چپ انتخاب کنید، یا</SelectAnIdeo>
   <!-- EN: ideoligion -->
-  <Ideo>ایدئولوژی</Ideo> 
+  <Ideo>آیین</Ideo> 
   <!-- EN: Randomize all -->
   <RandomizeAll>تصادفی کردن همه</RandomizeAll>
   <!-- EN: Appearance -->
@@ -68,15 +68,15 @@
   <!-- EN: {0} to {1} -->
   <PreceptThoughtMoodRange>{0} تا {1}</PreceptThoughtMoodRange>
   <!-- EN: Comes from ideo -->
-  <ComesFromIdeo>از ایدئولوژی می‌آید</ComesFromIdeo>
+  <ComesFromIdeo>از آیین می‌آید</ComesFromIdeo>
   <!-- EN: Current total animal bodysize per colonist -->
-  <CurrentTotalAnimalBodySizePerColonist>کل اندازه بدن حیوانات فعلی به ازای هر مستعمره‌نشین</CurrentTotalAnimalBodySizePerColonist>
+  <CurrentTotalAnimalBodySizePerColonist>کل اندازه بدن حیوانات فعلی به ازای هر استعمارگر</CurrentTotalAnimalBodySizePerColonist>
   <!-- EN: total bodysize per colonist -->
-  <AnimalsBodySizePerColonist>کل اندازه بدن به ازای هر مستعمره‌نشین</AnimalsBodySizePerColonist>
+  <AnimalsBodySizePerColonist>کل اندازه بدن به ازای هر استعمارگر</AnimalsBodySizePerColonist>
   <!-- EN: total nearby bodysize per colonist -->
-  <VeneratedAnimalsBodySizePerColonist>کل اندازه بدن نزدیک به ازای هر مستعمره‌نشین</VeneratedAnimalsBodySizePerColonist>
+  <VeneratedAnimalsBodySizePerColonist>کل اندازه بدن نزدیک به ازای هر استعمارگر</VeneratedAnimalsBodySizePerColonist>
   <!-- EN: Expecting at least {0} body size per colonist. -->
-  <MinAnimalBodySizePerColonist>انتظار حداقل {0} اندازه بدن به ازای هر مستعمره‌نشین.</MinAnimalBodySizePerColonist>
+  <MinAnimalBodySizePerColonist>انتظار حداقل {0} واحد اندازه بدن به ازای هر استعمارگر.</MinAnimalBodySizePerColonist>
   <!-- EN: Disables -->
   <Disables>غیرفعال می‌کند</Disables>
   <!-- EN: Requires one of precepts -->
@@ -94,25 +94,25 @@
   <!-- EN: {PAWN_labelShort}'s favorite color: {COLOR}\nHaving more than {PERCENTAGE} of {PAWN_possessive} apparel in this color{ORIDEO} will make {PAWN_objective} slightly happier.\n\nYou can alter apparel colors at the styling station using tinctoria dye. -->
   <FavoriteColorTooltip>رنگ مورد علاقه {PAWN_labelShort}: {COLOR}\nداشتن بیش از {PERCENTAGE} از لباس‌های {PAWN_possessive} با این رنگ{ORIDEO} باعث می‌شود {PAWN_objective} کمی شادتر شود.\n\nمی‌توانید رنگ لباس‌ها را در ایستگاه استایل با استفاده از رنگ تینکتوریا تغییر دهید.</FavoriteColorTooltip>
   <!-- EN: , or the color of {PAWN_possessive} ideoligion, -->
-  <OrIdeoColor>، یا رنگ ایدئولوژی {PAWN_possessive}،</OrIdeoColor>
+  <OrIdeoColor>، یا رنگ آیین {PAWN_possessive}،</OrIdeoColor>
   <!-- EN: Set ideo color -->
-  <SetIdeoColor>تنظیم رنگ ایدئولوژی</SetIdeoColor>
+  <SetIdeoColor>تنظیم رنگ آیین</SetIdeoColor>
   <!-- EN: Set to favorite color -->
   <SetFavoriteColor>تنظیم به رنگ مورد علاقه</SetFavoriteColor>
   <!-- EN: {PAWN_nameDef}'s favorite color. Having more than 60% of {PAWN_possessive} apparel in this color, or the color of {PAWN_possessive} ideoligion, will make {PAWN_objective} slightly happier. -->
-  <FavoriteColorPickerTip>رنگ مورد علاقه {PAWN_nameDef}. داشتن بیش از ۶۰٪ از لباس‌های {PAWN_possessive} با این رنگ، یا رنگ ایدئولوژی {PAWN_possessive}، باعث می‌شود {PAWN_objective} کمی شادتر شود.</FavoriteColorPickerTip>
+  <FavoriteColorPickerTip>رنگ مورد علاقه {PAWN_nameDef}. داشتن بیش از ۶۰٪ از لباس‌های {PAWN_possessive} با این رنگ، یا رنگ آیین {PAWN_possessive}، باعث می‌شود {PAWN_objective} کمی شادتر شود.</FavoriteColorPickerTip>
   <!-- EN: {PAWN_nameDef}'s ideoligion color. Having more than 60% of {PAWN_possessive} apparel in this color, or {PAWN_possessive} favorite color, will make {PAWN_objective} slightly happier. -->
-  <IdeoColorPickerTip>رنگ ایدئولوژی {PAWN_nameDef}. داشتن بیش از ۶۰٪ از لباس‌های {PAWN_possessive} با این رنگ، یا رنگ مورد علاقه {PAWN_possessive}، باعث می‌شود {PAWN_objective} کمی شادتر شود.</IdeoColorPickerTip>
+  <IdeoColorPickerTip>رنگ آیین {PAWN_nameDef}. داشتن بیش از ۶۰٪ از لباس‌های {PAWN_possessive} با این رنگ، یا رنگ مورد علاقه {PAWN_possessive}، باعث می‌شود {PAWN_objective} کمی شادتر شود.</IdeoColorPickerTip>
   <!-- EN: Configure your faction's ideoligion -->
-  <ConfigureIdeoligion>پیکربندی ایدئولوژی جناح شما</ConfigureIdeoligion>
+  <ConfigureIdeoligion>پیکربندی آیین گروه شما</ConfigureIdeoligion>
   <!-- EN: Not enough dye. -->
   <NotEnoughDye>رنگ کافی نیست.</NotEnoughDye>
   <!-- EN: {PAWN_nameDef} is unwilling to recolor {PAWN_possessive} {APPAREL_labelShort}. -->
   <ApparelLockedCannotRecolor>{PAWN_nameDef} مایل به تغییر رنگ {APPAREL_labelShort} {PAWN_possessive} نیست.</ApparelLockedCannotRecolor>
   <!-- EN: The colonist will recolor the apparel when dye becomes available. -->
-  <NotEnoughDyeWillRecolorApparel>مستعمره‌نشین لباس را زمانی که رنگ در دسترس قرار گیرد، دوباره رنگ خواهد کرد.</NotEnoughDyeWillRecolorApparel>
+  <NotEnoughDyeWillRecolorApparel>مستعمره‌نشین زمانی که رنگ در دسترس قرار گیرد، لباس را دوباره رنگ‌آمیزی می‌کند.</NotEnoughDyeWillRecolorApparel>
   <!-- EN: The colonist will recolor their hair when dye becomes available. -->
-  <NotEnoughDyeWillRecolorHair>مستعمره‌نشین موهای خود را زمانی که رنگ در دسترس قرار گیرد، دوباره رنگ خواهد کرد.</NotEnoughDyeWillRecolorHair>
+  <NotEnoughDyeWillRecolorHair>مستعمره‌نشین زمانی که رنگ در دسترس قرار گیرد، موهای خود را دوباره رنگ‌آمیزی می‌کند.</NotEnoughDyeWillRecolorHair>
   <!-- EN: {PAWN_labelShort}'s certainty in {IDEO} is at {PERCENTAGE} -->
   <IdeoCertaintyTooltip>اطمینان {PAWN_labelShort} به {IDEO} در {PERCENTAGE} است</IdeoCertaintyTooltip>
   <!-- EN: Disabled by precept {0} -->
@@ -136,7 +136,7 @@
   <!-- EN: Development points -->
   <Reward_DevelopmentPointsLabel>امتیازات توسعه</Reward_DevelopmentPointsLabel>
   <!-- EN: Your development points for {0} will increase by {1}.\n\nYou currently have {2} development points. Once you have {3} development points you can reform the ideoligion.\n\nEarn additional development points by completing other quests and rituals. -->
-  <Reward_DevelopmentPoints>امتیازات توسعه شما برای {0} به میزان {1} افزایش خواهد یافت.\n\nشما در حال حاضر {2} امتیاز توسعه دارید. هنگامی که {3} امتیاز توسعه داشته باشید می‌توانید ایدئولوژی را اصلاح کنید.\n\nبا تکمیل مأموریت‌ها و مراسم دیگر، امتیازات توسعه اضافی کسب کنید.</Reward_DevelopmentPoints>
+  <Reward_DevelopmentPoints>امتیازات توسعه شما برای {0} به میزان {1} افزایش می‌یابد.\n\nشما در حال حاضر {2} امتیاز توسعه دارید. هنگامی که {3} امتیاز توسعه داشته باشید، می‌توانید آیین را اصلاح کنید.\n\nبا تکمیل مأموریت‌ها و مراسم دیگر، امتیازات توسعه بیشتری کسب کنید.</Reward_DevelopmentPoints>
   <!-- EN: Current points -->
   <CurrentDevelopmentPoints>امتیازات فعلی</CurrentDevelopmentPoints>
   <!-- EN: Points needed to reform -->
@@ -153,15 +153,15 @@
   <WearingDesiredApparelMulti>این لباس</WearingDesiredApparelMulti>
 
   <!-- EN: Could not load ideoligion -->
-  <UnableToLoadIdeoTitle>نمی‌توان ایدئولوژی را بارگذاری کرد</UnableToLoadIdeoTitle>
+  <UnableToLoadIdeoTitle>نمی‌توان آیین را بارگذاری کرد.</UnableToLoadIdeoTitle>
   <!-- EN: Could not load the selected ideoligion due to the requirements of the factions that will be following this ideoligion. The violated requirements are: -->
-  <UnableToLoadIdeoDescription>به دلیل الزامات جناح‌هایی که از این ایدئولوژی پیروی خواهند کرد، نمی‌توان ایدئولوژی انتخاب شده را بارگذاری کرد. الزامات نقض شده عبارتند از:</UnableToLoadIdeoDescription>
+  <UnableToLoadIdeoDescription>به دلیل الزامات گروه‌هایی که از این آیین پیروی خواهند کرد، نمی‌توان آیین انتخاب شده را بارگذاری کرد. الزامات نقض شده عبارتند از:</UnableToLoadIdeoDescription>
   <!-- EN: Meme {MEME} is not allowed for {FACTIONTYPE} factions -->
-  <UnableToLoadIdeoMemeNotAllowed>میم {MEME} برای جناح‌های {FACTIONTYPE} مجاز نیست</UnableToLoadIdeoMemeNotAllowed>
+  <UnableToLoadIdeoMemeNotAllowed>میم {MEME} برای گروه‌های {FACTIONTYPE} مجاز نیست</UnableToLoadIdeoMemeNotAllowed>
   <!-- EN: Meme {MEME} is required for {FACTIONTYPE} factions -->
-  <UnableToLoadIdeoMemeRequired>میم {MEME} برای جناح‌های {FACTIONTYPE} مورد نیاز است</UnableToLoadIdeoMemeRequired>
+  <UnableToLoadIdeoMemeRequired>میم {MEME} برای گروه‌های {FACTIONTYPE} مورد نیاز است</UnableToLoadIdeoMemeRequired>
   <!-- EN: Precept {PRECEPT} is not allowed for non-player factions -->
-  <UnableToLoadIdeoPreceptNotAllowed>اصل {PRECEPT} برای جناح‌های غیربازیکن مجاز نیست</UnableToLoadIdeoPreceptNotAllowed>
+  <UnableToLoadIdeoPreceptNotAllowed>اصل {PRECEPT} برای گروه‌های غیربازیکن مجاز نیست</UnableToLoadIdeoPreceptNotAllowed>
 
   <!-- EN: Grave containing {PAWN_labelShort}'s corpse -->
   <RitualTargetGraveInfo>قبر حاوی جسد {PAWN_labelShort}</RitualTargetGraveInfo>
@@ -214,7 +214,7 @@
   <!-- EN: Accuse -->
   <Accuse>متهم کردن</Accuse>
   <!-- EN: {PAWN_labelShort} does not believe in ideoligious scarification and will not like being scarified. -->
-  <RitualScarificationWarnNonScarificationIdeo>{PAWN_labelShort} به زخم‌زنی ایدئولوژیکی اعتقاد ندارد و از زخم‌زنی خوشش نخواهد آمد.</RitualScarificationWarnNonScarificationIdeo>
+  <RitualScarificationWarnNonScarificationIdeo>{PAWN_labelShort} به آیین‌زنی اعتقاد ندارد و از آیین‌زنی خوشش نخواهد آمد.</RitualScarificationWarnNonScarificationIdeo>
   <!-- EN: {PAWN_labelShort} is a wimp and will not like being scarified. -->
   <RitualScarificationWarnWimp>{PAWN_labelShort} ترسو است و از زخم‌زنی خوشش نخواهد آمد.</RitualScarificationWarnWimp>
   <!-- EN: {PAWN_labelShort} is a wimp and will not like being blinded. -->
@@ -222,7 +222,7 @@
   <!-- EN: Scarification is expected for {IDEOMEMBERPLURAL} as long as there are fewer than {0} scarified {IDEOMEMBERPLURAL}. -->
   <RitualScarificationTriggerExtraDesc>زخم‌زنی برای {IDEOMEMBERPLURAL} انتظار می‌رود تا زمانی که کمتر از {0} {IDEOMEMBERPLURAL} زخم‌زده وجود داشته باشد.</RitualScarificationTriggerExtraDesc>
   <!-- EN: Blinding is expected for each current and joining {IDEOMEMBER} colonist. -->
-  <RitualBlindingTriggerExtraDesc>کور کردن برای هر مستعمره‌نشین {IDEOMEMBER} فعلی و پیوسته انتظار می‌رود.</RitualBlindingTriggerExtraDesc>
+  <RitualBlindingTriggerExtraDesc>کور کردن برای هر مستعمارگر {IDEOMEMBER} فعلی و پیوسته انتظار می‌رود،</RitualBlindingTriggerExtraDesc>
   
   <!-- EN: Everyone participating in the ritual gained a one-day work focus buff ({PERCENTAGE} global work speed)! -->
   <RitualOutcomeExtraDesc_DancePartyWorkFocus>همه شرکت‌کنندگان در مراسم یک روز تقویت تمرکز کاری ({PERCENTAGE} سرعت کار جهانی) به دست آوردند!</RitualOutcomeExtraDesc_DancePartyWorkFocus>
@@ -253,7 +253,7 @@
   <!-- EN: Requires any of memes -->
   <RitualAttachedRewardRequiredMemeAny>نیاز به هر یک از میم‌ها</RitualAttachedRewardRequiredMemeAny>
   <!-- EN: Requires {0} faction -->
-  <RitualAttachedRewardRequiredFaction>نیاز به جناح {0}</RitualAttachedRewardRequiredFaction>
+  <RitualAttachedRewardRequiredFaction>نیاز به گروه {0}</RitualAttachedRewardRequiredFaction>
   <!-- EN: positive -->
   <RitualAttachedOutcomes_Positive>مثبت</RitualAttachedOutcomes_Positive>
   <!-- EN: negative -->
@@ -303,9 +303,9 @@
   <!-- EN: For slave use -->
   <ForSlaveUse>برای استفاده برده</ForSlaveUse>
   <!-- EN: If you sell someone to any faction besides their own, they become slaves. -->
-  <SellingAsSlave>اگر کسی را به جناح دیگری غیر از جناح خودش بفروشید، برده می‌شود.</SellingAsSlave>
+  <SellingAsSlave>اگر کسی را به گروه دیگری غیر از گروه خودش بفروشید، او برده می‌شود.</SellingAsSlave>
   <!-- EN: If you sell someone to their own faction, they are ransomed and not enslaved. -->
-  <SellingAsRansom>اگر کسی را به جناح خودش بفروشید، باج گرفته می‌شود و برده نمی‌شود.</SellingAsRansom>
+  <SellingAsRansom>اگر کسی را به گروه خودش بفروشید، باج گرفته می‌شود و استعمارگر نمی‌شود.</SellingAsRansom>
 
   <!-- EN: We are {0} -->
   <MemeGoodwillImpact_Player>ما {0} هستیم</MemeGoodwillImpact_Player>
@@ -335,7 +335,7 @@
   <!-- EN: Has role in rituals -->
   <RoleRitualsLabel>نقش در مراسم دارد</RoleRitualsLabel>
   <!-- EN: This role becomes active when your faction has {1} {0}. It becomes inactive when your faction has only {3} {2}. -->
-  <RoleBelieverCountDesc>این نقش زمانی فعال می‌شود که جناح شما {1} {0} داشته باشد. زمانی که جناح شما فقط {3} {2} داشته باشد، غیرفعال می‌شود.</RoleBelieverCountDesc>
+  <RoleBelieverCountDesc>این نقش زمانی فعال می‌شود که گروه شما {1} {0} داشته باشد. زمانی که گروه شما فقط {3} {2} داشته باشد، غیرفعال می‌شود.</RoleBelieverCountDesc>
   <!-- EN: Raised by {0} levels. -->
   <RoleExpectationOffset>به میزان {0} سطح افزایش یافته است.</RoleExpectationOffset>
   <!-- EN: The {0} has higher expectations. -->
@@ -392,11 +392,11 @@
 
   <!-- Slave interaction -->
   <!-- EN: The slave will leave the map on foot and return to their home faction, {0}. -->
-  <EmancipateNonCololonistWithFactionTooltip>برده پیاده نقشه را ترک کرده و به جناح خانگی خود، {0}، باز خواهد گشت.</EmancipateNonCololonistWithFactionTooltip>
+  <EmancipateNonCololonistWithFactionTooltip>برده پیاده نقشه را ترک کرده و به گروه خانگی خود، {0}، باز خواهد گشت.</EmancipateNonCololonistWithFactionTooltip>
   <!-- EN: The slave will leave on foot and exit the map. -->
   <EmancipateNonCololonistWithoutFactionTooltip>برده پیاده نقشه را ترک کرده و خارج خواهد شد.</EmancipateNonCololonistWithoutFactionTooltip>
   <!-- EN: The slave will return to being a colonist. -->
-  <EmancipateCololonistTooltip>برده به مستعمره‌نشین بودن باز خواهد گشت.</EmancipateCololonistTooltip>
+  <EmancipateCololonistTooltip>برده به استعمارگر باز خواهد گشت.</EmancipateCololonistTooltip>
 
   <!-- EN: You've stayed in the village too long. The people of {FACTION_name} are attacking! -->
   <WorshippedTerminalFactionBecameHostileTimed>شما بیش از حد در روستا مانده‌اید. مردم {FACTION_name} در حال حمله هستند!</WorshippedTerminalFactionBecameHostileTimed>
@@ -421,7 +421,7 @@
   <RitualPredictedOutcomeDescNumDrums>طبل‌ها</RitualPredictedOutcomeDescNumDrums>
 
   <!-- EN: Using ritual spot causes {0} mood bonus reduction for all participants. -->
-  <RitualPredictedOutcomeDescEffectRitualSpotMoodReduction>استفاده از نقطه مراسم باعث کاهش {0} پاداش خلق و خو برای همه شرکت‌کنندگان می‌شود.</RitualPredictedOutcomeDescEffectRitualSpotMoodReduction>
+  <RitualPredictedOutcomeDescEffectRitualSpotMoodReduction>استفاده از نقطه مراسم باعث کاهش {0} در روحیه برای همه شرکت‌کنندگان می‌شود.</RitualPredictedOutcomeDescEffectRitualSpotMoodReduction>
 
   <!-- EN: Any of these -->
   <RitualOutcomeLabelAnyOfThese>هر یک از این‌ها</RitualOutcomeLabelAnyOfThese>
@@ -542,11 +542,11 @@
   <RoleEffectGiveThoughtOnTended>ایجاد فکر</RoleEffectGiveThoughtOnTended>
 
   <!-- EN: Assign colonists to your ideoligion -->
-  <AssignColonists>اختصاص مستعمره‌نشینان به ایدئولوژی شما</AssignColonists>
+  <AssignColonists>اختصاص استعمارگران به آیین شما</AssignColonists>
   <!-- EN: Remove new ideoligion -->
-  <RemoveNewIdeoligion>حذف ایدئولوژی جدید</RemoveNewIdeoligion>
+  <RemoveNewIdeoligion>حذف آیین جدید</RemoveNewIdeoligion>
   <!-- EN: Make this your primary ideoligion -->
-  <MakeIdeoligionPrimary>این را ایدئولوژی اصلی خود قرار دهید</MakeIdeoligionPrimary>
+  <MakeIdeoligionPrimary>این آیین را به آیین اصلی خود تبدیل کنید</MakeIdeoligionPrimary>
 
   <!-- Archonexus -->
   <!-- EN: You've invoked the archonexus core. The world fills with a blinding light and time seems to slow...\n\n -->
@@ -554,7 +554,7 @@
   <!-- EN: The machine god has noticed you. Nobody can predict what happens next. It may destroy you, or communicate with you directly, or transport your consciousness to another plane of reality.\n\nYou sense a vast, inhuman structure of infinite fractal complexity flowing into your mind. Time and scale begin to dissolve. It's terrifying. It's beautiful... -->
   <GameOverArchotechInvokedEnding>خدای ماشین شما را متوجه شده است. هیچ‌کس نمی‌تواند پیش‌بینی کند چه اتفاقی خواهد افتاد. ممکن است شما را نابود کند، یا مستقیماً با شما ارتباط برقرار کند، یا آگاهی شما را به سطح دیگری از واقعیت منتقل کند.\n\nشما ساختاری عظیم و غیرانسانی با پیچیدگی فراکتالی بی‌نهایت را حس می‌کنید که به ذهن شما جریان می‌یابد. زمان و مقیاس شروع به حل شدن می‌کنند. وحشتناک است. زیبا است...</GameOverArchotechInvokedEnding>
   <!-- EN: These colonists have transcended:\n\n{0} -->
-  <GameOverColonistsTranscended>این مستعمره‌نشینان تعالی یافته‌اند:\n\n{0}</GameOverColonistsTranscended>
+  <GameOverColonistsTranscended>این استعمارگران تعالی یافته‌اند:\n\n{0}</GameOverColonistsTranscended>
   <!-- EN: An archonexus map part -->
   <Reward_ArchonexusMapPart>بخشی از نقشه آرکونکسوس</Reward_ArchonexusMapPart>
   <!-- EN: Archonexus map part {0}/{1} -->
@@ -571,7 +571,7 @@
   <SupplySatellite>ماهواره تأمین</SupplySatellite>
 
   <!-- EN: Colonist is not willing to extract skull from corpse (missing pro-skullspike precept) -->
-  <CannotExtractSkull>مستعمره‌نشین مایل به استخراج جمجمه از جسد نیست (اصل طرفدار میخ جمجمه وجود ندارد)</CannotExtractSkull>
+  <CannotExtractSkull>استعمارگر مایل به استخراج جمجمه از جسد نیست (اصل طرفدار میخ جمجمه وجود ندارد)</CannotExtractSkull>
   <!-- EN: Preview the ritual ambience sound -->
   <TipPreviewRitualAmbienceSound>پیش‌نمایش صدای محیط مراسم</TipPreviewRitualAmbienceSound>
 

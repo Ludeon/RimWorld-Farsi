@@ -116,12 +116,12 @@
     <li>questName(animalCount==1)->[AdjectiveBadass] [beast]</li>
     <li>questName(animalCount>=2)->[AdjectiveBadass] [beasts]</li>
     <li>questName(animalCount>=2)->[AdjectiveBadass] [beasts]</li>
-    <li>جانور(p=4)->[animalKind_label]</li>
-    <li>جانور->جانور</li>
-    <li>جانور->حیوان</li>
-    <li>جانوران(p=4)->[animalKind_labelPlural]</li>
-    <li>جانوران->جانوران</li>
-    <li>جانوران->حیوانات</li>
+    <li>beast(p=4)->[animalKind_label]</li>
+    <li>beast->جانور</li>
+    <li>beast->حیوان</li>
+    <li>beasts(p=4)->[animalKind_labelPlural]</li>
+    <li>beasts->جانوران</li>
+    <li>beasts->حیوانات</li>
   </ThreatReward_Manhunters_ItemPod.questNameRules.rulesStrings>
   <!-- EN: {BASETEXT}\n\n[manhunterArrivalLetterEnd] -->
   <ThreatReward_Manhunters_ItemPod.LetterTextManhunterArrival.slateRef>{BASETEXT}\n\n[manhunterArrivalLetterEnd]</ThreatReward_Manhunters_ItemPod.LetterTextManhunterArrival.slateRef>
@@ -145,11 +145,11 @@
     <li>questDescription(askerIsNull==true)->یک معامله گر از همین نزدیکی تماس می‌گیرد. [threat] او را شکار می‌کنند! او از شما می‌خواهد به آنها علامت بدهید و آنها را به سمت [map_definite] بکشید تا بتواند فرار کند.\n\nاگر سیگنال را ارسال کنید، [askerEnemies] سایتی را در نزدیکی شما فعال می‌کند تا شما را آزار دهد. [site/allSitePartsDescriptions] این سایت باقی خواهد ماند تا زمانی که شما آن را نابود کنید.</li>
     <li>questDescription(asker_factionLeader==True)->[asker_nameFull]، [asker_faction_leaderTitle] از [asker_faction_name]، از شما کمک می‌خواهد. [askerEnemies] شهرک های [asker_possessive] را مورد آزار و اذیت قرار داده است. [asker_pronoun] از شما با استفاده از سیگنال‌ها کمک می‌خواهد تا آنها را به سمت [map_definite] بکشاند و از افراد [asker_possessive] دور کند.\n\nاگر [asker_pronoun] این کار را انجام دهد، [askerEnemies] سایتی را در نزدیکی شما فعال می‌کند تا شما را آزار دهد. [site/allSitePartsDescriptions] این سایت باقی خواهد ماند تا زمانی که آن را نابود کنید.</li>
     <li>questDescription(asker_royalInCurrentFaction==True)->[asker_nameFull]، یک [asker_royalTitleInCurrentFaction] از [asker_faction_name]، در نزدیکی [map_definite] در حال حرکت است. [asker_pronoun] توسط [threat] دنبال می‌شود و از شما کمک می‌خواهد با استفاده از سیگنال‌ها آنها را به سمت [map_definite] بکشاند.\n\nاگر این کار را انجام دهید، [askerEnemies] سایتی را در نزدیکی شما فعال می‌کند تا شما را آزار دهد. [site/allSitePartsDescriptions] این سایت باقی خواهد ماند تا زمانی که شما آن را نابود کنید.</li>
-    <li>تهدید(اولویت=1,سایت/Outpost_exists==True)->[site/enemyFaction_pawnsPlural] از [site/enemyFaction_name]</li>
-    <li>تهدید(اولویت=1,site/MechCluster_exists==True)->مکانوئیدها</li>
-    <li>تهدید(اولویت=1,site/SleepingMechanoids_exists==True)->مکانوئیدها</li>
-    <li>تهدید->دشمنان [asker_possessive]</li>
-    <li>تهدید(اولویت=-1)->دشمنان او</li>
+    <li>threat(priority=1,site/Outpost_exists==True)->[site/enemyFaction_pawnsPlural] از [site/enemyFaction_name]</li>
+    <li>threat(priority=1,site/MechCluster_exists==True)->مکانوئیدها</li>
+    <li>threat(priority=1,site/SleepingMechanoids_exists==True)->مکانوئیدها</li>
+    <li>threat->دشمنان [asker_possessive]</li>
+    <li>threat(priority=-1)->دشمنان او</li>
     <li>askerEnemies(priority=1,site/Outpost_exists==True)->[site/enemyFaction_name]</li>
     <li>askerEnemies(priority=1,site/MechCluster_exists==True)->مکانوئیدها</li>
     <li>askerEnemies(priority=1,site/SleepingMechanoids_exists==True)->مکانوئیدها</li>

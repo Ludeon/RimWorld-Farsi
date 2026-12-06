@@ -168,7 +168,7 @@
   -->
   <Hospitality_Refugee.questDescriptionRules.rulesStrings>
     <li>offer(lodgerCount==1)->ارائه می‌دهد</li>
-    <li>پیشنهاد(lodgerCount>=2)->پیشنهاد</li>
+    <li>offer(lodgerCount>=2)->پیشنهاد</li>
     <li>lodgersPronoun(lodgerCount==1)->[asker_pronoun]</li>
     <li>lodgersPronoun(lodgerCount>=2)->آنها</li>
     <li>lodgersPreposition(lodgerCount==1)->[asker_objective] خودش</li>

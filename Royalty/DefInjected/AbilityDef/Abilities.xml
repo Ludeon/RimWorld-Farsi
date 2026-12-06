@@ -44,12 +44,12 @@
   <!-- EN: neural heat dump -->
   <EntropyDump.label>دست‌برداری حرارت عصبی</EntropyDump.label>
   <!-- EN: Instantly dump all your neural heat into someone else. As a side-effect, the target will fall into a debilitating but non-damaging coma for about a day. The target must actively accept the psychic invasion, so only conscious allies can be targeted. -->
-  <EntropyDump.description>تمام حرارت عصبی خود را به هدف دیگر می‌ریزید؛ هدف به‌مدت یک روز در کما می‌ماند.</EntropyDump.description>
+  <EntropyDump.description>بلافاصله تمام انرژی ذهنی خود را به شخص دیگری منتقل کنید. به عنوان یک عوارض جانبی، هدف دچار یک حالت بیهوشی آسیب‌زا اما غیر کشنده به مدت حدود یک روز می‌شود. هدف باید به طور فعال از این حمله ذهنی استقبال کند، بنابراین فقط متحدان آگاه می‌توانند هدف قرار گیرند.</EntropyDump.description>
   
   <!-- EN: farskip -->
   <Farskip.label>پرش دور</Farskip.label>
   <!-- EN: Skip the caster, along with anyone standing near them, to an ally at a distant location. This can send people far across the planet, but only works if there is a willing ally on the other side to use as a navigation beacon. The skipped people will always appear near a random ally on the target map. -->
-  <Farskip.description>جادوگر و اطرافیانش را به متحد دوردست می‌فرستد؛ بازگشت نزدیک به یک متحد تصادفی در نقشه هدف.</Farskip.description>
+  <Farskip.description>افراد را، همراه با هر کسی که در نزدیکی آنها باشد، به یک متحد در یک مکان دورتر منتقل کنید. این می‌تواند افراد را در سراسر سیاره منتقل کند، اما فقط زمانی کار می‌کند که یک متحد داوطلب در طرف دیگر برای استفاده به عنوان یک نقطه مرجع وجود داشته باشد. افراد منتقل شده همیشه در نزدیکی یک متحد تصادفی در نقشه هدف ظاهر می‌شوند.</Farskip.description>
   
   <!-- EN: flashstorm -->
   <Flashstorm.label>طوفان نورانی</Flashstorm.label>
@@ -79,7 +79,7 @@
   <!-- EN: neuroquake -->
   <Neuroquake.label>زلزله عصبی</Neuroquake.label>
   <!-- EN: Find a discontinuity in the psychic field and unfold it, releasing a massive amount of psychic energy. Every creature in range but outside of the safe, inner, circle will be driven violently insane. Casting this takes 12 seconds of meditation, and afterwards, the caster will go into a five-day psychic coma. The disturbing neuroquake echoes will inflict pain on everyone for many kilometers around, causing diplomatic consequences with all factions. -->
-  <Neuroquake.description>یک ناپیوستگی در میدان روانی ایجاد می‌کند که انرژی عظیم روانی آزاد می‌کند؛ همه خارج از دایره امن دیوانه می‌شوند. بعد از کست ۱۲ ثانیه، جمجمهٔ روانی ۵ روز.</Neuroquake.description>
+  <Neuroquake.description>یک ناهنجاری در میدان ذهنی را پیدا کرده و آن را باز کنید، و مقدار زیادی انرژی ذهنی آزاد کنید. هر موجودی در محدوده، اما خارج از دایره امن و داخلی، به شدت دیوانه خواهد شد. اجرای این طلسم به 12 ثانیه مدیتیشن نیاز دارد، و پس از آن، طلسم‌گذار به یک حالت کما ذهنی به مدت 5 روز فرو می‌رود. این ارتعاشات ناخوشایند عصبی، درد را برای همه در اطراف ایجاد می‌کند و پیامدهای دیپلماتیک با تمام گروه‌ها به همراه خواهد داشت.</Neuroquake.description>
   <!-- EN: If you use neuroquake, everyone in this region will feel the neuroquake echo, you will lose goodwill with every non-hostile faction.\n\nNeuroquake takes 12 seconds to cast, and cannot be interrupted. When complete, the caster will fall into a psychic coma for 5 days.\n\nEveryone in range except those in a small circle around the caster will be affected.\n\nDo you really want to cast neuroquake? -->
   <Neuroquake.confirmationDialogText>آیا مطمئنید که می‌خواهید زلزله عصبی را اجرا کنید؟ این کار تمام روابط مثبت با فکش‌های غیر‌دشمن را کاهش می‌دهد و ۵ روز کما روانی برای شما به‌هم می‌انجامد.</Neuroquake.confirmationDialogText>
   
@@ -106,7 +106,7 @@
   <!-- EN: throne speech -->
   <Speech.label>سخنرانی</Speech.label>
   <!-- EN: Initiate a speech from the throne. All colonists will come and listen. If it goes well, listeners will feel inspired, and gain respect for the speaker. If it goes poorly, the speech will do social damage. The outcome depends on the speaker's social abilities. -->
-  <Speech.description>سخنرانی از تخت؛ تمام مستعمره‌نشینان می‌آیند و گوش می‌دهند؛ موفقیت به توانایی‌های اجتماعی سخنران بستگی دارد.</Speech.description>
+  <Speech.description>شروع یک سخنرانی از تاج و تخت. همه استعمارگران خواهند آمد و گوش خواهند داد. اگر خوب پیش برود، شنوندگان الهام خواهند گرفت و احترام خود را نسبت به سخنران پیدا خواهند کرد. اما اگر بد پیش برود، سخنرانی آسیب‌های اجتماعی ایجاد خواهد کرد. نتیجه، به توانایی‌های اجتماعی سخنران بستگی دارد.</Speech.description>
   
   <!-- EN: stun -->
   <Stun.label>غیرفعال‌سازی</Stun.label>
@@ -141,7 +141,7 @@
   <!-- EN: word of love -->
   <WordOfLove.label>کلام عشق</WordOfLove.label>
   <!-- EN: Speak about someone's romantic virtues while using psychic suggestion to implant romantic desire in the listener. For days afterward, the listener will feel psychically-induced romantic attraction towards the other person. This greatly increases opinion and makes them much more likely to attempt romantic advances and marriage proposals if they get the chance. This power can be used to connect two other people, induce love for the caster, or force oneself to love another. -->
-  <WordOfLove.description>کلمات دربارهٔ فضیلت‌های رمانتیک؛ عشق روانی به شخص دیگر القا می‌کند؛ نظرات را بالا می‌برد و احتمال ازدواج را افزایش می‌دهد.</WordOfLove.description>
+  <WordOfLove.description>در مورد ویژگی‌های عاشقانه یک فرد صحبت کنید و از طریق پیشنهادهای ذهنی، تمایل عاشقانه را در شنونده ایجاد کنید. بعد از چند روز، شنونده احساس کشش عاشقانه نسبت به آن شخص را به دلیل تاثیرات ذهنی خواهد داشت. این موضوع، نظر را به شدت افزایش می‌دهد و احتمال تلاش برای پیشرفت‌های عاشقانه و درخواست‌های ازدواج را در صورت فراهم شدن فرصت، بسیار بیشتر می‌کند. این قدرت می‌تواند برای ایجاد ارتباط بین دو نفر، ایجاد عشق برای خود، یا اجبار خود برای دوست داشتن دیگری، استفاده شود.</WordOfLove.description>
   
   <!-- EN: word of serenity -->
   <WordOfSerenity.label>کلام آرامش</WordOfSerenity.label>

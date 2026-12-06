@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Tool -->
@@ -139,7 +139,7 @@
   <!-- EN: Attack -->
   <StatsReport_NonToolAttack>حمله</StatsReport_NonToolAttack>
   <!-- EN: Ideoligion -->
-  <StatsReport_Ideoligion>ایدئولوژی</StatsReport_Ideoligion>
+  <StatsReport_Ideoligion>آیین</StatsReport_Ideoligion>
   <!-- EN: Multiplier for malnutrition {0} -->
   <StatsReport_Malnutrition>ضریب برای سوءتغذیه {0}</StatsReport_Malnutrition>
   <!-- EN: Optimal room -->
@@ -167,7 +167,7 @@
   <!-- EN: Age -->
   <Stat_Age_Label>سن</Stat_Age_Label>
   <!-- EN: Different sources of recreation satisfy different recreation types. Colonists become bored of doing the same recreation type repeatedly, so it is important to provide a variety of recreation sources with different recreation types. -->
-  <Stat_RecreationType_Desc>منابع مختلف تفریح انواع مختلفی از تفریح را برآورده می‌کنند. مهاجران از انجام مکرر یک نوع تفریح خسته می‌شوند، بنابراین مهم است که منابع تفریحی متنوعی با انواع تفریح مختلف فراهم کنید.</Stat_RecreationType_Desc>
+  <Stat_RecreationType_Desc>منابع مختلف تفریح نیازهای متفاوتی را برآورده می‌کنند. استعمارگران از انجام مکرر یک نوع تفریح خسته می‌شوند، بنابراین فراهم کردن منابع تفریحی متنوع از اهمیت زیادی برخوردار است.</Stat_RecreationType_Desc>
   <!-- EN: All recreation types -->
   <Stat_JoyKind_AllTypes>تمام انواع تفریح</Stat_JoyKind_AllTypes>
   <!-- EN: Mined item -->
@@ -563,7 +563,7 @@
   <!-- EN: This content came from the official expansion -->
   <Stat_Source_OfficialExpansionReport>این محتوا از بسته الحاقی رسمی آمده است</Stat_Source_OfficialExpansionReport>
   <!-- EN: This content came from the mod -->
-  <Stat_Source_ModReport>این محتوا از مود آمده است</Stat_Source_ModReport>
+  <Stat_Source_ModReport>این محتوا از این ماد آمده است</Stat_Source_ModReport>
 
   <!-- EN: Contained book beauty -->
   <ContainedBookBeauty>زیبایی کتاب موجود</ContainedBookBeauty>

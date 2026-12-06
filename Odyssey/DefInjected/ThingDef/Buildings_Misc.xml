@@ -33,21 +33,21 @@
   <AncientGravEngine.comps.CompInspectString.inspectString>شامل: Gravcore</AncientGravEngine.comps.CompInspectString.inspectString>
   
   <!-- EN: ancient grav reactor -->
-  <AncientGravReactor.label>راکتور grav باستانی</AncientGravReactor.label>
+  <AncientGravReactor.label>واحدهای قدیمی تولید انرژی هسته‌ای</AncientGravReactor.label>
   <!-- EN: An ancient generator powered by a gravcore. Once capable of producing massive amounts of power, it has now fallen into disrepair. The reactor containment shield is leaking, causing toxic fallout to blanket the whole region.\n\nHack or destroy the reactor to obtain a gravcore. Be warned, it may explode if damaged. -->
   <AncientGravReactor.description>یک ژنراتور باستانی که توسط گراوکور کار می‌کرد. زمانی که قادر به تولید مقادیر انبوه نیرو بود، اکنون از بین رفته است. سپر محفظه راکتور در حال نشت است و باعث می‌شود که ریزش سمی کل منطقه را بپوشاند.\n\nراکتور را هک یا نابود کنید تا یک هسته گرانشی به دست آورید. هشدار داده شود، در صورت آسیب ممکن است منفجر شود.</AncientGravReactor.description>
   <!-- EN: Gravcore obtained -->
-  <AncientGravReactor.comps.CompHackable.destroyedLetterLabel>Gravcore به دست آمد</AncientGravReactor.comps.CompHackable.destroyedLetterLabel>
+  <AncientGravReactor.comps.CompHackable.destroyedLetterLabel>گراف‌کور به دست آمد.</AncientGravReactor.comps.CompHackable.destroyedLetterLabel>
   <!-- EN: You've obtained a gravcore from the ancient reactor.\n\nThe reactor is shutting down and the toxic fallout is already beginning to clear. -->
   <AncientGravReactor.comps.CompHackable.destroyedLetterText>شما یک هسته گرانشی از راکتور باستانی به دست آورده اید.\n\nرآکتور در حال خاموش شدن است و ریزش سمی از قبل شروع به پاک شدن کرده است.</AncientGravReactor.comps.CompHackable.destroyedLetterText>
   <!-- EN: Gravcore obtained -->
-  <AncientGravReactor.comps.CompHackable.hackedLetterLabel>Gravcore به دست آمد</AncientGravReactor.comps.CompHackable.hackedLetterLabel>
+  <AncientGravReactor.comps.CompHackable.hackedLetterLabel>گراف‌کور به دست آمد.</AncientGravReactor.comps.CompHackable.hackedLetterLabel>
   <!-- EN: You've obtained a gravcore from the ancient reactor.\n\nThe reactor is shutting down and the toxic fallout is already beginning to clear. -->
   <AncientGravReactor.comps.CompHackable.hackedLetterText>شما یک هسته گرانشی از راکتور باستانی به دست آورده اید.\n\nرآکتور در حال خاموش شدن است و ریزش سمی از قبل شروع به پاک شدن کرده است.</AncientGravReactor.comps.CompHackable.hackedLetterText>
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_definite}. -->
   <AncientGravReactor.comps.CompHackable.hackedMessage>{HACKER_labelShort} هک {SUBJECT_definite} را به پایان رساند.</AncientGravReactor.comps.CompHackable.hackedMessage>
   <!-- EN: Hack to obtain gravcore. -->
-  <AncientGravReactor.comps.CompHackable.notHackedInspectString>هک برای بدست آوردن gravcore.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
+  <AncientGravReactor.comps.CompHackable.notHackedInspectString>برای به دست آوردن گراو کر، هک کنید.</AncientGravReactor.comps.CompHackable.notHackedInspectString>
   <!-- EN: Ancient reactor -->
   <AncientGravReactor.comps.CompLetterOnRevealed.label>راکتور باستانی</AncientGravReactor.comps.CompLetterOnRevealed.label>
   <!-- EN: You've discovered the ancient grav reactor. Hack it or destroy it to obtain a gravcore and end the toxic fallout.\n\nBe warned, it may explode if damaged. -->
@@ -108,14 +108,14 @@
   <!-- EN: An ancient terraforming device powered by a gravcore. It has begun to malfunction, causing temperatures to plummet.\n\nDestroy the terraformer to obtain a gravcore. -->
   <AncientTerraformer.description>یک دستگاه زمین‌سازی باستانی که توسط یک هسته گراو کار می‌کند. شروع به عملکرد نادرست کرده و باعث کاهش شدید دما شده است.</AncientTerraformer.description>
   <!-- EN: Contains: Gravcore -->
-  <AncientTerraformer.comps.CompInspectString.inspectString>شامل: Gravcore</AncientTerraformer.comps.CompInspectString.inspectString>
+  <AncientTerraformer.comps.CompInspectString.inspectString>شامل: گراو کر</AncientTerraformer.comps.CompInspectString.inspectString>
   <!-- EN: Ancient terraformer -->
   <AncientTerraformer.comps.CompLetterOnRevealed.label>زمین ساز باستانی</AncientTerraformer.comps.CompLetterOnRevealed.label>
   <!-- EN: You've discovered the malfunctioning terraformer. Destroy it to obtain a gravcore and end the deep freeze. -->
   <AncientTerraformer.comps.CompLetterOnRevealed.text>شما ترافرمر خراب را کشف کرده اید. آن را از بین ببرید تا یک گراوکر به دست آورید و به انجماد عمیق پایان دهید.</AncientTerraformer.comps.CompLetterOnRevealed.text>
   
   <!-- EN: ancient transport pod -->
-  <AncientTransportPod.label>غلاف حمل و نقل باستانی</AncientTransportPod.label>
+  <AncientTransportPod.label>غلاف حمل‌ونقل باستانی</AncientTransportPod.label>
   <!-- EN: An ancient cargo pod capable of carrying people, animals, and items. It's still in working condition. -->
   <AncientTransportPod.description>غلاف باری باستانی که قادر به حمل انسان، حیوانات و اقلام است. هنوز در شرایط کار است.</AncientTransportPod.description>
   
@@ -138,7 +138,7 @@
   <!-- EN: cerebrex core -->
   <CerebrexCore.label>هسته سربرکس</CerebrexCore.label>
   <!-- EN: The thinking mind of the mechanoid swarm. The cerebrex core commands mechanoids across the entire planet.\n\nAt its heart is an AI persona core that knows, thinks, and believes that it must kill every human on this planet. In one sense, this impulse is a command programmed by a human military leader aeons ago. In another sense, it is cold seething hatred. Either way, if you liberate the AI persona you can reset its desire and use it for other purposes.\n\nThe structure is protected by nearby stabilizers. Destroy all cerebrex stabilizers to access it. -->
-  <CerebrexCore.description>ذهن متفکر ازدحام مکانیکی. هسته سربرکس به مکانوئیدها در سراسر سیاره فرمان می‌دهد.\n\nدر قلب آن یک هسته شخصیت هوش مصنوعی وجود دارد که می‌داند، فکر می‌کند و معتقد است که باید همه انسان های این سیاره را بکشد. به یک معنا، این انگیزه فرمانی است که سال‌ها پیش توسط یک رهبر نظامی انسانی برنامه ریزی شده است. به تعبیری دیگر، تنفر جوشان سرد است. در هر صورت، اگر شخصیت هوش مصنوعی را آزاد کنید، می‌توانید تمایل آن را بازنشانی کنید و از آن برای مقاصد دیگر استفاده کنید.\n\nاین ساختار توسط تثبیت‌کننده‌های نزدیک محافظت می‌شود. تمام تثبیت کننده های سربرکس را برای دسترسی به آن نابود کنید.</CerebrexCore.description>
+  <CerebrexCore.description>ذهن متفکر ازدحام مکانیکی. هسته سربرکس به مکانویدها در سراسر سیاره فرمان می‌دهد.\n\nدر قلب آن یک هسته شخصیت هوش مصنوعی وجود دارد که می‌داند، فکر می‌کند و معتقد است که باید همه انسان‌های این سیاره را بکشد. به یک معنا، این انگیزه فرمانی است که سال‌ها پیش توسط یک رهبر نظامی انسانی برنامه ریزی شده است. به تعبیری دیگر، تنفر جوشان سرد است. در هر صورت، اگر شخصیت هوش مصنوعی را آزاد کنید، می‌توانید تمایل آن را بازنشانی کنید و از آن برای مقاصد دیگر استفاده کنید.\n\nاین ساختار توسط تثبیت‌کننده‌های نزدیک محافظت می‌شود. تمام تثبیت کننده‌های سربرکس را برای دسترسی به آن نابود کنید.</CerebrexCore.description>
   <!-- EN: Inspect the core. -->
   <CerebrexCore.comps.CompCerebrexCore.activateDescString>هسته را بررسی کنید.</CerebrexCore.comps.CompCerebrexCore.activateDescString>
   <!-- EN: Inspect... -->
@@ -182,7 +182,7 @@
   <!-- EN: mechanoid drop pod -->
   <MechanoidDropPod.label>غلاف سقوط مکانیکی</MechanoidDropPod.label>
   <!-- EN: A launchable cargo pod intended to carry mechanoids. It is also usable for people, animals, and items. -->
-  <MechanoidDropPod.description>یک غلاف بار قابل پرتاب که برای حمل مکانوئیدها در نظر گرفته شده است. همچنین برای افراد، حیوانات و اقلام قابل استفاده است.</MechanoidDropPod.description>
+  <MechanoidDropPod.description>یک کپسول حمل‌ونقل قابل پرتاب که برای حمل مکانویدها در نظر گرفته شده است. همچنین برای افراد، حیوانات و اقلام قابل استفاده است.</MechanoidDropPod.description>
   
   <!-- EN: mechanoid processor -->
   <MechanoidProcessor.label>پردازنده مکانیکی</MechanoidProcessor.label>
@@ -219,7 +219,7 @@
   <!-- EN: A node that coordinates signals across a planet-wide mechanoid communication network. The command signals originate at the mechhive - the center of mechanoid intelligence. -->
   <MechRelay_Crashed.description>گره‌ای که سیگنال‌ها را در سراسر یک شبکه ارتباطی مکانیکی در سطح سیاره هماهنگ می‌کند. سیگنال های فرمان از mechhive سرچشمه می‌گیرند - مرکز هوش مکانیکی.</MechRelay_Crashed.description>
   <!-- EN: Contains: Gravcore -->
-  <MechRelay_Crashed.comps.CompInspectString.inspectString>شامل: Gravcore</MechRelay_Crashed.comps.CompInspectString.inspectString>
+  <MechRelay_Crashed.comps.CompInspectString.inspectString>شامل: هسته گرانشی</MechRelay_Crashed.comps.CompInspectString.inspectString>
   
   <!-- EN: relay stabilizer -->
   <MechStabilizer.label>تثبیت کننده رله</MechStabilizer.label>

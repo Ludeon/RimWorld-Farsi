@@ -99,31 +99,31 @@
     <li>r_name->[ConceptBadass] [groupname]</li>
   -->
   <NamerFactionPirate.rulePack.rulesStrings>
-    <li>r_name->[AnimalBadass]ها</li>
+    <li>r_name->[AnimalBadass]‌ها</li>
     <li>r_name->مردان [AnimalBadass]</li>
-    <li>r_name->[AnimalBadass]های [ConceptBadass]</li>
-    <li>r_name->[PersonBadass]های [ConceptBadass]</li>
-    <li>r_name->[PersonBadass]ها</li>
-    <li>r_name->[Enemy]ها</li>
+    <li>r_name->[AnimalBadass]‌های [ConceptBadass]</li>
+    <li>r_name->[PersonBadass]‌های [ConceptBadass]</li>
+    <li>r_name->[PersonBadass]‌ها</li>
+    <li>r_name->[Enemy]‌ها</li>
     <li>r_name->مردان [Weapon]</li>
-    <li>r_name->[Weapon]ها</li>
-    <li>r_name->[AnimalBadass]های [Weapon]</li>
-    <li>r_name->[Enemy]های [Weapon]</li>
-    <li>r_name->[Weapon]های [ColorBadass]</li>
-    <li>r_name->[AnimalBadass]های [ColorBadass]</li>
-    <li>r_name->[PersonBadass]های [ColorBadass]</li>
-    <li>r_name->[Enemy]های [ColorBadass]</li>
+    <li>r_name->[Weapon]‌ها</li>
+    <li>r_name->[AnimalBadass]‌های [Weapon]</li>
+    <li>r_name->[Enemy]‌های [Weapon]</li>
+    <li>r_name->[Weapon]‌های [ColorBadass]</li>
+    <li>r_name->[AnimalBadass]‌های [ColorBadass]</li>
+    <li>r_name->[PersonBadass]‌های [ColorBadass]</li>
+    <li>r_name->[Enemy]‌های [ColorBadass]</li>
     <li>r_name->[groupname] [PersonBadass]</li>
-    <li>r_name->[Enemy]های [Enemy]</li>
+    <li>r_name->[Enemy]‌های [Enemy]</li>
     <li>r_name->[groupname] [AdjectiveBadass]</li>
-    <li>r_name->[AnimalBadass]های [AdjectiveBadass]</li>
-    <li>r_name->[Enemy]های [AdjectiveBadass]</li>
-    <li>r_name->[PersonBadass]های [AdjectiveBadass]</li>
-    <li>r_name->[PersonAlly]های [ConceptBadass]</li>
+    <li>r_name->[AnimalBadass]‌های [AdjectiveBadass]</li>
+    <li>r_name->[Enemy]‌های [AdjectiveBadass]</li>
+    <li>r_name->[PersonBadass]‌های [AdjectiveBadass]</li>
+    <li>r_name->[PersonAlly]‌های [ConceptBadass]</li>
     <li>r_name(p=0.4)->خورندگان [Gore]</li>
-    <li>r_name->[Enemy]های [NamePerson]</li>
-    <li>r_name->[AnimalBadass]های [NamePerson]</li>
-    <li>r_name->[Weapon]های [NamePerson]</li>
+    <li>r_name->[Enemy]‌های [NamePerson]</li>
+    <li>r_name->[AnimalBadass]‌های [NamePerson]</li>
+    <li>r_name->[Weapon]‌های [NamePerson]</li>
     <li>r_name->[groupname] [Weapon]</li>
     <li>r_name->[groupname] [ConceptBadass]</li>
   </NamerFactionPirate.rulePack.rulesStrings>
@@ -239,29 +239,29 @@
     <li>townname_wordgen(p=2)->[SylE][SylE][townend]</li>
     <li>townname_wordgen->[TerrainFeature][townend]</li>
     <li>townname_wordgen->[topicalnoun][townend]</li>
-    <li>townend->ویل</li>
-    <li>townend->تاون</li>
-    <li>townend->هرست</li>
-    <li>townend->بورن</li>
-    <li>townend->براد</li>
-    <li>townend->دیل</li>
-    <li>townend->هوپ</li>
-    <li>townend->اینگ</li>
-    <li>townend->نس</li>
-    <li>townend->میر</li>
-    <li>townend->شاو</li>
-    <li>townend->ویک</li>
-    <li>townend->تون</li>
-    <li>townend->استون</li>
-    <li>townend->اوس</li>
-    <li>townend->دن</li>
-    <li>townend->تاس</li>
-    <li>townend->وود</li>
-    <li>townend->لند</li>
-    <li>townend->ورث</li>
-    <li>townend->رون</li>
-    <li>townend->رون</li>
-    <li>townend->ول</li>
+    <li>townend->ville</li>
+    <li>townend->town</li>
+    <li>townend->hurst</li>
+    <li>townend->bourne</li>
+    <li>townend->brad</li>
+    <li>townend->dale</li>
+    <li>townend->hope</li>
+    <li>townend->ing</li>
+    <li>townend->ness</li>
+    <li>townend->mere</li>
+    <li>townend->shaw</li>
+    <li>townend->wick</li>
+    <li>townend->ton</li>
+    <li>townend->ston</li>
+    <li>townend->os</li>
+    <li>townend->den</li>
+    <li>townend->tas</li>
+    <li>townend->wood</li>
+    <li>townend->land</li>
+    <li>townend->worth</li>
+    <li>townend->roon</li>
+    <li>townend->ron</li>
+    <li>townend->well</li>
   </NamerSettlementOutlander.rulePack.rulesStrings>
   
   <!-- EN:
@@ -326,27 +326,27 @@
     <li>townname_wordgen(p=2)->[SylE][SylE][SylE]</li>
     <li>townname_wordgen(p=2)->[SylE][townendevil]</li>
     <li>townname_wordgen(p=2)->[SylE][SylE][townendevil]</li>
-    <li>townendevil->واست</li>
-    <li>townendevil->وارگ</li>
-    <li>townendevil->ویکس</li>
-    <li>townendevil->تور</li>
-    <li>townendevil->تیر</li>
-    <li>townendevil->کات</li>
-    <li>townendevil->لوپ</li>
-    <li>townendevil->اوز</li>
-    <li>townendevil->اوزل</li>
-    <li>townendevil->لاچ</li>
-    <li>townendevil->لاک</li>
-    <li>townendevil->برن</li>
-    <li>townendevil->سیر</li>
-    <li>townendevil->شانک</li>
-    <li>townendevil->هرت</li>
-    <li>townendevil->واش</li>
-    <li>townendevil->وارگ</li>
-    <li>townendevil->وگ</li>
-    <li>townendevil->تات</li>
-    <li>townendevil->تارد</li>
-    <li>townendevil->تاد</li>
+    <li>townendevil->vast</li>
+    <li>townendevil->varg</li>
+    <li>townendevil->vix</li>
+    <li>townendevil->tor</li>
+    <li>townendevil->tear</li>
+    <li>townendevil->cut</li>
+    <li>townendevil->lop</li>
+    <li>townendevil->oze</li>
+    <li>townendevil->ozzle</li>
+    <li>townendevil->latch</li>
+    <li>townendevil->lock</li>
+    <li>townendevil->burn</li>
+    <li>townendevil->sear</li>
+    <li>townendevil->shank</li>
+    <li>townendevil->hurt</li>
+    <li>townendevil->vash</li>
+    <li>townendevil->warg</li>
+    <li>townendevil->wug</li>
+    <li>townendevil->thot</li>
+    <li>townendevil->thard</li>
+    <li>townendevil->thad</li>
   </NamerSettlementPirate.rulePack.rulesStrings>
   
   <!-- EN:

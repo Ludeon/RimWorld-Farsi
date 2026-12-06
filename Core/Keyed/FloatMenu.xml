@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Call {0} -->
@@ -25,7 +25,7 @@
   <!-- EN: Attack {1_labelShort} -->
   <Attack>حمله به {1_labelShort}</Attack>
   <!-- EN: Fire at {1_labelShort} -->
-  <FireAt>شلیک به {1_label}</FireAt>
+  <FireAt>شلیک به {1_labelShort}</FireAt>
   <!-- EN: Remove -->
   <Remove>زدودن</Remove>
 
@@ -50,7 +50,7 @@
   <!-- EN: cannot attack self -->
   <CannotAttackSelf>نمی‌توان به خود حمله کرد</CannotAttackSelf>
   <!-- EN: cannot attack faction ally -->
-  <CannotAttackSameFactionMember>نمی‌توان به متحد جناح حمله کرد</CannotAttackSameFactionMember>
+  <CannotAttackSameFactionMember>نمی‌توان به متحد گروه حمله کرد</CannotAttackSameFactionMember>
   <!-- EN: Incapable of firefighting. -->
   <IncapableOfFirefighting>قادر به اطفاء حریق نیست.</IncapableOfFirefighting>
 
@@ -58,9 +58,9 @@
   <OrderManThing>استفاده از {1_labelShort}</OrderManThing>
   
   <!-- EN: Melee attack {1_labelShort} -->
-  <MeleeAttack>حمله تن به تن به {1_label}</MeleeAttack>
+  <MeleeAttack>حمله تن‌به‌تن به {1_labelShort}</MeleeAttack>
   <!-- EN: Melee attack {1_labelShort} to death -->
-  <MeleeAttackToDeath>حمله تن به تن به {1_label} تا مرگ</MeleeAttackToDeath>
+  <MeleeAttackToDeath>حمله تن‌به‌تن به {1_labelShort} تا مرگ</MeleeAttackToDeath>
   <!-- EN: no path -->
   <NoPath>بدون مسیر</NoPath>
   <!-- EN: burying -->
@@ -169,11 +169,11 @@
   <!-- EN: tree marked for extraction -->
   <TreeMarkedForExtraction>درخت برای استخراج علامت‌گذاری شده است</TreeMarkedForExtraction>
   <!-- EN: angers faction -->
-  <AngersFaction>جناح را عصبانی می‌کند</AngersFaction>
+  <AngersFaction>گروه را خشمگین می‌کند</AngersFaction>
   <!-- EN: no body part -->
   <InstallImplantNoBodyPart>بدون اندام</InstallImplantNoBodyPart>
   <!-- EN: not a colonist -->
-  <InstallImplantNotAllowedForNonColonists>مهاجر نیست</InstallImplantNotAllowedForNonColonists>
+  <InstallImplantNotAllowedForNonColonists>استعمارگر نیست</InstallImplantNotAllowedForNonColonists>
   <!-- EN: already installed -->
   <InstallImplantAlreadyInstalled>قبلا نصب شده است</InstallImplantAlreadyInstalled>
   <!-- EN: requires an existing {0} -->
@@ -187,7 +187,7 @@
   <!-- EN: Upgrade {0} to level {1} -->
   <UpgradeImplant>ارتقاء {0} به سطح {1}</UpgradeImplant>
   <!-- EN: violation of faction ally -->
-  <SurgeryViolationFellowFactionMember>نقض متحد جناح</SurgeryViolationFellowFactionMember>
+  <SurgeryViolationFellowFactionMember>تجاوز به حریم متحد گروه</SurgeryViolationFellowFactionMember>
   <!-- EN: being carried by {0_labelShort} -->
   <BeingCarriedBy>توسط {0_labelShort} حمل می‌شود</BeingCarriedBy>
   <!-- EN: full -->
@@ -209,14 +209,14 @@
   <!-- EN: Arrest {0} -->
   <Arrest>دستگیری {0}</Arrest>
   <!-- EN: Try to arrest {1_labelShort} ({2} chance) -->
-  <TryToArrest>تلاش برای دستگیری {1_label} ({2} شانس)</TryToArrest>
+  <TryToArrest>تلاش برای دستگیری {1_labelShort} (شانس {2})</TryToArrest>
   <!-- EN: Cannot arrest -->
   <CannotArrest>نمی‌توان دستگیر کرد</CannotArrest>
   <!-- EN: {0} chance of arrest -->
   <ArrestChance>{0} شانس دستگیری</ArrestChance>
 
   <!-- EN: Capture {1_labelShort} -->
-  <Capture>دستگیری {1_label}</Capture>
+  <Capture>اسیر کردن {1_labelShort}</Capture>
   <!-- EN: capture {0_labelShort} -->
   <CaptureLower>دستگیری {0_labelShort}</CaptureLower>
   <!-- EN: Cannot capture -->
@@ -226,12 +226,12 @@
   <!-- EN: not recruitable -->
   <UnrecruitableNoFaction>قابل استخدام نیست</UnrecruitableNoFaction> 
   <!-- EN: Transfer {0_label} -->
-  <TransferEntity>انتقال {0_definite}</TransferEntity> 
+  <TransferEntity>انتقال {0_label}</TransferEntity> 
 
   <!-- EN: Rescue {1_labelShort} -->
-  <Rescue>نجات {1_label}</Rescue>
+  <Rescue>نجات {1_labelShort}</Rescue>
   <!-- EN: Put {1_labelShort} somewhere safe -->
-  <PutSomewhereSafe>گذاشتن {1_label} در جایی امن</PutSomewhereSafe>
+  <PutSomewhereSafe>گذاشتن {1_labelShort} در جایی امن</PutSomewhereSafe>
   <!-- EN: Taking {0_labelShort} to bed. -->
   <TakingToBed>بردن {0_labelShort} به تخت.</TakingToBed>
   <!-- EN: Cannot rescue -->
@@ -240,17 +240,17 @@
   <CannotRescuePawn>نمی‌توان {PAWN_labelShort} را نجات داد</CannotRescuePawn>
 
   <!-- EN: Carry {1_labelShort} to cryptosleep casket -->
-  <CarryToCryptosleepCasket>حمل {1_label} به کپسول کریپتوخواب</CarryToCryptosleepCasket>
+  <CarryToCryptosleepCasket>بردن {1_labelShort} به کپسول کریپتوخواب</CarryToCryptosleepCasket>
   <!-- EN: Cannot carry to cryptosleep casket -->
   <CannotCarryToCryptosleepCasket>نمی‌توان به کپسول کریپتوخواب حمل کرد</CannotCarryToCryptosleepCasket>
 
   <!-- EN: Carry {0_labelShort} to shuttle -->
-  <CarryToShuttle>حمل {0_label} به شاتل</CarryToShuttle>
+  <CarryToShuttle>بردن {0_labelShort} به شاتل</CarryToShuttle>
 
   <!-- EN: No available cryptosleep casket. -->
   <NoCryptosleepCasket>هیچ کپسول کریپتوخواب در دسترس نیست.</NoCryptosleepCasket>
   <!-- EN: Temporary faction members not allowed. -->
-  <CryptosleepCasketGuestsNotAllowed>اعضای موقت جناح مجاز نیستند.</CryptosleepCasketGuestsNotAllowed>
+  <CryptosleepCasketGuestsNotAllowed>اعضای موقت گروه مجاز نیستند.</CryptosleepCasketGuestsNotAllowed>
   <!-- EN: Hosted prisoners not allowed. -->
   <CryptosleepCasketGuestPrisonersNotAllowed>زندانیان مهمان مجاز نیستند.</CryptosleepCasketGuestPrisonersNotAllowed>
   <!-- EN: Already occupied -->
@@ -276,7 +276,7 @@
   <!-- EN: Too heavy -->
   <TooHeavy>خیلی سنگین</TooHeavy>
   <!-- EN: {0_labelShort} is in the same faction. -->
-  <SameFaction>{0_labelShort} در همان جناح است.</SameFaction>
+  <SameFaction>{0_labelShort} در همان گروه است.</SameFaction>
 
   <!-- EN: incapable -->
   <Incapable>عاجز</Incapable>
@@ -371,28 +371,28 @@
   <OverweightLower>اضافه وزن</OverweightLower>
 
   <!-- EN: Cannot carry {1_labelShort} and leave the area -->
-  <CannotCarryToExit>نمی‌توان {1_label} را حمل کرد و منطقه را ترک کرد</CannotCarryToExit>
+  <CannotCarryToExit>نمی‌توان {1_labelShort} را حمل کرد و از منطقه خارج شد</CannotCarryToExit>
   <!-- EN: Carry {1_labelShort} and leave the area -->
-  <CarryToExit>حمل {1_label} و ترک منطقه</CarryToExit>
+  <CarryToExit>حمل {1_labelShort} و خروج از منطقه</CarryToExit>
   <!-- EN: Capture {1_labelShort} and leave the area -->
-  <CarryToExitAndCapture>دستگیری {1_label} و ترک منطقه</CarryToExitAndCapture>
+  <CarryToExitAndCapture>اسیر کردن {1_labelShort} و خروج از منطقه</CarryToExitAndCapture>
   
   <!-- EN: Strip {1_labelShort} -->
-  <Strip>برهنه کردن {1_label}</Strip>
+  <Strip>لخت کردن {1_labelShort}</Strip>
   <!-- EN: Cannot strip {1_labelShort} -->
-  <CannotStrip>نمی‌توان {1_label} را برهنه کرد</CannotStrip>
+  <CannotStrip>نمی‌توان {1_labelShort} را لخت کرد</CannotStrip>
   <!-- EN: Cannot drop {1_labelShort} -->
-  <CannotDrop>نمی‌توان {1_label} را رها کرد</CannotDrop>
+  <CannotDrop>نمی‌توان {1_labelShort} را رها کرد</CannotDrop>
   <!-- EN: Carry {0_labelShort} -->
-  <Carry>حمل {0_label}</Carry>
+  <Carry>حمل {0_labelShort}</Carry>
   <!-- EN: Cannot carry {0_labelShort} -->
-  <CannotCarry>نمی‌توان {0_label} را حمل کرد</CannotCarry>
+  <CannotCarry>نمی‌توان {0_labelShort} را حمل کرد</CannotCarry>
   <!-- EN: hostile -->
   <CarriedPawnHostile>متخاصم</CarriedPawnHostile>
   <!-- EN: temporary faction member -->
-  <QuestRelated>عضو موقت جناح</QuestRelated>
+  <QuestRelated>عضو موقت گروه</QuestRelated>
   <!-- EN: Cannot change outfits on temporary faction members -->
-  <QuestRelated_Outfit>نمی‌توان لباس اعضای موقت جناح را تغییر داد</QuestRelated_Outfit>
+  <QuestRelated_Outfit>نمی‌توان لباس اعضای موقت گروه را تغییر داد</QuestRelated_Outfit>
   <!-- EN: would replace locked apparel -->
   <WouldReplaceLockedApparel>لباس قفل شده را جایگزین می‌کند</WouldReplaceLockedApparel>
 
@@ -405,7 +405,7 @@
   <SelfDestructHere>خودتخریبی در اینجا</SelfDestructHere>
   
   <!-- EN: Drop {1_labelShort} -->
-  <Drop>رها کردن {1_label}</Drop>
+  <Drop>رها کردن {1_labelShort}</Drop>
 
   <!-- EN: Rest until healed -->
   <UseMedicalBed>تا زمان بهبودی استراحت کنید</UseMedicalBed>
@@ -644,7 +644,7 @@
   <!-- EN: Hack {0} -->
   <Hack>هک {0}</Hack>
   <!-- EN: Choose a colonist to hack this. -->
-  <HackDesc>یک مهاجر را برای هک این انتخاب کنید.</HackDesc>
+  <HackDesc>یک استعمارگر را برای هک کردن این انتخاب کنید.</HackDesc>
   <!-- EN: Cannot hack {0} -->
   <CannotHack>نمی‌توان {0} را هک کرد</CannotHack>
   <!-- EN: Locked out -->

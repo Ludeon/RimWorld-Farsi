@@ -46,7 +46,7 @@
   <CantCastOnPocketMap>باید آیین روانی {0} را روی سطح انجام داد.</CantCastOnPocketMap>
 
   <!-- EN: Warning: Performing a ritual on {PAWN_nameDef} will anger {PAWN_possessive} faction ({FACTION_name}) -->
-  <PsychicRitualFactionWarning>هشدار: انجام آیین روی {PAWN_nameDef} جناح {PAWN_possessive} ({FACTION_name}) را عصبانی خواهد کرد</PsychicRitualFactionWarning>
+  <PsychicRitualFactionWarning>هشدار: انجام آیین روی {PAWN_nameDef}، گروه {PAWN_possessive} ({FACTION_name}) را عصبانی خواهد کرد.</PsychicRitualFactionWarning>
 
   <!-- EN: {0} is currently asleep and will wake up when the psychic ritual begins. -->
   <PsychicRitualWakingPawnWarning>{0} در حال حاضر خواب است و هنگام شروع آیین روانی بیدار خواهد شد.</PsychicRitualWakingPawnWarning>
@@ -130,7 +130,7 @@
   <!-- EN: {PAWN_labelShort} is not psychically sensitive -->
   <PsychicRitualLeaveReason_NoPsychicSensitivity>{PAWN_labelShort} از نظر روانی حساس نیست</PsychicRitualLeaveReason_NoPsychicSensitivity>
   <!-- EN: {PAWN_labelShort} is a temporary faction member -->
-  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort} عضو موقت جناح است</PsychicRitualLeaveReason_TemporaryFactionMember>
+  <PsychicRitualLeaveReason_TemporaryFactionMember>{PAWN_labelShort} عضو موقت گروه است.</PsychicRitualLeaveReason_TemporaryFactionMember>
   <!-- EN: {PAWN_labelShort} has other duties to attend to -->
   <PsychicRitualLeaveReason_PawnBusyWithLord>{PAWN_labelShort} وظایف دیگری برای انجام دارد</PsychicRitualLeaveReason_PawnBusyWithLord>
   <!-- EN: {PAWN_labelShort} has other duties to attend to -->
@@ -179,9 +179,9 @@
   <!-- EN: These objects help focus the psychic power of the ritual. -->
   <PsychicRitualDef_InvocationCircle_QualityFactor_Increase_Tooltip>این اشیاء به تمرکز قدرت روانی آیین کمک می‌کنند.</PsychicRitualDef_InvocationCircle_QualityFactor_Increase_Tooltip>
   <!-- EN: Ideoligion offset -->
-  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>افست ایدئولوژی</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>
+  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>تأثیر یا ضریب آیین</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion>
   <!-- EN: How affected the psychic ritual is by ideoligious beliefs. -->
-  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>میزان تأثیر آیین روانی از باورهای ایدئولوژیکی.</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>
+  <PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>میزان تأثیر آیین روانی از باورهای آیین‌گرایانه است.</PsychicRitualDef_InvocationCircle_QualityFactor_Ideoligion_Tooltip>
 
   <!-- PsychicRitualDef_InvokationCircle messages -->
   <!-- EN: {0} has begun performing the {1} psychic ritual. -->

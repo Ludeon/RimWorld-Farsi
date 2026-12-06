@@ -18,14 +18,14 @@
   <!-- EN: {PAWN} needs deathrest -->
   <AlertLowDeathrestPawn>{PAWN} نیاز به استراحت مرگ دارد</AlertLowDeathrestPawn>
   <!-- EN: {NUMCULPRITS} colonists need deathrest -->
-  <AlertLowDeathrestPawns>{NUMCULPRITS} مستعمره‌نشین نیاز به استراحت مرگ دارند</AlertLowDeathrestPawns>
+  <AlertLowDeathrestPawns>{NUMCULPRITS} استعمارگر نیاز به کریپتوخواب دارند</AlertLowDeathrestPawns>
   <!-- EN: A colonist has not deathrested for a long time. If they go too long without deathrest, they will suffer from deathrest exhaustion.\n\nTo deathrest, select the colonist then right-click on their assigned bed or deathrest casket.\n\nThese people need deathrest:\n{CULPRITS} -->
-  <AlertLowDeathrestDesc>یک مستعمره‌نشین مدت زیادی استراحت مرگ نداشته است. اگر مدت زیادی بدون استراحت مرگ بمانند، دچار خستگی استراحت مرگ می‌شوند.\n\nبرای استراحت مرگ، مستعمره‌نشین را انتخاب کرده و سپس روی تخت یا تابوت استراحت مرگ اختصاص داده شده به او کلیک راست کنید.\n\nاین افراد نیاز به استراحت مرگ دارند:\n{CULPRITS}</AlertLowDeathrestDesc>
+  <AlertLowDeathrestDesc>یک استعمارگر مدت زیادی کریپتوخواب نداشته است. اگر مدت زیادی بدون کریپتوخواب بمانند، دچار خستگی کریپتوخواب می‌شوند.\n\nبرای کریپتوخواب، استعمارگر را انتخاب کرده و سپس روی تخت یا تابوت کریپتوخواب اختصاص داده شده به او کلیک راست کنید.\n\nاین افراد نیاز به کریپتوخواب دارند:\n{CULPRITS}</AlertLowDeathrestDesc>
 
   <!-- EN: Low hemogen -->
   <AlertLowHemogen>هموژن کم</AlertLowHemogen>
   <!-- EN: A colonist has low hemogen. At zero hemogen, they will develop a painful hemogen craving.\n\nFeed them hemogen packs to prevent this. You can obtain hemogen packs using the 'extract hemogen pack' medical operation on a non-hemogenic human.\n\nThe following colonists have low hemogen -->
-  <AlertLowHemogenDesc>یک مستعمره‌نشین هموژن کمی دارد. در صفر هموژن، آن‌ها دچار هوس دردناک هموژن می‌شوند.\n\nبرای جلوگیری از این، به آن‌ها بسته‌های هموژن بدهید. می‌توانید بسته‌های هموژن را با استفاده از عمل پزشکی 'استخراج بسته هموژن' روی یک انسان غیرهموژنیک به دست آورید.\n\nمستعمره‌نشینان زیر هموژن کمی دارند</AlertLowHemogenDesc>
+  <AlertLowHemogenDesc>یک مستعمارگر هموژن کمی دارد. در صفر هموژن، آن‌ها دچار هوس دردناک هموژن می‌شوند.\n\nبرای جلوگیری از این، به آن‌ها بسته‌های هموژن بدهید. می‌توانید بسته‌های هموژن را با استفاده از عمل پزشکی 'استخراج بسته هموژن' روی یک انسان غیرهموژنیک به دست آورید.\n\nمستعمارگران زیر هموژن کمی دارند</AlertLowHemogenDesc>
 
   <!-- EN: Recharger full -->
   <AlertRechargerFull>شارژر پر است</AlertRechargerFull>
@@ -42,7 +42,7 @@
   <!-- EN: Reimplantation available -->
   <AlertReimplantationAvailable>کاشت مجدد موجود است</AlertReimplantationAvailable>
   <!-- EN: {0_nameDef} is waiting to reimplant {0_possessive} xenogerm into one of your colonists. -->
-  <AlertReimplantationAvailableDesc>{0_nameDef} منتظر است تا ژن بیگانه {0_possessive} را در یکی از مستعمره‌نشینان شما دوباره بکارد.</AlertReimplantationAvailableDesc>
+  <AlertReimplantationAvailableDesc>{0_nameDef} منتظر است تا ژن بیگانه {0_possessive} را در یکی از مستعمارگران شما دوباره بکارد.</AlertReimplantationAvailableDesc>
 
   <!-- EN: Low baby food -->
   <AlertLowBabyFood>غذای کودک کم</AlertLowBabyFood>
@@ -65,7 +65,7 @@
   <!-- EN: Toxic buildup -->
   <AlertToxicBuildup>تجمع سم</AlertToxicBuildup>
   <!-- EN: These colonists have serious toxic buildup:\n\n{0}\n\nMove them away from toxic sources.\n\nToxic buildup can be caused by many things including toxic fallout, tox gas, and polluted terrain. -->
-  <AlertToxicBuildupDesc>این مستعمره‌نشینان تجمع سم جدی دارند:\n\n{0}\n\nآن‌ها را از منابع سمی دور کنید.\n\nتجمع سم می‌تواند ناشی از عوامل زیادی از جمله بارش سمی، گاز سمی و زمین آلوده باشد.</AlertToxicBuildupDesc>
+  <AlertToxicBuildupDesc>این مستعمارگران تجمع سم جدی دارند:\n\n{0}\n\nآن‌ها را از منابع سمی دور کنید.\n\nتجمع سم می‌تواند ناشی از عوامل زیادی از جمله بارش سمی، گاز سمی و زمین آلوده باشد.</AlertToxicBuildupDesc>
 
   <!-- EN: Need baby cribs -->
   <AlertNeedBabyCribs>نیاز به گهواره نوزاد</AlertNeedBabyCribs>
@@ -103,7 +103,7 @@
   <!-- EN: Psychic bond distance -->
   <AlertPsychicBondedPawnsSeparated>فاصله پیوند روانی</AlertPsychicBondedPawnsSeparated>
   <!-- EN: Some colonists with psychic bonds have been separated and are feeling negative effects from the distance. To avoid this, people with a psychic bond must be in the same world tile, caravan, or vehicle. Additionally, they must not be in cryptosleep or similar suspended animation.\n\nThe following people are affected -->
-  <AlertPsychicBondedPawnsSeparatedDesc>برخی از مستعمره‌نشینان با پیوندهای روانی از هم جدا شده‌اند و از فاصله اثرات منفی احساس می‌کنند. برای جلوگیری از این، افراد با پیوند روانی باید در یک کاشی جهانی، کاروان یا وسیله نقلیه باشند. علاوه بر این، آن‌ها نباید در کریپتوسلیپ یا انیمیشن معلق مشابه باشند.\n\nافراد زیر تحت تأثیر قرار گرفته‌اند</AlertPsychicBondedPawnsSeparatedDesc>
+  <AlertPsychicBondedPawnsSeparatedDesc>برخی از استعمارگران با پیوندهای روانی از هم جدا شده‌اند و از فاصله اثرات منفی احساس می‌کنند. برای جلوگیری از این، استعمارگران با پیوند روانی باید در یک کاشی جهانی، کاروان یا وسیله نقلیه باشند. علاوه بر این، آن‌ها نباید در کریپتوخواب یا انیمیشن معلق مشابه باشند.\n\nافراد زیر تحت تأثیر قرار گرفته‌اند</AlertPsychicBondedPawnsSeparatedDesc>
 
   <!-- EN: Gene bank needs power -->
   <AlertGenebankUnpowered>بانک ژن نیاز به برق دارد</AlertGenebankUnpowered>

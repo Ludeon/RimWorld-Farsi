@@ -11,15 +11,15 @@
   <!-- EN: Grand slave rebellion -->
   <LetterLabelGrandSlaveRebellion>شورش بزرگ بردگان</LetterLabelGrandSlaveRebellion>
   <!-- EN: A grand slave rebellion has begun! All of your slaves are rising up to fight back against you. They will seek weapons and try to eliminate your colonists.\n\nThese slaves are involved:\n\n{0} -->
-  <LetterGrandSlaveRebellion>شورش بزرگ بردگان آغاز شده است! تمام بردگان شما برای مبارزه با شما قیام کرده‌اند. آن‌ها به دنبال سلاح خواهند بود و سعی خواهند کرد مستعمره‌نشینان شما را از بین ببرند.\n\nاین بردگان درگیر هستند:\n\n{0}</LetterGrandSlaveRebellion>
+  <LetterGrandSlaveRebellion>شورش بزرگ بردگان آغاز شده است! تمام استعمارگران شما برای مبارزه با شما قیام کرده‌اند. آن‌ها به دنبال سلاح خواهند بود و سعی خواهند کرد استعمارگران شما را از بین ببرند.\n\nاین استعمارگران درگیر هستند:\n\n{0}</LetterGrandSlaveRebellion>
   <!-- EN: Local slave rebellion -->
   <LetterLabelLocalSlaveRebellion>شورش محلی بردگان</LetterLabelLocalSlaveRebellion>
   <!-- EN: A local slave rebellion has begun! {0_nameDef} and some nearby slaves are rising up to fight back against you. They will seek weapons and try to eliminate your colonists.\n\nThese slaves are involved:\n\n{1} -->
-  <LetterLocalSlaveRebellion>شورش محلی بردگان آغاز شده است! {0_nameDef} و برخی بردگان نزدیک برای مبارزه با شما قیام کرده‌اند. آن‌ها به دنبال سلاح خواهند بود و سعی خواهند کرد مستعمره‌نشینان شما را از بین ببرند.\n\nاین بردگان درگیر هستند:\n\n{1}</LetterLocalSlaveRebellion> 
+  <LetterLocalSlaveRebellion>شورش محلی بردگان آغاز شده است! {0_nameDef} و برخی استعمارگران نزدیک برای مبارزه با شما قیام کرده‌اند. آن‌ها به دنبال سلاح خواهند بود و سعی خواهند کرد استعمارگران شما را از بین ببرند.\n\nاین استعمارگران درگیر هستند:\n\n{1}</LetterLocalSlaveRebellion> 
   <!-- EN: Slave rebellion -->
   <LetterLabelSingleSlaveRebellion>شورش برده</LetterLabelSingleSlaveRebellion>
   <!-- EN: {0_nameDef} is rebelling! {0_pronoun} will seek weapons and try to eliminate your colonists. -->
-  <LetterSingleSlaveRebellion>{0_nameDef} در حال شورش است! {0_pronoun} به دنبال سلاح خواهد بود و سعی خواهد کرد مستعمره‌نشینان شما را از بین ببرد.</LetterSingleSlaveRebellion>
+  <LetterSingleSlaveRebellion>{0_nameDef} در حال شورش است! {0_pronoun} به دنبال سلاح خواهد بود و سعی خواهد کرد استعمارگران شما را از بین ببرد.</LetterSingleSlaveRebellion>
 
   <!-- Slave escape -->
   <!-- EN: Grand slave escape -->
@@ -42,7 +42,7 @@
   <!-- EN: {0} role activated -->
   <LetterLabelRoleActive>نقش {0} فعال شد</LetterLabelRoleActive>
   <!-- EN: The number of {0}s in your colony has reached {1}. You can now assign the role of {ROLE_labelDef} to one of your colonists.\n\nTo assign a role, use the person's Social tab, or select a ritual spot or altar and press the 'Begin role change' button. -->
-  <LetterLabelRoleActiveDesc>تعداد {0} در مستعمره شما به {1} رسیده است. اکنون می‌توانید نقش {ROLE_labelDef} را به یکی از مستعمره‌نشینان خود اختصاص دهید.\n\nبرای اختصاص نقش، از تب اجتماعی فرد استفاده کنید، یا یک نقطه مراسم یا محراب را انتخاب کرده و دکمه 'شروع تغییر نقش' را فشار دهید.</LetterLabelRoleActiveDesc>
+  <LetterLabelRoleActiveDesc>تعداد {0} در مستعمره شما به {1} رسیده است. اکنون می‌توانید نقش {ROLE_labelDef} را به یکی از استعمارگران خود اختصاص دهید.\n\nبرای اختصاص نقش، از تب اجتماعی فرد استفاده کنید، یا یک نقطه مراسم یا محراب را انتخاب کرده و دکمه 'شروع تغییر نقش' را فشار دهید.</LetterLabelRoleActiveDesc>
 
   <!-- EN: {0} role deactivated -->
   <LetterLabelRoleInactive>نقش {0} غیرفعال شد</LetterLabelRoleInactive>
@@ -73,11 +73,11 @@
   <!-- EN: {0} rituals deactivated -->
   <LetterTitleObligationsDeactivated>{0} مراسم غیرفعال شد</LetterTitleObligationsDeactivated>
   <!-- EN: There are now less than {1} {IDEO_memberNamePlural} in your faction. Therefore, the {IDEO_memberNamePlural} will not demand that the rituals of {IDEO} be carried out until there are at least {1} of them in your faction. -->
-  <LetterTitleObligationsDeactivatedTooFewBelievers>اکنون کمتر از {1} {IDEO_memberNamePlural} در جناح شما وجود دارد. بنابراین، {IDEO_memberNamePlural} تا زمانی که حداقل {1} نفر از آن‌ها در جناح شما باشند، انجام مراسم {IDEO} را مطالبه نخواهند کرد.</LetterTitleObligationsDeactivatedTooFewBelievers>
+  <LetterTitleObligationsDeactivatedTooFewBelievers>اکنون کمتر از {1} {IDEO_memberNamePlural} در گروه شما وجود دارد. بنابراین، {IDEO_memberNamePlural} تا زمانی که حداقل {1} نفر از آن‌ها در گروه شما باشند، انجام مراسم {IDEO} را مطالبه نخواهند کرد.</LetterTitleObligationsDeactivatedTooFewBelievers>
   <!-- EN: Since there are now {1} {IDEO_memberNamePlural} in your faction, they will demand that the rituals of {IDEO} be carried out. -->
-  <LetterTitleObligationsActivatedEnoughBelievers>از آنجایی که اکنون {1} {IDEO_memberNamePlural} در جناح شما وجود دارد، آن‌ها انجام مراسم {IDEO} را مطالبه خواهند کرد.</LetterTitleObligationsActivatedEnoughBelievers>
+  <LetterTitleObligationsActivatedEnoughBelievers>از آنجایی که اکنون {1} {IDEO_memberNamePlural} در گروه شما وجود دارد، آن‌ها انجام مراسم {IDEO} را مطالبه خواهند کرد.</LetterTitleObligationsActivatedEnoughBelievers>
   <!-- EN: Since {IDEO} is now the primary ideoligion of your faction, {IDEO_memberNamePlural} will demand that the rituals of {IDEO} be carried out. -->
-  <LetterTitleObligationsActivatedIdeoBecameMajor>از آنجایی که {IDEO} اکنون ایدئولوژی اصلی جناح شماست، {IDEO_memberNamePlural} انجام مراسم {IDEO} را مطالبه خواهند کرد.</LetterTitleObligationsActivatedIdeoBecameMajor>
+  <LetterTitleObligationsActivatedIdeoBecameMajor>از آنجایی که {IDEO} اکنون آیین اصلی گروه‌های شماست، {IDEO_memberNamePlural} خواستار انجام مراسم {IDEO} خواهند بود.</LetterTitleObligationsActivatedIdeoBecameMajor>
 
   <!-- EN: Bond(s) removed -->
   <LetterBondRemoved>پیوند(ها) برداشته شد</LetterBondRemoved>
@@ -92,9 +92,9 @@
 
   <!-- Primary ideo changed -->
   <!-- EN: Primary ideoligion changed -->
-  <LetterLabelNewPrimaryIdeo>ایدئولوژی اصلی تغییر کرد</LetterLabelNewPrimaryIdeo>
+  <LetterLabelNewPrimaryIdeo>آیین اصلی تغییر کرد</LetterLabelNewPrimaryIdeo>
   <!-- EN: Your faction's primary ideoligion has changed from {OLDIDEO_name} to {NEWIDEO_name}.\n\nThis happened because {NEWIDEO_name} is now more common among your {FACTION_pawnsPlural} than any other ideoligion.\n\nYour primary ideoligion affects relationships with other factions, based on how closely your beliefs align with theirs. -->
-  <LetterNewPrimaryIdeo>ایدئولوژی اصلی جناح شما از {OLDIDEO_name} به {NEWIDEO_name} تغییر کرده است.\n\nاین اتفاق افتاد زیرا {NEWIDEO_name} اکنون در میان {FACTION_pawnsPlural} شما رایج‌تر از هر ایدئولوژی دیگری است.\n\nایدئولوژی اصلی شما بر روابط با جناح‌های دیگر تأثیر می‌گذارد، بر اساس میزان همسویی باورهای شما با آن‌ها.</LetterNewPrimaryIdeo>
+  <LetterNewPrimaryIdeo>آیین اصلی گروه شما از {OLDIDEO_name} به {NEWIDEO_name} تغییر کرده است.\n\nاین اتفاق افتاد زیرا {NEWIDEO_name} اکنون در میان {FACTION_pawnsPlural} شما رایج‌تر از هر آیین دیگری است.\n\nآیین اصلی شما بر روابط با گروه‌های دیگر تأثیر می‌گذارد، بر اساس میزان همسویی باورهای شما با آن‌ها.</LetterNewPrimaryIdeo>
 
   <!-- Charity incidents -->
   <!-- EN: This is a charity incident. If you turn {0} away, believers with charitable beliefs will be unhappy. -->
@@ -148,13 +148,13 @@
   <!-- EN: Relic destroyed -->
   <LetterLabelRelicDestroyed>یادگار نابود شد</LetterLabelRelicDestroyed>
   <!-- EN: {0} has been destroyed!\n\nThe following people will suffer a mood reduction:\n{1} -->
-  <LetterTextRelicDestroyed>{0} نابود شده است!\n\nافراد زیر کاهش خلق و خو خواهند داشت:\n{1}</LetterTextRelicDestroyed>
+  <LetterTextRelicDestroyed>{0} نابود شده است!\n\nافراد زیر کاهش روحیه خواهند داشت:\n{1}</LetterTextRelicDestroyed>
   
   <!-- Relic lost -->
   <!-- EN: Relic lost -->
   <LetterLabelRelicLost>یادگار از دست رفت</LetterLabelRelicLost>
   <!-- EN: {0} has been lost!\n\nThe following people will suffer a mood reduction:\n{1} -->
-  <LetterTextRelicLost>{0} از دست رفته است!\n\nافراد زیر کاهش خلق و خو خواهند داشت:\n{1}</LetterTextRelicLost>
+  <LetterTextRelicLost>{0} از دست رفته است!\n\nافراد زیر کاهش روحیه خواهند داشت:\n{1}</LetterTextRelicLost>
 
   <!-- Caravan destroyed -->
   <!-- EN: All non-slave members of {0} have died. The remaining slaves have walked away. The caravan has disbanded. -->
@@ -208,8 +208,8 @@
 
   <!-- Reforming ideo -->
   <!-- EN: Reform ideoligion -->
-  <LetterLabelReformIdeo>اصلاح ایدئولوژی</LetterLabelReformIdeo>
+  <LetterLabelReformIdeo>اصلاح آیین</LetterLabelReformIdeo>
   <!-- EN: You have enough development points to reform {0}!\n\nReforming allows you to do one of the following:\n\n- Add a meme\n- Remove a meme\n- Change structure\n- Change style\n\nYou can also make unlimited changes to precepts, deities, narrative text, and other symbols.\n\nTo reform the ideoligion, open it in the ideoligions tab. -->
-  <LetterTextReformIdeo>شما امتیازات توسعه کافی برای اصلاح {0} دارید!\n\nاصلاح به شما امکان می‌دهد یکی از کارهای زیر را انجام دهید:\n\n- افزودن یک میم\n- حذف یک میم\n- تغییر ساختار\n- تغییر سبک\n\nهمچنین می‌توانید تغییرات نامحدودی در اصول، خدایان، متن روایت و سایر نمادها ایجاد کنید.\n\nبرای اصلاح ایدئولوژی، آن را در تب ایدئولوژی‌ها باز کنید.</LetterTextReformIdeo>
+  <LetterTextReformIdeo>شما امتیاز توسعه کافی برای اصلاح {0} دارید!\n\nاصلاح به شما امکان می‌دهد یکی از کارهای زیر را انجام دهید:\n\n- افزودن یک میم\n- حذف یک میم\n- تغییر ساختار\n- تغییر سبک\n\nهمچنین می‌توانید تغییرات نامحدودی در اصول، خدایان، متن روایت و سایر نمادها ایجاد کنید.\n\nبرای اصلاح آیین، آن را در تب آیین‌ها باز کنید.</LetterTextReformIdeo>
 
 </LanguageData>

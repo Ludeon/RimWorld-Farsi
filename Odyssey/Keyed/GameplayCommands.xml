@@ -9,7 +9,7 @@
   <!-- EN: Inspect {0_labelShort} -->
   <CommandInspectGravEngine>بازرسی {0_labelShort}</CommandInspectGravEngine>
   <!-- EN: Choose a colonist to inspect the mysterious grav engine. -->
-  <CommandInspectGravEngineDesc>یک مهاجر را برای بازرسی موتور گرانشی مرموز انتخاب کنید.</CommandInspectGravEngineDesc>
+  <CommandInspectGravEngineDesc>یک استعمارگر را برای بازرسی موتور گرانشی مرموز انتخاب کنید.</CommandInspectGravEngineDesc>
   <!-- EN: Choose navigator -->
   <CommandChooseNavigator>ناوبان را انتخاب کنید</CommandChooseNavigator>
   <!-- EN: Cannot navigate -->
@@ -18,20 +18,20 @@
   <!-- EN: Launch -->
   <CommandLaunchGravship>پرتاب</CommandLaunchGravship>
   <!-- EN: Choose a colonist to pilot the gravship. Anything on gravship substructure will be transported to a new map. Your current map will be abandoned if you don't have a grav anchor. -->
-  <CommandLaunchGravshipDesc>یک مهاجر را برای هدایت کشتی گرانشی انتخاب کنید. هر چیزی روی زیرساخت کشتی گرانشی به نقشه جدیدی منتقل خواهد شد. نقشه فعلی شما رها خواهد شد اگر لنگر گرانشی نداشته باشید.</CommandLaunchGravshipDesc>
+  <CommandLaunchGravshipDesc>یک استعمارگر را برای هدایت کشتی گرانشی انتخاب کنید. هر چیزی روی زیرساخت کشتی گرانشی به نقشه جدیدی منتقل خواهد شد. نقشه فعلی شما رها خواهد شد اگر لنگر گرانشی نداشته باشید.</CommandLaunchGravshipDesc>
 
   <!-- EN: Allow fishing -->
   <CommandAllowFish>اجازه ماهیگیری</CommandAllowFish>
   <!-- EN: When disabled, colonists will never fish in this zone. -->
-  <CommandAllowFishDesc>وقتی غیرفعال است، مهاجران هرگز در این منطقه ماهیگیری نخواهند کرد.</CommandAllowFishDesc>
+  <CommandAllowFishDesc>وقتی غیرفعال است، استعمارگران هرگز در این منطقه ماهیگیری نخواهند کرد.</CommandAllowFishDesc>
   
   <!-- EN: Allow removing items -->
   <CommandAllowRemovingApparel>اجازه حذف آیتم‌ها</CommandAllowRemovingApparel>
   <!-- EN: When disabled, haulers won't remove items from the outfit stand and colonists won't equip apparel unless ordered to do so. -->
-  <CommandAllowRemovingApparelDesc>وقتی غیرفعال است، باربرها آیتم‌ها را از پایه لباس حذف نخواهند کرد و مهاجران لباس نخواهند پوشید مگر اینکه دستور داده شود.</CommandAllowRemovingApparelDesc>
+  <CommandAllowRemovingApparelDesc>وقتی غیرفعال است، باربرها آیتم‌ها را از پایه لباس حذف نخواهند کرد و استعمارگران لباس نخواهند پوشید مگر اینکه دستور داده شود.</CommandAllowRemovingApparelDesc>
 
   <!-- EN: No colonist capable of piloting shuttle. Requires minimum piloting ability of 10%. -->
-  <CommandShuttleNoPilot>هیچ مهاجری قادر به هدایت شاتل نیست. حداقل توانایی هدایت 10% نیاز است.</CommandShuttleNoPilot>
+  <CommandShuttleNoPilot>هیچ استعمارگری قادر به هدایت شاتل نیست. حداقل توانایی هدایت 10٪ نیاز است.</CommandShuttleNoPilot>
 
   <!-- EN: Confirm landing zone -->
   <ConfirmLandGravship>منطقه فرود را تأیید کنید</ConfirmLandGravship>
@@ -72,6 +72,6 @@
   <ConfirmMergeShuttles>ادغام این کاروان‌ها باعث از دست رفتن موارد زیر خواهد شد:\n{0}\n\nآیا مطمئن هستید که می‌خواهید ادامه دهید؟</ConfirmMergeShuttles>
   <!-- UNUSED -->
   <SealHatch>ورودی را مهر کنید...</SealHatch>
-  <SealHatchDesc>یک مهاجر را برای مهر کردن دائمی ورودی انتخاب کنید. هر چیزی یا کسی که زیر باقی بماند برای همیشه از دست خواهد رفت.</SealHatchDesc>
+  <SealHatchDesc>یک استعمارگر را برای مهر کردن دائمی ورودی انتخاب کنید. هر چیزی یا کسی که زیر باقی بماند برای همیشه از دست خواهد رفت.</SealHatchDesc>
 
 </LanguageData>

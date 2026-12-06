@@ -9,17 +9,17 @@
   <!-- EN: Allowed areas -->
   <AllowedAreas.label>مناطق مجاز</AllowedAreas.label>
   <!-- EN: Colonists and colony animals can be assigned to ALLOWED AREAS. This forbids them from taking destinations outside their allowed area.\n\nThis can be used to, for example, forbid colonists from going outside.\n\nYou can create multiple allowed areas and assign them to different colonists and animals.\n\nCreate, delete, and assign allowed areas in the SCHEDULE tab.\n\nPaint allowed areas onto the map using the EXPAND ALLOWED AREA and CLEAR ALLOWED AREA designators in the Architect tab. -->
-  <AllowedAreas.helpText>مستعمرات و حیوانات مستعمره را می‌توان به مناطق مجاز اختصاص داد. این امر آنها را از رفتن به مقصدهای خارج از منطقه مجاز خود منع می‌کند.\n\nبرای مثال، می‌توان از آن برای منع خروج مستعمره نشینان به خارج استفاده کرد.\n\nمی توانید چندین منطقه مجاز ایجاد کنید و آنها را به مستعمره نشینان و حیوانات مختلف اختصاص دهید.\n\nمناطق مجاز را در برگه SCHEDULE ایجاد، حذف و اختصاص دهید.\n\nنقشه را با استفاده از قسمت های مجاز CALLEDAR و EXPELEDEA روی نقشه رنگ کنید. تعیین کننده های منطقه مجاز در برگه معمار.</AllowedAreas.helpText>
+  <AllowedAreas.helpText>می‌توانید مناطق مجاز را به استعمارگران و حیوانات مستعمره اختصاص دهید. این کار از آنها جلوگیری می‌کند تا به مقصدهایی خارج از منطقه مجاز خود بروند.\n\nمی‌توانید از این قابلیت برای مثال، برای جلوگیری از خروج استعمارگران استفاده کنید.\n\nمی‌توانید چندین منطقه مجاز ایجاد کرده و آنها را به استعمارگران و حیوانات مختلف اختصاص دهید.\n\nمناطق مجاز را در تب SCHEDULE ایجاد، حذف و اختصاص دهید.\n\nبا استفاده از تعیین‌کننده‌های EXPAND ALLOWED AREA (گسترش منطقه مجاز) و CLEAR ALLOWED AREA (پاک کردن منطقه مجاز) در تب Architect (معمار)، مناطق مجاز را روی نقشه رنگ‌آمیزی کنید.</AllowedAreas.helpText>
   
   <!-- EN: Animal taming -->
   <AnimalTaming.label>اهلی کردن حیوانات</AnimalTaming.label>
   <!-- EN: You can assign colonists to tame a wild animal with the TAME designator.\n\nColonists will offer the animal food and attempt to tame it.\n\nBeware: Some animals can respond violently to failed taming attempts. -->
-  <AnimalTaming.helpText>می‌توانید مستعمره‌نشین‌ها را برای اهلی کردن یک حیوان وحشی با نشانگر TAME تعیین کنید.\n\nاستعمارگران به حیوان غذا می‌دهند و سعی می‌کنند آن را اهلی کنند.\n\nمراقب باشید: برخی از حیوانات می‌توانند با خشونت به تلاش‌های رام کردن ناموفق پاسخ دهند.</AnimalTaming.helpText>
+  <AnimalTaming.helpText>می‌توانید استعمارگران را برای اهلی کردن یک حیوان وحشی با نشانگر TAME تعیین کنید.\n\nاستعمارگران به حیوان غذا می‌دهند و سعی می‌کنند آن را اهلی کنند.\n\nمراقب باشید: برخی از حیوانات ممکن است با خشونت به تلاش‌های ناموفق اهلی‌سازی واکنش نشان دهند.</AnimalTaming.helpText>
   
   <!-- EN: Animal training -->
   <AnimalTraining.label>آموزش حیوانات</AnimalTraining.label>
   <!-- EN: You can assign a tame animal to be trained in specific skills on its TRAINING tab or on the ANIMALS tab.\n\nAnimals can't be trained continuously; they need time between training sessions. -->
-  <AnimalTraining.helpText>می‌توانید یک حیوان اهلی را برای آموزش مهارت‌های خاص در برگه TRAINING یا برگه حیوانات اختصاص دهید.\n\nحیوانات را نمی‌توان به طور مداوم آموزش داد. آنها به زمان بین جلسات آموزشی نیاز دارند.</AnimalTraining.helpText>
+  <AnimalTraining.helpText>می‌توانید یک حیوان اهلی را برای آموزش مهارت‌های خاص در برگه TRAINING یا برگه حیوانات اختصاص دهید.\n\nحیوانات را نمی‌توان به طور مداوم آموزش داد؛ آنها به زمان استراحت بین جلسات آموزشی نیاز دارند.</AnimalTraining.helpText>
   
   <!-- EN: Camera dolly -->
   <CameraDolly.label>دالی دوربین</CameraDolly.label>
@@ -43,7 +43,7 @@
   <!-- EN: Cover and shooting -->
   <CoverAndShooting.label>پوشش و تیراندازی</CoverAndShooting.label>
   <!-- EN: The most important thing to do in ranged combat is to use cover.\n\nCover only works if your colonist is touching it, and it is between your colonist and the enemy.\n\nYou can also place colonists behind wall corners. They will lean out to shoot.\n\nMost things can be used as cover, but some things are better than others. Hiding behind a tree is better than nothing, but hiding behind sandbags is better than using a tree. -->
-  <CoverAndShooting.helpText>مهمترین کاری که باید در نبردهای برد استفاده کنید استفاده از پوشش است.\n\nپوشش فقط در صورتی کار می‌کند که مستعمره‌نشین شما آن را لمس کند و بین مستعمره‌نشین و دشمن باشد.\n\nهمچنین می‌توانید مستعمره‌ها را پشت گوشه دیوار قرار دهید. آنها برای تیراندازی به بیرون خم می‌شوند.\n\nاز بیشتر چیزها می‌توان به عنوان پوشش استفاده کرد، اما برخی چیزها بهتر از بقیه هستند. پنهان شدن پشت درخت بهتر از هیچی است، اما پنهان شدن پشت کیسه های شن بهتر از استفاده از درخت است.</CoverAndShooting.helpText>
+  <CoverAndShooting.helpText>مهم‌ترین کاری که باید در نبردهای برد انجام دهید، استفاده از پوشش است.\n\nپوشش فقط زمانی کار می‌کند که استعمارگر شما به آن دست بزند و بین استعمارگر و دشمن قرار داشته باشد.\n\nهمچنین می‌توانید استعمارگران را پشت گوشه‌های دیوار قرار دهید. آن‌ها برای تیراندازی به بیرون خم می‌شوند.\n\nمی‌توان از بیشتر چیزها به عنوان پوشش استفاده کرد، اما برخی چیزها بهتر از بقیه هستند. پنهان شدن پشت درخت بهتر از هیچ است، اما پنهان شدن پشت کیسه‌های شن بهتر از استفاده از درخت است.</CoverAndShooting.helpText>
   
   <!-- EN: Item deterioration -->
   <Deterioration.label>خراب شدن اقلام</Deterioration.label>
@@ -53,29 +53,29 @@
   <!-- EN: Equipping weapons -->
   <EquippingWeapons.label>تجهیز سلاح</EquippingWeapons.label>
   <!-- EN: Your colonists arrived with some weapons. Equip them!\n\nSelect each colonist and right-click on the weapon you want them to equip. -->
-  <EquippingWeapons.helpText>مستعمره های شما با مقداری سلاح وارد شدند. آنها را مجهز کنید!\n\nهر مستعمره‌نشین را انتخاب کنید و روی سلاحی که می‌خواهید تجهیز شود کلیک راست کنید.</EquippingWeapons.helpText>
+  <EquippingWeapons.helpText>استعمارگران شما با مقداری سلاح وارد شدند. آنها را مجهز کنید!\n\nهر استعمارگر را انتخاب کنید و روی سلاحی که می‌خواهید تجهیز شود، راست‌کلیک کنید.</EquippingWeapons.helpText>
   <!-- EN: Your colonists arrived with some weapons. Equip them!\n\nSelect each colonist and press the left trigger on the weapon you want them to equip. -->
-  <EquippingWeapons.helpTextController>مستعمره های شما با مقداری سلاح وارد شدند. آنها را مجهز کنید!\n\nهر مستعمره‌نشین را انتخاب کنید و ماشه سمت چپ اسلحه‌ای را که می‌خواهید تجهیز کنید فشار دهید.</EquippingWeapons.helpTextController>
+  <EquippingWeapons.helpTextController>مستعمارگران شما با مقداری سلاح وارد شدند. آنها را مجهز کنید!\n\nهر استعمارگر را انتخاب کنید و ماشه سمت چپ اسلحه‌ای را که می‌خواهید تجهیز کنید فشار دهید.</EquippingWeapons.helpTextController>
   
   <!-- EN: Fire preparation -->
   <FirePreparation.label>آماده سازی آتش</FirePreparation.label>
   <!-- EN: Fires can easily burn down a colony. To defeat them, you must prepare before they happen.\n\nThese design elements can help reduce the damage from fires:\n\n1. Instead of constructing one super-building, build separate buildings with spaces in between.\n\n2. Use less flammable materials. Wood is cheap and fast - but very flammable.\n\n3. Build firebreaks to stop wildfires approaching your base. A strip of concrete floor 3 or 4 cells wide will generally stop an advancing fire. -->
-  <FirePreparation.helpText>آتش به راحتی می‌تواند یک کلنی را بسوزاند. برای شکست دادن آنها، باید قبل از وقوع آنها آماده شوید.\n\nاین عناصر طراحی می‌توانند به کاهش آسیب ناشی از آتش سوزی کمک کنند:\n\n1. به جای ساختن یک ساختمان فوق العاده، ساختمان های جداگانه با فضاهای بین آنها بسازید.\n\n2. کمتر از مواد قابل اشتعال استفاده کنید. چوب ارزان و سریع است - اما بسیار قابل اشتعال است.\n\n3. برای جلوگیری از آتش‌سوزی‌هایی که به پایگاه شما نزدیک می‌شوند، آتش‌شکن‌هایی بسازید. یک نوار از کف بتنی به عرض 3 یا 4 سلول معمولاً آتش پیشروی را متوقف می‌کند.</FirePreparation.helpText>
+  <FirePreparation.helpText>آتش به راحتی می‌تواند یک مستعمره را بسوزاند. برای شکست دادن آنها، باید قبل از وقوع آنها آماده شوید.\n\nاین عناصر طراحی می‌توانند به کاهش آسیب ناشی از آتش‌سوزی کمک کنند:\n\n1. به جای ساختن یک ساختمان بزرگ، ساختمان‌های جداگانه با فضاهای بین آنها بسازید.\n\n2. کمتر از مواد قابل اشتعال استفاده کنید. چوب ارزان و سریع است - اما بسیار قابل اشتعال است.\n\n3. برای جلوگیری از آتش‌سوزی‌هایی که به پایگاه شما نزدیک می‌شوند، آتش‌شکن‌هایی بسازید. یک نوار از کف بتنی به عرض 3 یا 4 سلول معمولاً آتش پیشروی را متوقف می‌کند.</FirePreparation.helpText>
   
   <!-- EN: Forbid and allow -->
   <Forbidding.label>منع و اجازه</Forbidding.label>
   <!-- EN: Colonists will not interact with items marked FORBIDDEN.\n\nForbidden items have a small red X attached. Select a forbidden item and use the controls at the bottom to ALLOW it. -->
-  <Forbidding.helpText>مستعمره‌نشین‌ها با مواردی که FORBIDDEN علامت‌گذاری شده‌اند تعامل نخواهند کرد.\n\nاقلام ممنوعه یک X قرمز کوچک وصل شده‌اند. یک مورد ممنوعه را انتخاب کنید و از کنترل های پایین برای ALLOW آن استفاده کنید.</Forbidding.helpText>
+  <Forbidding.helpText>استعمارگران با مواردی که FORBIDDEN علامت‌گذاری شده‌اند تعامل نخواهند کرد.\n\n اقلام ممنوعه یک X قرمز کوچک دارند. یک مورد ممنوعه را انتخاب کنید و از کنترل‌های پایین برای ALLOW کردن آن استفاده کنید.</Forbidding.helpText>
   
   <!-- EN: Forbidding doors -->
   <ForbiddingDoors.label>درهای ممنوعه</ForbiddingDoors.label>
   <!-- EN: You can FORBID doors so colonists and tame animals won't go through them.\n\nNote that this isn't a door lock. Doors are always locked, so enemies can't pass freely. Forbidding just directs your colonists not to use the door. Colonists who are going crazy might use the door anyway. -->
-  <ForbiddingDoors.helpText>می‌توانید درها را ممنوع کنید تا مهاجران و حیوانات اهلی از آنها عبور نکنند.\n\nتوجه داشته باشید که این قفل در نیست. درها همیشه قفل هستند، بنابراین دشمنان نمی‌توانند آزادانه عبور کنند. منع فقط به مستعمره نشینان دستور می‌دهد که از در استفاده نکنند. استعمارگرانی که دیوانه می‌شوند ممکن است به هر حال از در استفاده کنند.</ForbiddingDoors.helpText>
+  <ForbiddingDoors.helpText>می‌توانید درها را ممنوع کنید تا استعمارگران و حیوانات اهلی از آنها عبور نکنند.\n\n توجه داشته باشید که این قفل در نیست. درها همیشه قفل هستند، بنابراین دشمنان نمی‌توانند آزادانه عبور کنند. ممنوعیت فقط به استعمارگران دستور می‌دهد که از در استفاده نکنند. استعمارگرانی که دچار جنون می‌شوند ممکن است به هر حال از در استفاده کنند.</ForbiddingDoors.helpText>
   
   <!-- EN: Forming caravans -->
   <FormCaravan.label>تشکیل کاروان‌ها</FormCaravan.label>
   <!-- EN: You can form a caravan to send groups of people traveling across the planet!\n\nIn the WORLD tab, select your home base and click the "form caravan" button. -->
-  <FormCaravan.helpText>می‌توانید کاروانی تشکیل دهید تا گروه‌هایی از مردم را که در سراسر سیاره سفر می‌کنند بفرستید!\n\nدر برگه WORLD، پایگاه اصلی خود را انتخاب کنید و روی دکمه "form caravan" کلیک کنید.</FormCaravan.helpText>
+  <FormCaravan.helpText>می‌توانید کاروانی تشکیل دهید تا گروه‌هایی از استعمارگران را در سراسر سیاره سفر کنید!\n\nدر برگه WORLD، پایگاه اصلی خود را انتخاب کنید و روی دکمه "form caravan" کلیک کنید.</FormCaravan.helpText>
   
   <!-- EN: Friendly fire safety -->
   <FriendlyFireSafety.label>ایمنی آتش سوزی دوستانه</FriendlyFireSafety.label>
@@ -85,27 +85,27 @@
   <!-- EN: Getting more traders -->
   <GettingMoreTraders.label>به دست آوردن معامله گران بیشتر</GettingMoreTraders.label>
   <!-- EN: More trader caravans will come to visit you if you're allied with more factions.\n\nIf you have no allies, no caravans will ever visit!\n\nYou can also pay allies to send trade caravans by calling them on the comms console. -->
-  <GettingMoreTraders.helpText>اگر با جناح‌های بیشتری متحد شوید، کاروان‌های معامله‌گر بیشتری به دیدار شما می‌آیند.\n\nاگر هیچ متحدی نداشته باشید، هیچ کاروانی هرگز بازدید نخواهد کرد!\n\nهمچنین می‌توانید با تماس با آن‌ها در کنسول comms به متحدان برای ارسال کاروان‌های تجاری پرداخت کنید.</GettingMoreTraders.helpText>
+  <GettingMoreTraders.helpText>اگر با گروه‌های بیشتری متحد شوید، کاروان‌های تجاری بیشتری به دیدار شما می‌آیند.\n\nاگر هیچ متحدی نداشته باشید، هیچ کاروانی هرگز بازدید نخواهد کرد!\n\nهمچنین می‌توانید با تماس با آن‌ها در کنسول comms به متحدان برای ارسال کاروان‌های تجاری پرداخت کنید.</GettingMoreTraders.helpText>
   
   <!-- EN: Growing zones -->
   <GrowingFood.label>مناطق در حال رشد</GrowingFood.label>
   <!-- EN: To grow food, place GROWING ZONES using the Architect menu.\n\nThey can only be placed on fertile ground. -->
-  <GrowingFood.helpText>برای پرورش غذا، GROWING ZONES را با استفاده از منوی معمار قرار دهید.\n\nآنها را فقط می‌توان در زمین حاصلخیز قرار داد.</GrowingFood.helpText>
+  <GrowingFood.helpText>برای پرورش غذا، مناطق کشت (GROWING ZONES) را با استفاده از منوی معمار ایجاد کنید.\n\nآن‌ها را فقط می‌توان در زمین‌های حاصلخیز قرار داد.</GrowingFood.helpText>
   
   <!-- EN: History tab -->
   <HistoryTab.label>برگه تاریخچه</HistoryTab.label>
   <!-- EN: You can see a record of your colony's fortunes over time in the HISTORY tab at the bottom of the screen. -->
-  <HistoryTab.helpText>می‌توانید رکوردی از ثروت مستعمره خود در طول زمان را در برگه HISTORY در پایین صفحه مشاهده کنید.</HistoryTab.helpText>
+  <HistoryTab.helpText>می‌توانید رکوردی از وضعیت مستعمره خود در طول زمان را در برگه HISTORY (تاریخچه) در پایین صفحه مشاهده کنید.</HistoryTab.helpText>
   
   <!-- EN: Home area -->
   <HomeArea.label>منطقه خانه</HomeArea.label>
   <!-- EN: The HOME AREA tells your colonists which area to clean and where to extinguish fires.\n\nDefine the HOME AREA with the Zones category under the Architect menu. -->
-  <HomeArea.helpText>HOME AREA به ساکنان شما می‌گوید که کدام منطقه را تمیز کنند و کجا آتش را خاموش کنند.\n\nمنطقه خانه را با دسته Zones در منوی Architect تعریف کنید.</HomeArea.helpText>
+  <HomeArea.helpText>منطقه خانه (HOME AREA) به استعمارگران شما می‌گوید که کدام منطقه را تمیز کنند و کجا آتش را خاموش کنند.\n\nمنطقه خانه را با استفاده از دسته‌بندی Zones در منوی معمار تعریف کنید.</HomeArea.helpText>
   
   <!-- EN: Hostility response modes -->
   <HostilityResponse.label>حالت های واکنش خصمانه</HostilityResponse.label>
   <!-- EN: You can configure how colonists should automatically respond to threats like predatory animals.\n\nChoose from FLEE, ATTACK, and IGNORE modes in the ASSIGN menu. -->
-  <HostilityResponse.helpText>می‌توانید نحوه واکنش مستعمره‌نشین‌ها به‌طور خودکار به تهدیدهایی مانند حیوانات درنده را پیکربندی کنید.\n\nدر منوی ASSIGN از بین حالت‌های FLEE، ATTACK، و IGNORE انتخاب کنید.</HostilityResponse.helpText>
+  <HostilityResponse.helpText>می‌توانید نحوه واکنش استعمارگران به‌طور خودکار به تهدیدهایی مانند حیوانات درنده را پیکربندی کنید.\n\nدر منوی ASSIGN از بین حالت‌های FLEE، ATTACK، و IGNORE انتخاب کنید.</HostilityResponse.helpText>
   
   <!-- EN: Info card -->
   <InfoCard.label>کارت اطلاعات</InfoCard.label>
@@ -115,12 +115,12 @@
   <!-- EN: Manual work priorities -->
   <ManualWorkPriorities.label>اولویت های کار دستی</ManualWorkPriorities.label>
   <!-- EN: One of the most important parts of RimWorld is choosing good work settings for your colonists.\n\nPoor work settings can leave essential work unfinished for a long time while colonists waste time on unimportant tasks.\n\nTo give more control over what work colonists do, you can use the Manual Priorities mode in the WORK tab.\n\nIn this mode, each colonist has a priority number for each work type. Colonists will do priority 1 work from left to right, then priority 2 work from left to right, and so on.\n\nIntelligent use of these setting is essential for a large, well-automated colony. -->
-  <ManualWorkPriorities.helpText>یکی از مهم‌ترین بخش‌های RimWorld، انتخاب تنظیمات کار خوب برای مستعمره‌نشین‌هایتان است.\n\nتنظیمات ضعیف کار می‌تواند کارهای ضروری را برای مدت طولانی ناتمام بگذارد در حالی که مستعمره‌نشینان وقت خود را برای کارهای غیر مهم تلف می‌کنند.\n\nبرای کنترل بیشتر بر کاری که مستعمره‌نشینان انجام می‌دهند، می‌توانید از حالت اولویت‌های دستی در برگه WORK استفاده کنید.\n\nدر هر حالت یک عدد قبلی برای هر کار یک عدد مشترک دارد. مستعمره نشینان کار اولویت 1 را از چپ به راست، سپس اولویت 2 از چپ به راست و غیره انجام می‌دهند.\n\nاستفاده هوشمندانه از این تنظیمات برای یک مستعمره بزرگ و خودکار ضروری است.</ManualWorkPriorities.helpText>
+  <ManualWorkPriorities.helpText>یکی از مهم‌ترین بخش‌های RimWorld، انتخاب تنظیمات کار مناسب برای استعمارگران است.\n\nتنظیمات نامناسب کار می‌تواند کارهای ضروری را برای مدت طولانی ناتمام بگذارد در حالی که استعمارگران وقت خود را برای کارهای غیرضروری تلف می‌کنند.\n\nبرای کنترل بیشتر بر کاری که استعمارگران انجام می‌دهند، می‌توانید از حالت اولویت‌های دستی در تب WORK استفاده کنید.\n\nدر این حالت، هر استعمارگر برای هر نوع کار، یک عدد اولویت دارد. استعمارگران کارهای اولویت 1 را از چپ به راست، سپس کارهای اولویت 2 را از چپ به راست، و به همین ترتیب انجام می‌دهند.\n\nاستفاده هوشمندانه از این تنظیمات برای یک مستعمره بزرگ و خودکار ضروری است.</ManualWorkPriorities.helpText>
   
   <!-- EN: Medical operations -->
   <MedicalOperations.label>عملیات پزشکی</MedicalOperations.label>
   <!-- EN: To assign a medical operation, like organ harvesting or prosthetics installation, open a colonist's HEALTH tab, then switch to the OPERATIONS sub-tab. -->
-  <MedicalOperations.helpText>برای اختصاص یک عمل پزشکی، مانند برداشت عضو یا نصب پروتز، برگه سلامت یک مستعمره را باز کنید، سپس به برگه فرعی OPERATIONS بروید.</MedicalOperations.helpText>
+  <MedicalOperations.helpText>برای اختصاص یک عمل پزشکی، مانند برداشت عضو یا نصب پروتز، برگه سلامت یک استعمارگر را باز کنید، سپس به برگه فرعی OPERATIONS بروید.</MedicalOperations.helpText>
   
   <!-- EN: Mining -->
   <Mining.label>معدن</Mining.label>
@@ -130,7 +130,7 @@
   <!-- EN: Outfits -->
   <Outfits.label>لباس</Outfits.label>
   <!-- EN: Colonists will automatically try to wear the newest, highest-quality apparel they can.\n\nYou don't need to manually assign each piece of apparel to colonists (though you can, if you wish).\n\nTo assign colonists restrictions on how to dress, open the ASSIGN tab, use the "Manage apparel policies" dialog box to design a new outfit, and then assign the outfit to colonists. -->
-  <Outfits.helpText>مستعمره‌نشین‌ها به‌طور خودکار سعی می‌کنند جدیدترین و باکیفیت‌ترین لباس‌هایی را که می‌توانند بپوشند.\n\nنیازی ندارید که هر یک از لباس‌ها را به‌صورت دستی به مستعمره‌نشینان اختصاص دهید (البته در صورت تمایل می‌توانید).\n\nبرای تعیین محدودیت‌هایی برای افراد مستعمره‌نشین در نحوه لباس پوشیدن، برگه ASSIGN را باز کنید، از «مدیریت کادر گفتگو، اختصاص دادن خط‌مشی‌های لباس به هم‌تنظیم و طراحی لباس‌های جدید» استفاده کنید.</Outfits.helpText>
+  <Outfits.helpText>استعمارگران به‌طور خودکار سعی می‌کنند جدیدترین و باکیفیت‌ترین لباس‌هایی را که می‌توانند بپوشند.\n\nنیازی ندارید که هر یک از لباس‌ها را به‌صورت دستی به استعمارگران اختصاص دهید (البته در صورت تمایل می‌توانید).\n\nبرای تعیین محدودیت‌هایی برای استعمارگران در نحوه لباس پوشیدن، برگه ASSIGN را باز کنید، از «مدیریت کادر گفتگو، طراحی لباس‌های جدید و اختصاص دادن خط‌مشی‌های لباس به هم‌تنظیم» استفاده کنید.</Outfits.helpText>
   
   <!-- EN: Pausing -->
   <Pause.label>مکث</Pause.label>
@@ -150,7 +150,7 @@
   <!-- EN: Stockpiles -->
   <Stockpiles.label>انبارها</Stockpiles.label>
   <!-- EN: Your colonists need somewhere to store items. Designate a STOCKPILE for them to store things.\n\nFind the stockpile in the ZONES section of the ARCHITECT menu in the lower-left. -->
-  <Stockpiles.helpText>مستعمرات شما به جایی برای ذخیره اقلام نیاز دارند. یک STOCKPILE برای آنها تعیین کنید تا چیزها را ذخیره کنند.\n\nذخیره را در بخش ZONES منوی ARCHITECT در پایین سمت چپ پیدا کنید.</Stockpiles.helpText>
+  <Stockpiles.helpText>مستعمارگران شما به جایی برای ذخیره اقلام نیاز دارند. یک کپسول پرتاب برای آنها تعیین کنید تا چیزها را ذخیره کنند.\n\nکپسول پرتاب را در بخش ZONES منوی ARCHITECT در پایین سمت چپ پیدا کنید.</Stockpiles.helpText>
   
   <!-- EN: Storage tab -->
   <StorageTab.label>برگه ذخیره سازی</StorageTab.label>
@@ -165,7 +165,7 @@
   <!-- EN: Time assignments -->
   <TimeAssignments.label>تکالیف زمانی</TimeAssignments.label>
   <!-- EN: You can modify what time of day colonists should do different activities using the SCHEDULE tab. -->
-  <TimeAssignments.helpText>می‌توانید با استفاده از برگه SCHEDULE، ساعاتی از روز را که مستعمره‌نشینان باید فعالیت‌های مختلف انجام دهند، تغییر دهید.</TimeAssignments.helpText>
+  <TimeAssignments.helpText>می‌توانید با استفاده از برگه SCHEDULE، ساعاتی از روز را که استعمارگران باید فعالیت‌های مختلف انجام دهند، تغییر دهید.</TimeAssignments.helpText>
   
   <!-- EN: Time controls -->
   <TimeControls.label>کنترل های زمان</TimeControls.label>
@@ -177,6 +177,6 @@
   <!-- EN: Work settings -->
   <WorkTab.label>تنظیمات کار</WorkTab.label>
   <!-- EN: You can set each colonist's work settings in the WORK tab at the bottom left of the screen.\n\nThey will always do the highest priority work that they can find.\n\nIf nobody has a certain work type assigned, or if they are busy with higher-priority tasks, it will never get done. -->
-  <WorkTab.helpText>می‌توانید تنظیمات کار هر مستعمره‌نشین را در برگه WORK در سمت چپ پایین صفحه تنظیم کنید.\n\nآنها همیشه بالاترین اولویت کاری را که می‌توانند پیدا کنند را انجام می‌دهند.\n\nاگر هیچ‌کس نوع کار خاصی را تعیین نکرده باشد، یا اگر مشغول کارهای با اولویت بالاتر باشد، هرگز انجام نخواهد شد.</WorkTab.helpText>
+  <WorkTab.helpText>می‌توانید تنظیمات کار هر استعمارگر را در برگه WORK در سمت چپ پایین صفحه تنظیم کنید.\n\nآن‌ها همیشه بالاترین اولویت کاری را که قادرند انجام دهند، انجام می‌دهند.\n\nاگر هیچ‌کدام از استعمارگران نوع کار خاصی را تعیین نکرده باشند، یا اگر مشغول کارهای با اولویت بالاتر باشند، آن کار هرگز انجام نخواهد شد.</WorkTab.helpText>
   
 </LanguageData>

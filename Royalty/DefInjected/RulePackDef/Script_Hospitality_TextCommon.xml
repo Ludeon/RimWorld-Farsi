@@ -58,8 +58,8 @@
     <li>lodgersLabelSingOrPlural(lodgersCount>=2)->[lodgersLabelPlural]</li>
     <li>lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef]</li>
     <li>lodgersLabelSingOrPluralDef(lodgersCount>=2)->[lodgersLabelPlural]</li>
-    <li>شامل کودکان (اولویت=-999)-></li>
-    <li>IncludesChildren(childCount==1)->\n\nیکی از [lodgersLabelSingOrPluralDef] کودک است.</li>
+    <li>includesChildren(priority=-999)-></li>
+    <li>includesChildren(childCount==1)->\n\nیکی از [lodgersLabelSingOrPluralDef] کودک است.</li>
     <li>includesChildren(childCount>=2)->\n\nبرخی از [lodgersLabelSingOrPluralDef] کودکان هستند.</li>
     <li>healthInfo-></li>
     <li>HealthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>

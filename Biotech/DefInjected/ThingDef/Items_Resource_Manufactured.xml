@@ -41,13 +41,13 @@
   <!-- EN: By studying the powerfocus chip, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>با مطالعه تراشه فوکوس قدرت، {PAWN_labelShort} بینش لازم برای پروژه(های) تحقیقاتی {RESEARCH} را به دست آورده است.\n\nمحققان شما اکنون می‌توانند از نیمکت های تحقیقاتی برای شروع تحقیق در مورد نحوه استفاده واقعی از این فناوری استفاده کنند.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetter>
   <!-- EN: Powerfocus chip studied: {RESEARCH} unlocked -->
-  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>تراشه Powerfocus مطالعه شده: {RESEARCH} باز شده است</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>چیپ پاورفاکس مورد بررسی: {RESEARCH} باز شد</PowerfocusChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
   <!-- EN: Choose who should analyze this -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.guiLabelString>انتخاب کنید چه کسی باید این را تحلیل کند</PowerfocusChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
   <!-- EN: Can be analyzed by a colonist. -->
   <PowerfocusChip.comps.CompAnalyzableUnlockResearch.inspectString>می‌تواند توسط یک استعمارگر تجزیه و تحلیل شود.</PowerfocusChip.comps.CompAnalyzableUnlockResearch.inspectString>
   <!-- EN: Analyze powerfocus chip -->
-  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>تجزیه و تحلیل تراشه powerfocus</PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>
+  <PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>تحلیل چیپ پاورفوس</PowerfocusChip.comps.CompAnalyzableUnlockResearch.jobString>
   
   <!-- EN: tox shell -->
   <Shell_Toxic.label>پوسته سمی</Shell_Toxic.label>
@@ -82,7 +82,7 @@
   <!-- EN: basic subcore -->
   <SubcoreBasic.label>زیر هسته اصلی</SubcoreBasic.label>
   <!-- EN: The simplest possible mechanoid brain, this is a tiny psychodynamic substrate unit housing a dull subpersona. Since this is only a basic-tier subcore, it can only drive the simplest of mechanoids.\n\nLike all mechanoid subcores, it contains a subpersona with a psychic presence, albeit a very faint one. -->
-  <SubcoreBasic.description>ساده‌ترین مغز مکانیکی ممکن، این یک واحد بستر روان پویشی کوچک است که یک زیرشخص کسل کننده را در خود جای داده است. از آنجایی که این فقط یک زیرهسته سطح پایه است، فقط می‌تواند ساده‌ترین مکانوئیدها را هدایت کند.\n\nمثل همه زیرهسته های مکانیکی، حاوی یک زیرشخص با حضور روانی است، البته بسیار ضعیف.</SubcoreBasic.description>
+  <SubcoreBasic.description>ساده‌ترین مغز مکانیکی ممکن، این یک واحد بستر روان پویشی کوچک است که یک زیرشخص کسل کننده را در خود جای داده است. از آنجایی که این فقط یک زیرهسته سطح پایه است، فقط می‌تواند ساده‌ترین مکانویدها را هدایت کند.\n\nمثل همه زیرهسته های مکانیکی، حاوی یک زیرشخص با حضور روانی است، البته بسیار ضعیف.</SubcoreBasic.description>
   
   <!-- EN: high subcore -->
   <SubcoreHigh.label>زیرهسته بالا</SubcoreHigh.label>
@@ -92,7 +92,7 @@
   <!-- EN: standard subcore -->
   <SubcoreRegular.label>زیر هسته استاندارد</SubcoreRegular.label>
   <!-- EN: A standard-tier mechanoid brain, this is a psychodynamic substrate unit supporting a thinking subpersona. This particular subcore is strong enough to drive standard-tier mechanoids.\n\nMechanoids are more than robots, and this is more than a silicon computer. Its thinking, psychically-present subpersona makes it more adaptable than silicon systems. However, this also means it can only be produced by analog pattern transfer from another thinking mind. -->
-  <SubcoreRegular.description>یک مغز مکانیویید سطح استاندارد، این یک واحد بستر روان پویا است که از یک زیرشخص متفکر پشتیبانی می‌کند. این زیرهسته خاص به اندازه کافی قوی است که بتواند مکانیزم های سطح استاندارد را هدایت کند.\n\nمکانوئیدها بیشتر از ربات‌ها هستند و این بیشتر از یک رایانه سیلیکونی است. زیرشخصیت ذهنی و روانی آن، آن را نسبت به سیستم های سیلیکونی سازگارتر می‌کند. با این حال، این بدان معناست که تنها با انتقال الگوی آنالوگ از ذهن متفکر دیگری قابل تولید است.</SubcoreRegular.description>
+  <SubcoreRegular.description>یک مغز مکانیویید سطح استاندارد، این یک واحد بستر روان‌شناختی است که از یک زیرشخص متفکر پشتیبانی می‌کند. این زیرهسته خاص به اندازه کافی قوی است که بتواند مکانیویدها‌ے سطح استاندارد را هدایت کند.\nمکانویدها‌ے بیشتر از ربات‌ها هستند و این بیشتر از یک رایانه سیلیکونی است. زیرشخصیت ذهنی و روانی آن، آن را نسبت به سیستم‌های سیلیکونی سازگارتر می‌کند. با این حال، این بدان معناست که تنها با انتقال الگوی آنالوگ از یک ذهن متفکر دیگر قابل تولید است.</SubcoreRegular.description>
   
   <!-- EN: toxic wastepack -->
   <Wastepack.label>بسته زباله سمی</Wastepack.label>

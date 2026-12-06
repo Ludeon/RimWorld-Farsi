@@ -5,9 +5,9 @@
   <!-- EN: Deities -->
   <Deities>خدایان</Deities>
   <!-- EN: Show all ideoligions -->
-  <ButtonShowAllIdeoligions>نشان دادن همه ایدئولوژی‌ها</ButtonShowAllIdeoligions>
+  <ButtonShowAllIdeoligions>نشان دادن همه آیین‌ها</ButtonShowAllIdeoligions>
   <!-- EN: Ideoligion of -->
-  <IdeoligionOf>ایدئولوژی از</IdeoligionOf>
+  <IdeoligionOf>آیین متعلق به</IdeoligionOf>
   <!-- EN: Memes -->
   <Memes>میم‌ها</Memes>
   <!-- EN: Narrative -->
@@ -17,13 +17,13 @@
   <!-- EN: Edit narrative -->
   <EditNarrative>ویرایش روایت</EditNarrative>
   <!-- EN: Lock or unlock the ideoligion's narrative. When locked, the narrative text will not auto-regenerate if the ideoligion is changed. -->
-  <LockButtonDesc>قفل یا باز کردن روایت ایدئولوژی. وقتی قفل باشد، متن روایت در صورت تغییر ایدئولوژی به طور خودکار بازسازی نمی‌شود.</LockButtonDesc>
+  <LockButtonDesc>قفل یا باز کردن روایت آیین. وقتی قفل باشد، متن روایت در صورت تغییر آیین به طور خودکار بازسازی نمی‌شود.</LockButtonDesc>
   <!-- EN: {0} lock is currently on. The {1} will not auto-regenerate. -->
   <LockInOn>قفل {0} در حال حاضر روشن است. {1} به طور خودکار بازسازی نمی‌شود.</LockInOn>
   <!-- EN: {0} lock is currently off. The {1} text can auto-regenerate. -->
   <LockInOff>قفل {0} در حال حاضر خاموش است. متن {1} می‌تواند به طور خودکار بازسازی شود.</LockInOff>
   <!-- EN: Lock or unlock the name of this precept. When locked, the precept name will not auto-regenerate if the ideoligion is changed. -->
-  <LockPreceptNameButtonDesc>قفل یا باز کردن نام این اصل. وقتی قفل باشد، نام اصل در صورت تغییر ایدئولوژی به طور خودکار بازسازی نمی‌شود.</LockPreceptNameButtonDesc>
+  <LockPreceptNameButtonDesc>قفل یا باز کردن نام این اصل. وقتی قفل باشد، نام اصل در صورت تغییر آیین به طور خودکار بازسازی نمی‌شود.</LockPreceptNameButtonDesc>
   <!-- EN: Precepts -->
   <Precepts>اصول</Precepts>
   <!-- EN: Rituals -->
@@ -71,7 +71,7 @@
   <!-- EN: Structure -->
   <StructureMeme>ساختار</StructureMeme>
   <!-- EN: An ideoligion's structure determines the kind of entities and forces it sees as important to the moral structure of the universe. It has no direct gameplay effects. -->
-  <StructureMemeTip>ساختار یک ایدئولوژی نوع موجودات و نیروهایی را که برای ساختار اخلاقی جهان مهم می‌داند، تعیین می‌کند. هیچ تأثیر مستقیمی بر گیم‌پلی ندارد.</StructureMemeTip>
+  <StructureMemeTip>ساختار یک آیین، نوع موجودات و نیروهایی را که برای ساختار اخلاقی جهان مهم می‌داند، تعیین می‌کند. این مورد هیچ تأثیر مستقیمی بر گیم‌پلی ندارد.</StructureMemeTip>
   <!-- EN: Adjective -->
   <Adjective>صفت</Adjective>
   <!-- EN: Ritual room -->
@@ -131,9 +131,9 @@
   <!-- EN: all -->
   <All>همه</All>
   <!-- EN: Relics are objects of spiritual or ideological significance. They can be discovered by completing long and dangerous quests. A relic can be installed in a reliquary to attract pilgrims, enhance rituals, and strengthen an ideoligion's ability to convert outsiders. -->
-  <RelicTip>یادگارها اشیایی با اهمیت معنوی یا ایدئولوژیکی هستند. می‌توان آن‌ها را با تکمیل مأموریت‌های طولانی و خطرناک کشف کرد. یک یادگار می‌تواند در یک یادگارخانه نصب شود تا زائران را جذب کند، مراسم را بهبود بخشد و توانایی یک ایدئولوژی را برای تبدیل افراد خارجی تقویت کند.</RelicTip>
+  <RelicTip>یادگارها اشیایی با اهمیت معنوی یا آیین‌گرایانه هستند. آن‌ها را می‌توان با تکمیل مأموریت‌های طولانی و خطرناک کشف کرد. یک یادگار را می‌توان در یک یادگارخانه نصب کرد تا زائران را جذب کند، مراسم را بهبود بخشد و توانایی یک آیین را برای تبدیل افراد خارجی تقویت کند.</RelicTip>
   <!-- EN: Relics are objects of spiritual or ideological significance. They can be discovered by completing long and dangerous quests. A relic can be installed in a reliquary to attract pilgrims and enhance rituals. -->
-  <RelicTipClassic>یادگارها اشیایی با اهمیت معنوی یا ایدئولوژیکی هستند. می‌توان آن‌ها را با تکمیل مأموریت‌های طولانی و خطرناک کشف کرد. یک یادگار می‌تواند در یک یادگارخانه نصب شود تا زائران را جذب کند و مراسم را بهبود بخشد.</RelicTipClassic>
+  <RelicTipClassic>یادگارها اشیایی با اهمیت معنوی یا آیین‌گرایانه هستند. آن‌ها را می‌توان با تکمیل مأموریت‌های طولانی و خطرناک کشف کرد. یک یادگار را می‌توان در یک یادگارخانه نصب کرد تا زائران را جذب کند و مراسم را بهبود بخشد.</RelicTipClassic>
   <!-- EN: animal -->
   <Animal>حیوان</Animal>
   <!-- EN: Venerated animals -->
@@ -193,16 +193,16 @@
   
   
   <!-- EN: Since this ideoligion is so new and has so few followers on this planet, it is fluid. This means that it can develop over time.\n\nDeveloping the ideoligion costs development points. You can earn development points by completing rituals and quests related to this ideoligion.\n\nWith enough development points, you can reform the ideoligion with new memes, precepts, styles, and more. -->
-  <FluidIdeoTip>از آنجایی که این ایدئولوژی بسیار جدید است و پیروان کمی در این سیاره دارد، سیال است. این بدان معناست که می‌تواند با گذشت زمان توسعه یابد.\n\nتوسعه ایدئولوژی هزینه امتیازات توسعه دارد. می‌توانید با تکمیل مراسم و مأموریت‌های مربوط به این ایدئولوژی، امتیازات توسعه کسب کنید.\n\nبا امتیازات توسعه کافی، می‌توانید ایدئولوژی را با میم‌ها، اصول، سبک‌ها و موارد دیگر اصلاح کنید.</FluidIdeoTip>
+  <FluidIdeoTip>از آنجایی که این آیین بسیار جدید است و پیروان کمی در این سیاره دارد، سیال است. این بدان معناست که می‌تواند با گذشت زمان توسعه یابد.\n\n توسعه آیین هزینه امتیازات توسعه دارد. می‌توانید با تکمیل مراسم و مأموریت‌های مربوط به این آیین، امتیازات توسعه کسب کنید.\n\n با امتیازات توسعه کافی، می‌توانید آیین را با میم‌ها، اصول، سبک‌ها و موارد دیگر اصلاح کنید.</FluidIdeoTip>
   <!-- EN: How to get development points -->
   <FluidIdeoTipGetPoints>چگونه امتیازات توسعه کسب کنیم</FluidIdeoTipGetPoints>
   <!-- EN: Convert someone to your ideoligion -->
-  <FluidIdeoTipGetPoinsByConversion>تبدیل کسی به ایدئولوژی شما</FluidIdeoTipGetPoinsByConversion>
+  <FluidIdeoTipGetPoinsByConversion>تبدیل کسی به آیین شما</FluidIdeoTipGetPoinsByConversion>
 
   <!-- EN: {0} unlocks things which you cannot build because they require memes that none of your people believe -->
   <ResearchProjectHasDefsWithMissingMemes>{0} چیزهایی را باز می‌کند که نمی‌توانید بسازید زیرا به میم‌هایی نیاز دارند که هیچ‌یک از افراد شما به آن‌ها اعتقاد ندارند</ResearchProjectHasDefsWithMissingMemes>
   <!-- EN: Warning: This kind of work is opposed by {0_possessive} ideoligion, so it may make this person unhappy. -->
-  <SelectedWorkTypeOpposedByIdeo>هشدار: این نوع کار با ایدئولوژی {0_possessive} مخالف است، بنابراین ممکن است این فرد را ناراضی کند.</SelectedWorkTypeOpposedByIdeo>
+  <SelectedWorkTypeOpposedByIdeo>هشدار: این نوع کار با آیین {0_possessive} مخالف است، بنابراین ممکن است این استعمارگر را ناراضی کند.</SelectedWorkTypeOpposedByIdeo>
 
   <!-- EN: Development points -->
   <DevelopmentPoints>امتیازات توسعه</DevelopmentPoints>

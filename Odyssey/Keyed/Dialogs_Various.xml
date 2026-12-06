@@ -11,7 +11,7 @@
   <!-- EN: The following will be left behind -->
   <AnimalsWillBeLeftBehind>موارد زیر پشت سر گذاشته خواهند شد</AnimalsWillBeLeftBehind>
   <!-- EN: The following people and animals from another faction will be taken with you. This will upset their faction, potentially turning them hostile -->
-  <PawnsKidnappedOnGravship>افراد و حیوانات زیر از یک فراکسیون دیگر با شما برده خواهند شد. این کار فراکسیون آنها را ناراحت خواهد کرد و ممکن است آنها را خصمانه کند</PawnsKidnappedOnGravship>
+  <PawnsKidnappedOnGravship>افراد و حیوانات زیر از یک گروه دیگر با شما برده خواهند شد. این کار گروه آنها را ناراحت خواهد کرد و ممکن است آنها را خصمانه کند.</PawnsKidnappedOnGravship>
   <!-- EN: The following buildings are not fully on the gravship and will be left behind -->
   <BuildingsWillBeLeftBehind>ساختمان‌های زیر کاملاً روی کشتی گرانشی نیستند و پشت سر گذاشته خواهند شد</BuildingsWillBeLeftBehind>
   <!-- EN: Some substructure has invalid placement and will be left behind -->
@@ -39,9 +39,9 @@
   <!-- EN: Order all colony animals to board the gravship. The gravship won’t launch until they are aboard. -->
   <GravshipBoardColonyAnimalsTooltip>به تمام حیوانات مستعمره دستور دهید که سوار کشتی گرانشی شوند. کشتی گرانشی تا زمانی که آنها سوار نشوند پرتاب نخواهد شد.</GravshipBoardColonyAnimalsTooltip>
   <!-- EN: Board colony mechanoids -->
-  <GravshipBoardColonyMechsLabel>سوار کردن مکانوئیدهای مستعمره</GravshipBoardColonyMechsLabel>
+  <GravshipBoardColonyMechsLabel>سوار کردن مکانویدها / مکانویدها</GravshipBoardColonyMechsLabel>
   <!-- EN: Order all colony mechanoids to board the gravship. The gravship won’t launch until they are aboard. -->
-  <GravshipBoardColonyMechsTooltip>به تمام مکانوئیدهای مستعمره دستور دهید که سوار کشتی گرانشی شوند. کشتی گرانشی تا زمانی که آنها سوار نشوند پرتاب نخواهد شد.</GravshipBoardColonyMechsTooltip>
+  <GravshipBoardColonyMechsTooltip>به تمام مکانویدها / مکانویدها دستور دهید که سوار کشتی گرانشی شوند. کشتی گرانشی تا زمانی که آنها سوار نشوند پرتاب نخواهد شد.</GravshipBoardColonyMechsTooltip>
 
   <!-- EN: {0} are hostile. If you land here they will attack you. -->
   <ConfirmLandOnHostileFactionBase>{0} خصمانه هستند. اگر اینجا فرود بیایید به شما حمله خواهند کرد.</ConfirmLandOnHostileFactionBase>
@@ -52,7 +52,7 @@
   <ConfirmLand>در هر صورت اینجا فرود بیایید؟</ConfirmLand>
 
   <!-- EN: Orbital locations are dangerous. Make sure you're prepared:\n - Equip your colonists with vacsuits or other advanced armors.\n - Plan your return trip. Living in orbit for extended periods is extremely challenging. -->
-  <OrbitalWarning>مکان‌های مداری خطرناک هستند. مطمئن شوید آماده هستید:\n - مهاجران خود را با لباس‌های خلأ یا زره‌های پیشرفته دیگر مجهز کنید.\n - سفر بازگشت خود را برنامه‌ریزی کنید. زندگی در مدار برای مدت طولانی بسیار چالش‌برانگیز است.</OrbitalWarning>
+  <OrbitalWarning>مکان‌های مداری خطرناک هستند. مطمئن شوید آماده هستید:\n - استعمارگران خود را با لباس‌های خلأ یا زره‌های پیشرفته دیگر مجهز کنید.\n - سفر بازگشت خود را برنامه‌ریزی کنید. زندگی در مدار برای مدت طولانی بسیار چالش‌برانگیز است.</OrbitalWarning>
   <!-- EN: Prepare your gravship for orbit:\n- Use airtight walls and doors.\n- Ensure rooms are well heated and fully roofed.\n- Construct oxygen pumps. -->
   <OrbitalWarning_Gravship>کشتی گرانشی خود را برای مدار آماده کنید:\n- از دیوارها و درهای هواگیر استفاده کنید.\n- اطمینان حاصل کنید اتاق‌ها به خوبی گرم شده و کاملاً سقف دارند.\n- پمپ‌های اکسیژن بسازید.</OrbitalWarning_Gravship>
   <!-- EN: Warning -->

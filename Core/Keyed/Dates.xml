@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Time -->
@@ -8,7 +8,14 @@
   <!-- EN: Year -->
   <ClockYear>سال</ClockYear>
   <!-- EN: Days passed since your arrival: {0}\nCurrent quadrum: {4}\nLocal season: {2}\n\nThe year is divided into 4 quadrums of {3} days each. Quadrums are the same everywhere, while seasons are different in different places.\n\nLocal seasons for each quadrum:\n{5} -->
-  <DateReadoutTip>روزهای سپری شده از زمان ورود شما: {0}\nچهارم فعلی: {4}\nفصل محلی: {2}\n\nسال به ۴ چهارم {3} روزه تقسیم می‌شود. چهارم‌ها در همه جا یکسان هستند، در حالی که فصل‌ها در مکان‌های مختلف متفاوتند.\n\nفصل‌های محلی برای هر چهارم:\n{5}</DateReadoutTip>
+  <DateReadoutTip>روزهای سپری‌شده از زمان ورود شما: {0}
+کوادروم فعلی: {4}
+فصل محلی: {2}
+
+سال به ۴ کوادروم {3} روزه تقسیم می‌شود. کوادروم‌ها در همه جا یکسان هستند، در حالی که فصل‌ها در مکان‌های مختلف متفاوت‌اند.
+
+فصل‌های محلی برای هر کوادروم:
+{5}</DateReadoutTip>
 
   <!-- EN: {0} of {1}, {2} -->
   <FullDate>{0} {1}، {2}</FullDate>

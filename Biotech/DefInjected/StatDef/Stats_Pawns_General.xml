@@ -51,12 +51,12 @@
   <!-- EN: repair energy cost -->
   <MechEnergyLossPerHP.label>هزینه انرژی تعمیر</MechEnergyLossPerHP.label>
   <!-- EN: The amount of energy that this mechanoid loses for every 100 damage repaired. -->
-  <MechEnergyLossPerHP.description>مقدار انرژی که این مکانوئید به ازای هر 100 آسیب تعمیر شده از دست می‌دهد.</MechEnergyLossPerHP.description>
+  <MechEnergyLossPerHP.description>مقدار انرژی که این مکانوید به ازای هر 100 آسیب تعمیر شده از دست می‌دهد.</MechEnergyLossPerHP.description>
   
   <!-- EN: energy usage multiplier -->
   <MechEnergyUsageFactor.label>ضریب مصرف انرژی</MechEnergyUsageFactor.label>
   <!-- EN: A multiplier on how fast a mechanoid consumes its energy reserves while operating. -->
-  <MechEnergyUsageFactor.description>یک ضریب در مورد سرعت مصرف یک مکانوئید ذخایر انرژی خود در حین کار.</MechEnergyUsageFactor.description>
+  <MechEnergyUsageFactor.description>یک ضریب در مورد سرعت مصرف یک مکانوید ذخایر انرژی خود در حین کار.</MechEnergyUsageFactor.description>
   
   <!-- EN: mech gestation speed -->
   <MechFormingSpeed.label>سرعت حاملگی مکانیکی</MechFormingSpeed.label>
@@ -71,7 +71,7 @@
   <!-- EN: mech remote shield distance -->
   <MechRemoteShieldDistance.label>فاصله سپر از راه دور مکانیکی</MechRemoteShieldDistance.label>
   <!-- EN: The maximum range at which a mechanitor can place a shield on a mechanoid. -->
-  <MechRemoteShieldDistance.description>حداکثر محدوده‌ای که یک مکانیتور می‌تواند یک سپر را روی یک مکانوئید قرار دهد.</MechRemoteShieldDistance.description>
+  <MechRemoteShieldDistance.description>حداکثر محدوده‌ای که یک [[mechanitor]] می‌تواند یک سپر را روی یک [[mechanoid]] قرار دهد.</MechRemoteShieldDistance.description>
   
   <!-- EN: mech remote shield energy -->
   <MechRemoteShieldEnergy.label>انرژی سپر از راه دور مکانیکی</MechRemoteShieldEnergy.label>
@@ -96,6 +96,6 @@
   <!-- EN: wastepacks per recharge -->
   <WastepacksPerRecharge.label>بسته های زباله در هر شارژ مجدد</WastepacksPerRecharge.label>
   <!-- EN: How many toxic wastepacks this mechanoid will generate at a mech recharger when going from 0 to 100% energy. Larger mechanoids will generally create more toxic wastepacks. -->
-  <WastepacksPerRecharge.description>وقتی از 0 به 100 درصد انرژی می‌رسد، این مکانوئید در یک شارژر مکانیکی چند بسته زباله سمی تولید می‌کند. مکانیسم‌های بزرگ‌تر معمولاً بسته‌های زباله سمی بیشتری ایجاد می‌کنند.</WastepacksPerRecharge.description>
+  <WastepacksPerRecharge.description>وقتی از 0 به 100 درصد انرژی می‌رسد، این مکانوید در یک شارژر مکانیکی چند بسته زباله سمی تولید می‌کند. مکانیسم‌های بزرگ‌تر معمولاً بسته‌های زباله سمی بیشتری ایجاد می‌کنند.</WastepacksPerRecharge.description>
   
 </LanguageData>

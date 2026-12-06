@@ -37,11 +37,11 @@
   <!-- EN: {PAWN_nameDef}'s mechlink available -->
   <LetterLabelMechanitorCasketOpened>مکلینک {PAWN_nameDef} موجود است</LetterLabelMechanitorCasketOpened>
   <!-- EN: You have found the corpse of an ancient mechanitor!\n\nExtract {PAWN_possessive} mechlink by selecting a colonist and right-clicking the corpse. -->
-  <LetterMechanitorCasketOpened>شما جسد یک مکانیتور باستانی را پیدا کرده‌اید!\n\nمکلینک {PAWN_possessive} را با انتخاب یک مستعمره‌نشین و کلیک راست روی جسد استخراج کنید.</LetterMechanitorCasketOpened>
+  <LetterMechanitorCasketOpened>شما جسد یک مکانوید / مکانویدها باستانی را پیدا کرده‌اید!\n\nمکلینک {PAWN_possessive} را با انتخاب یک استعمارگر و کلیک راست روی جسد استخراج کنید.</LetterMechanitorCasketOpened>
   <!-- EN: Mechanitor casket found -->
   <LetterLabelMechanitorCasketFound>تابوت مکانیتور پیدا شد</LetterLabelMechanitorCasketFound>
   <!-- EN: You have discovered a mechanitor's cryptosleep casket!\n\nOpen it to find them inside. -->
-  <LetterMechanitorCasketFound>شما تابوت کریپتوسلیپ یک مکانیتور را کشف کرده‌اید!\n\nآن را باز کنید تا آن‌ها را در داخل پیدا کنید.</LetterMechanitorCasketFound>
+  <LetterMechanitorCasketFound>شما تابوت کریپتوخواب یک مکانیتور را کشف کرده‌اید!\n\nآن را باز کنید تا او را در داخل پیدا کنید.</LetterMechanitorCasketFound>
   
   <!-- Pawns lost because map closed (including mechs) -->
   <!-- EN: Your caravan has been lost. The following people, animals and mechanoids have been lost with it -->
@@ -62,7 +62,7 @@
   <!-- EN: By tradition {0_nameDef}, {0_parentage}, is a {0_legalStatus}, but exceptions can be made....  Should {0_nameDef} remain a {0_legalStatus}? -->
   <LetterChildLegalStatus>طبق سنت {0_nameDef}، {0_parentage}، یک {0_legalStatus} است، اما استثنائاتی می‌توان قائل شد.... آیا {0_nameDef} باید یک {0_legalStatus} باقی بماند؟</LetterChildLegalStatus>
   <!-- EN: {0_labelShort} has decided to become a follower of the ideoligion {1_name}. -->
-  <LetterChildFollowIdeo>{0_labelShort} تصمیم گرفته است پیرو ایدئولوژی {1_name} شود.</LetterChildFollowIdeo>
+  <LetterChildFollowIdeo>{0_labelShort} تصمیم گرفته است به آیین {1_name} بپیوندد.</LetterChildFollowIdeo>
   <!-- EN: {0_nameDef}'s slave status has already changed since {0_possessive} birthday. -->
   <CannotChangeChildStatusReason>وضعیت برده {0_nameDef} از زمان تولد {0_possessive} تغییر کرده است.</CannotChangeChildStatusReason>
   <!-- EN: enslave -->
@@ -74,7 +74,7 @@
   <!-- EN: {BABY_nameDef} adopted -->
   <LetterLabelAdopted>{BABY_nameDef} پذیرفته شد</LetterLabelAdopted>
   <!-- EN: {BABY_nameDef}, a baby, has been adopted by your colony. You may want to assign colonists to the 'childcare' work type to take care of {BABY_objective}. -->
-  <LetterTextAdopted>{BABY_nameDef}، یک نوزاد، توسط مستعمره شما پذیرفته شده است. ممکن است بخواهید مستعمره‌نشینان را به نوع کار 'مراقبت از کودک' اختصاص دهید تا از {BABY_objective} مراقبت کنند.</LetterTextAdopted>
+  <LetterTextAdopted>{BABY_nameDef}، یک نوزاد، توسط مستعمره شما پذیرفته شده است. ممکن است بخواهید مستعمارگران را به نوع کار 'مراقبت از کودک' اختصاص دهید تا از {BABY_objective} مراقبت کنند.</LetterTextAdopted>
 
   <!-- EN: {0_nameDef}'s baby prep -->
   <LetterLabelThirdTrimester>آماده‌سازی نوزاد {0_nameDef}</LetterLabelThirdTrimester>
@@ -165,7 +165,7 @@
   <!-- EN: Mechlink available -->
   <LetterLabelMechlinkAvailable>مکلینک موجود است</LetterLabelMechlinkAvailable>
   <!-- EN: An opportunity to acquire the unique mechlink implant has become available via the quest '{0}'.\n\nInstalling a mechlink will turn a colonist into a mechanitor. Mechanitors can create, control, and manipulate mechanoids for use in work and in combat. -->
-  <LetterMechlinkAvailable>فرصتی برای به دست آوردن ایمپلنت منحصر به فرد مکلینک از طریق ماموریت '{0}' فراهم شده است.\n\nنصب مکلینک یک مستعمره‌نشین را به مکانیتور تبدیل می‌کند. مکانیتورها می‌توانند مکانیویدها را برای استفاده در کار و نبرد ایجاد، کنترل و دستکاری کنند.</LetterMechlinkAvailable>
+  <LetterMechlinkAvailable>فرصتی برای به دست آوردن ایمپلنت منحصر به فرد پیوند روانی از طریق ماموریت '{0}' فراهم شده است.\n\nنصب پیوند روانی یک مستعمره‌نشین را به روان‌پیما تبدیل می‌کند. روان‌پیماها می‌توانند مکانویدها را برای استفاده در کار و نبرد ایجاد، کنترل و دستکاری کنند.</LetterMechlinkAvailable>
 
   <!-- Genes -->
   <!-- EN: Xenogerm implantation ordered -->
@@ -202,9 +202,9 @@
   <LetterTextGenesImplanted>{CASTER_nameDef} یک کپی از ژن بیگانه {CASTER_possessive} را در {TARGET_nameDef} کاشته و تمام ژن‌های بیگانه را به {TARGET_objective} منتقل کرده است.\n\n{TARGET_nameDef} برای {COMADURATION} آینده در کما ژن‌زایی خواهد بود در حالی که بدن {TARGET_possessive} با تغییرات سازگار می‌شود.\n\n{CASTER_nameDef} برای {SHOCKDURATION} آینده از شوک از دست دادن ژن رنج خواهد برد. ژن‌های {CASTER_possessive} نیز نیاز به بازسازی دارند. این فرآیند زمان می‌برد. اگر {CASTER_nameDef} ژن بیگانه {CASTER_possessive} را دوباره قبل از بازسازی ژن‌های {CASTER_possessive} بکارد، {CASTER_pronoun} خواهد مرد.</LetterTextGenesImplanted>
   
   <!-- EN: A baby named {PAWN_nameDef} from {PAWN_factionName} is crashing in a transport pod nearby.\n\nYou may choose to adopt {PAWN_objective} with the 'adopt' command or ignore {PAWN_objective}. -->
-  <RefugeePodCrashBaby>یک نوزاد به نام {PAWN_nameDef} از {PAWN_factionName} در یک غلاف حمل و نقل در نزدیکی سقوط کرده است.\n\nمی‌توانید با دستور 'پذیرش' {PAWN_objective} را بپذیرید یا {PAWN_objective} را نادیده بگیرید.</RefugeePodCrashBaby>
+  <RefugeePodCrashBaby>یک نوزاد به نام {PAWN_nameDef} از گروه {PAWN_factionName} در یک کپسول پرتاب / کپسول حمل‌ونقل در نزدیکی سقوط کرده است.\n\nمی‌توانید با دستور 'پذیرش' {PAWN_objective} را بپذیرید یا {PAWN_objective} را نادیده بگیرید.</RefugeePodCrashBaby>
   <!-- EN: The body of {PAWN_nameDef}'s deceased parent is contained within the transport pod as well. -->
-  <RefugeePodCrashBabyHasParent>جسد والد فوت شده {PAWN_nameDef} نیز در غلاف حمل و نقل موجود است.</RefugeePodCrashBabyHasParent>
+  <RefugeePodCrashBabyHasParent>جسد والد فوت شده {PAWN_nameDef} نیز در کپسول پرتاب / کپسول حمل‌ونقل موجود است.</RefugeePodCrashBabyHasParent>
 
   <!-- EN: Instinctively seeking a mate, {BONDPAWN_nameDef} has formed a psychically-bonded romantic relationship with {OTHERPAWN_nameDef}. {OTHERPAWN_nameDef} will benefit psychologically from the connection to {BONDPAWN_nameDef}, but if they are separated onto different world tiles, both will suffer from psychic stress. If one dies, the other will be driven to madness. -->
   <LetterPsychicBondCreated>به طور غریزی در جستجوی جفت، {BONDPAWN_nameDef} یک رابطه عاشقانه با پیوند روانی با {OTHERPAWN_nameDef} برقرار کرده است. {OTHERPAWN_nameDef} از نظر روانی از ارتباط با {BONDPAWN_nameDef} بهره‌مند خواهد شد، اما اگر آن‌ها در کاشی‌های جهانی مختلف از هم جدا شوند، هر دو از استرس روانی رنج خواهند برد. اگر یکی بمیرد، دیگری به جنون کشیده خواهد شد.</LetterPsychicBondCreated>

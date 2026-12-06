@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- EN: The recipe {0} requires a mechanitor to work on it. None of your colonists are mechanitors, so nobody will do this bill. -->
-  <RecipeRequiresMechanitor>دستور پخت {0} نیاز به مکانیتور برای کار روی آن دارد. هیچ یک از مستعمره‌نشینان شما مکانیتور نیستند، بنابراین کسی این دستور را انجام نخواهد داد.</RecipeRequiresMechanitor>
+  <RecipeRequiresMechanitor>دستور پخت {0} نیاز به روان‌پیما برای کار روی آن دارد. هیچ یک از استعمارگران شما روان‌پیما نیستند، بنابراین کسی این دستور را انجام نخواهد داد.</RecipeRequiresMechanitor>
 
   <!-- EN: genepacks -->
   <GenepackPlural>بسته‌های ژنی</GenepackPlural>
@@ -42,17 +42,17 @@
 
   <!-- Social tab (human babies) -->
   <!-- EN: ideoligion exposure -->
-  <IdeoExposureSectionHeader>قرار گرفتن در معرض ایدئولوژی</IdeoExposureSectionHeader>
+  <IdeoExposureSectionHeader>قرار گرفتن در معرض آیین</IdeoExposureSectionHeader>
   <!-- EN: {BABY_labelShort} has not been exposed to any ideoligions yet. -->
-  <IdeoExposureNoExposure>{BABY_labelShort} هنوز در معرض هیچ ایدئولوژی قرار نگرفته است.</IdeoExposureNoExposure>
+  <IdeoExposureNoExposure>{BABY_labelShort} هنوز در معرض هیچ آیین قرار نگرفته است.</IdeoExposureNoExposure>
   <!-- EN: {BABY_pronoun} can be exposed to ideoligions by interacting with followers of an ideoligion. These interactions include being breastfed, carried, played with, and more. At the age of {CHILDAGE} {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to. -->
-  <IdeoExposureNoExposureDetail>{BABY_pronoun} می‌تواند با تعامل با پیروان یک ایدئولوژی در معرض ایدئولوژی قرار گیرد. این تعاملات شامل شیر خوردن، حمل شدن، بازی کردن و موارد دیگر است. در سن {CHILDAGE}، {BABY_labelShort} به یکی از ایدئولوژی‌هایی که {BABY_pronoun} در معرض آن قرار گرفته است، خواهد پیوست.</IdeoExposureNoExposureDetail>
+  <IdeoExposureNoExposureDetail>{BABY_pronoun} می‌تواند با تعامل با پیروان یک آیین / باور در معرض آیین / باور قرار گیرد. این تعاملات شامل شیر خوردن، حمل شدن، بازی کردن و موارد دیگر است. در سن {CHILDAGE}، {BABY_labelShort} به یکی از آیین / باورهایی که {BABY_pronoun} در معرض آن قرار گرفته است، خواهد پیوست.</IdeoExposureNoExposureDetail>
   <!-- EN: {BABY_labelShort} is {PERCENT} likely to join the ideoligion {IDEO_name}. -->
-  <IdeoExposurePointsTooltipJoinLikelihood>{BABY_labelShort} به احتمال {PERCENT} به ایدئولوژی {IDEO_name} خواهد پیوست.</IdeoExposurePointsTooltipJoinLikelihood>
+  <IdeoExposurePointsTooltipJoinLikelihood>{BABY_labelShort} به احتمال {PERCENT} به آیین / باور {IDEO_name} خواهد پیوست.</IdeoExposurePointsTooltipJoinLikelihood>
   <!-- EN: As {BABY_labelShort} interacts with followers of an ideoligion {BABY_pronoun} becomes more likely to join that ideoligion. {BABY_labelShort} will join one of the ideoligions {BABY_pronoun} has been exposed to at the age of {CHILDAGE}. -->
-  <IdeoExposurePointsTooltipJoinDescription>همانطور که {BABY_labelShort} با پیروان یک ایدئولوژی تعامل می‌کند، {BABY_pronoun} احتمال بیشتری برای پیوستن به آن ایدئولوژی پیدا می‌کند. {BABY_labelShort} در سن {CHILDAGE} به یکی از ایدئولوژی‌هایی که {BABY_pronoun} در معرض آن قرار گرفته است، خواهد پیوست.</IdeoExposurePointsTooltipJoinDescription>
+  <IdeoExposurePointsTooltipJoinDescription>همانطور که {BABY_labelShort} با پیروان یک آیین / باور تعامل می‌کند، {BABY_pronoun} احتمال بیشتری برای پیوستن به آن آیین / باور پیدا می‌کند. {BABY_labelShort} در سن {CHILDAGE} به یکی از آیین / باورهایی که {BABY_pronoun} در معرض آن قرار گرفته است، خواهد پیوست.</IdeoExposurePointsTooltipJoinDescription>
   <!-- EN: Ideoligion exposure is measured by exposure points. Interactions like being breastfed, carried, or played with will cause {BABY_labelShort} to gain exposure points for the ideoligions followed by those {BABY_pronoun} interacts with. -->
-  <IdeoExposurePointsTooltipExposureDescription>قرار گرفتن در معرض ایدئولوژی با امتیازات قرار گرفتن در معرض اندازه‌گیری می‌شود. تعاملاتی مانند شیر خوردن، حمل شدن یا بازی کردن باعث می‌شود {BABY_labelShort} برای ایدئولوژی‌هایی که توسط کسانی که {BABY_pronoun} با آن‌ها تعامل می‌کند، دنبال می‌شوند، امتیاز قرار گرفتن در معرض کسب کند.</IdeoExposurePointsTooltipExposureDescription>
+  <IdeoExposurePointsTooltipExposureDescription>قرار گرفتن در معرض آیین / باور با امتیازات قرار گرفتن در معرض اندازه‌گیری می‌شود. تعاملاتی مانند شیر خوردن، حمل شدن یا بازی کردن باعث می‌شود {BABY_labelShort} برای آیین / باورهایی که توسط کسانی که {BABY_pronoun} با آن‌ها تعامل می‌کند، دنبال می‌شوند، امتیاز قرار گرفتن در معرض کسب کند.</IdeoExposurePointsTooltipExposureDescription>
   <!-- EN: {IDEO_name} exposure points -->
   <IdeoExposurePointsTooltipIdeoExposure>امتیازات قرار گرفتن در معرض {IDEO_name}</IdeoExposurePointsTooltipIdeoExposure>
   <!-- EN: Total exposure points -->

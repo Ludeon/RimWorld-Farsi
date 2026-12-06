@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
   <!-- EN: Cancel -->
@@ -17,9 +17,9 @@
   <DesignatorDeconstructDesc>این را تخریب کرده و بخشی از منابع آن را بازیابی کنید.</DesignatorDeconstructDesc>
 
   <!-- EN: Deconstruct conduit -->
-  <DesignatorDeconstructConduit>تخریب کانال</DesignatorDeconstructConduit>
+  <DesignatorDeconstructConduit>برچیدن کابل برق</DesignatorDeconstructConduit>
   <!-- EN: Deconstruct power conduits and reclaim part of their resources. -->
-  <DesignatorDeconstructConduitDesc>کانال‌های برق را تخریب کرده و بخشی از منابع آنها را بازیابی کنید.</DesignatorDeconstructConduitDesc>
+  <DesignatorDeconstructConduitDesc>کابل‌های برق را برچینید و بخشی از منابع آن‌ها را بازیابی کنید.</DesignatorDeconstructConduitDesc>
 
   <!-- EN: Uninstall -->
   <DesignatorUninstall>حذف نصب</DesignatorUninstall>
@@ -61,7 +61,7 @@
   <!-- EN: Mine vein -->
   <DesignatorMineVein>استخراج رگه</DesignatorMineVein>
   <!-- EN: Designate an area of rock to be mined. Colonists will continue to mine until all connected rock of the same type has been mined. -->
-  <DesignatorMineVeinDesc>منطقه‌ای از سنگ را برای استخراج علامت‌گذاری کنید. مهاجران تا زمانی که تمام سنگ‌های متصل از همان نوع استخراج شوند، به استخراج ادامه خواهند داد.</DesignatorMineVeinDesc>
+  <DesignatorMineVeinDesc>منطقه‌ای از سنگ را برای استخراج علامت‌گذاری کنید. استعمارگران تا زمانی که تمام سنگ‌های متصل از همان نوع استخراج شوند، به استخراج ادامه خواهند داد.</DesignatorMineVeinDesc>
 
   <!-- EN: Smooth surface -->
   <DesignatorSmoothSurface>هموار کردن سطح</DesignatorSmoothSurface>
@@ -77,79 +77,87 @@
   <DesignatorSmoothFloorsDesc>زمین سنگی ناهموار را برای هموار شدن علامت‌گذاری کنید.</DesignatorSmoothFloorsDesc>
 
   <!-- EN: Plan -->
-  <DesignatorPlan>برنامه‌ریزی</DesignatorPlan>
+  <DesignatorPlan>طرح‌ریزی</DesignatorPlan>
   <!-- EN: Place planning designations. These don't do anything except help you plan future expansions.\n\nRight-click to hide or unhide all planning zones. -->
-  <DesignatorPlanDesc>دستورات برنامه‌ریزی را قرار دهید. اینها کاری جز کمک به شما در برنامه‌ریزی توسعه‌های آینده انجام نمی‌دهند.</DesignatorPlanDesc>
+  <DesignatorPlanDesc>علامت‌های طرح‌ریزی را قرار دهید. این‌ها کار خاصی انجام نمی‌دهند جز اینکه به شما در برنامه‌ریزی برای توسعه‌های آینده کمک می‌کنند.
+
+برای مخفی یا نمایان کردن تمام مناطق طرح‌ریزی، راست‌کلیک کنید.</DesignatorPlanDesc>
 
   <!-- EN: Remove plans -->
-  <DesignatorPlanRemove>حذف برنامه‌ها</DesignatorPlanRemove>
+  <DesignatorPlanRemove>حذف طرح‌ها</DesignatorPlanRemove>
   <!-- EN: Remove planning designations. -->
-  <DesignatorPlanRemoveDesc>دستورات برنامه‌ریزی را حذف کنید.</DesignatorPlanRemoveDesc>
+  <DesignatorPlanRemoveDesc>علامت‌های طرح‌ریزی را حذف کنید.</DesignatorPlanRemoveDesc>
 
   <!-- EN: Forbid -->
   <DesignatorForbid>ممنوع کردن</DesignatorForbid>
   <!-- EN: Mark items as forbidden. Colonists will not be able to interact with the designated items. -->
-  <DesignatorForbidDesc>آیتم‌ها را به عنوان ممنوع علامت‌گذاری کنید. مهاجران قادر به تعامل با آیتم‌های علامت‌گذاری شده نخواهند بود.</DesignatorForbidDesc>
+  <DesignatorForbidDesc>اقلام را به عنوان ممنوع علامت‌گذاری کنید. استعمارگران قادر به تعامل با اقلام علامت‌گذاری‌شده نخواهند بود.</DesignatorForbidDesc>
 
   <!-- EN: Allow -->
   <DesignatorUnforbid>مجاز کردن</DesignatorUnforbid>
   <!-- EN: Mark items as not forbidden. Colonists will be able to interact with the designated items. -->
-  <DesignatorUnforbidDesc>آیتم‌ها را به عنوان غیر ممنوع علامت‌گذاری کنید. مهاجران قادر به تعامل با آیتم‌های علامت‌گذاری شده خواهند بود.</DesignatorUnforbidDesc>
+  <DesignatorUnforbidDesc>اقلام را به عنوان مجاز علامت‌گذاری کنید. استعمارگران قادر به تعامل با اقلام علامت‌گذاری‌شده خواهند بود.</DesignatorUnforbidDesc>
 
   <!-- EN: Expand home area -->
   <DesignatorAreaHomeExpand>گسترش منطقه خانه</DesignatorAreaHomeExpand>
   <!-- EN: Colonists will repair buildings, clean floors, and extinguish fires only in the home area. -->
-  <DesignatorAreaHomeExpandDesc>مهاجران ساختمان‌ها را تعمیر می‌کنند، کف‌ها را تمیز می‌کنند و آتش‌ها را فقط در منطقه خانه خاموش می‌کنند.</DesignatorAreaHomeExpandDesc>
+  <DesignatorAreaHomeExpandDesc>استعمارگران ساختمان‌ها را تعمیر می‌کنند، کف‌ها را تمیز می‌کنند و آتش‌ها را فقط در منطقه خانه خاموش می‌کنند.</DesignatorAreaHomeExpandDesc>
   <!-- EN: Clear home area -->
   <DesignatorAreaHomeClear>پاک کردن منطقه خانه</DesignatorAreaHomeClear>
   <!-- EN: Removes a home area. Colonists will no longer clean, repair, or extinguish fires here. -->
-  <DesignatorAreaHomeClearDesc>یک منطقه خانه را حذف می‌کند. مهاجران دیگر در اینجا تمیزکاری، تعمیر یا خاموش کردن آتش انجام نخواهند داد.</DesignatorAreaHomeClearDesc>
+  <DesignatorAreaHomeClearDesc>منطقه خانه را حذف می‌کند. استعمارگران دیگر در اینجا تمیزکاری، تعمیر یا اطفای حریق انجام نخواهند داد.</DesignatorAreaHomeClearDesc>
 
   <!-- EN: Build roof area -->
   <DesignatorAreaBuildRoofExpand>ساخت منطقه سقف</DesignatorAreaBuildRoofExpand>
   <!-- EN: Colonists will build roofs in this area. -->
-  <DesignatorAreaBuildRoofExpandDesc>مهاجران در این منطقه سقف خواهند ساخت.</DesignatorAreaBuildRoofExpandDesc>
+  <DesignatorAreaBuildRoofExpandDesc>استعمارگران در این منطقه سقف خواهند ساخت.</DesignatorAreaBuildRoofExpandDesc>
 
   <!-- EN: Remove roof area -->
   <DesignatorAreaNoRoofExpand>حذف منطقه سقف</DesignatorAreaNoRoofExpand>
   <!-- EN: Colonists will remove roofs in this area (except overhead mountain, which cannot be removed). -->
-  <DesignatorAreaNoRoofExpandDesc>مهاجران در این منطقه سقف‌ها را حذف خواهند کرد (به جز کوه بالای سر، که قابل حذف نیست).</DesignatorAreaNoRoofExpandDesc>
+  <DesignatorAreaNoRoofExpandDesc>استعمارگران در این منطقه سقف‌ها را برمی‌دارند (به جز کوه بالای سر که قابل برداشتن نیست).</DesignatorAreaNoRoofExpandDesc>
 
   <!-- EN: Ignore roof area -->
   <DesignatorAreaIgnoreRoofExpand>نادیده گرفتن منطقه سقف</DesignatorAreaIgnoreRoofExpand>
   <!-- EN: Colonists will ignore roofs in this area. -->
-  <DesignatorAreaIgnoreRoofExpandDesc>مهاجران در این منطقه سقف‌ها را نادیده خواهند گرفت.</DesignatorAreaIgnoreRoofExpandDesc>
+  <DesignatorAreaIgnoreRoofExpandDesc>استعمارگران در این منطقه سقف‌ها را نادیده خواهند گرفت.</DesignatorAreaIgnoreRoofExpandDesc>
 
   <!-- EN: Snow removal area -->
   <DesignatorAreaSnowClearExpand>منطقه برف‌روبی</DesignatorAreaSnowClearExpand>
   <!-- EN: Create an area which colonists will try to keep clear of snow. -->
-  <DesignatorAreaSnowClearExpandDesc>منطقه‌ای ایجاد کنید که مهاجران سعی کنند آن را از برف پاک نگه دارند.</DesignatorAreaSnowClearExpandDesc>
+  <DesignatorAreaSnowClearExpandDesc>منطقه‌ای ایجاد کنید که استعمارگران سعی کنند آن را از برف پاک نگه دارند.</DesignatorAreaSnowClearExpandDesc>
   <!-- EN: Clear snow removal area -->
   <DesignatorAreaSnowClearClear>پاک کردن منطقه برف‌روبی</DesignatorAreaSnowClearClear>
   <!-- EN: Removes a snow removal area. Colonists will no longer try to keep this area clear of snow. -->
-  <DesignatorAreaSnowClearClearDesc>یک منطقه برف‌روبی را حذف می‌کند. مهاجران دیگر سعی نخواهند کرد این منطقه را از برف پاک نگه دارند.</DesignatorAreaSnowClearClearDesc>
+  <DesignatorAreaSnowClearClearDesc>منطقه برف‌روبی را حذف می‌کند. استعمارگران دیگر سعی نخواهند کرد این منطقه را از برف پاک نگه دارند.</DesignatorAreaSnowClearClearDesc>
 
   <!-- EN: Expand allowed area -->
   <DesignatorExpandAreaAllowed>گسترش منطقه مجاز</DesignatorExpandAreaAllowed>
   <!-- EN: Expand an allowed area.\n\nAllowed areas are defined areas you can assign to colonists. Colonists will not accept work or fulfill their needs outside their allowed area. -->
-  <DesignatorExpandAreaAllowedDesc>یک منطقه مجاز را گسترش دهید.\n\nمناطق مجاز مناطق تعریف شده‌ای هستند که می‌توانید به مهاجران اختصاص دهید. مهاجران کار را قبول نمی‌کنند یا نیازهای خود را خارج از منطقه مجاز خود برآورده نمی‌کنند.</DesignatorExpandAreaAllowedDesc>
+  <DesignatorExpandAreaAllowedDesc>یک منطقه مجاز را گسترش دهید.
+
+مناطق مجاز بخش‌های تعریف‌شده‌ای هستند که می‌توانید به استعمارگران اختصاص دهید. استعمارگران کار را قبول نمی‌کنند یا نیازهای خود را خارج از منطقه مجازشان برآورده نمی‌کنند.</DesignatorExpandAreaAllowedDesc>
   <!-- EN: Clear allowed area -->
   <DesignatorClearAreaAllowed>پاک کردن منطقه مجاز</DesignatorClearAreaAllowed>
   <!-- EN: Clear cells from an allowed area.\n\nAllowed area are defined areas you can assign to colonists. Colonists will not accept work or fulfill their needs outside their allowed area. -->
-  <DesignatorClearAreaAllowedDesc>سلول‌ها را از یک منطقه مجاز پاک کنید.\n\nمناطق مجاز مناطق تعریف شده‌ای هستند که می‌توانید به مهاجران اختصاص دهید. مهاجران کار را قبول نمی‌کنند یا نیازهای خود را خارج از منطقه مجاز خود برآورده نمی‌کنند.</DesignatorClearAreaAllowedDesc>
+  <DesignatorClearAreaAllowedDesc>خانه‌ها را از یک منطقه مجاز پاک کنید.
+
+مناطق مجاز بخش‌های تعریف‌شده‌ای هستند که می‌توانید به استعمارگران اختصاص دهید. استعمارگران کار را قبول نمی‌کنند یا نیازهای خود را خارج از منطقه مجازشان برآورده نمی‌کنند.</DesignatorClearAreaAllowedDesc>
   <!-- EN: Manage areas... -->
   <ManageAreas>مدیریت مناطق...</ManageAreas>
   <!-- EN: Manage auto-slaughter... -->
   <ManageAutoSlaughter>مدیریت کشتار خودکار...</ManageAutoSlaughter>
 
   <!-- EN: Create a zone where your colonists will try to grow a certain kind of plant. -->
-  <DesignatorGrowingZoneDesc>منطقه‌ای ایجاد کنید که مهاجران شما سعی کنند نوع خاصی از گیاه را در آن پرورش دهند.</DesignatorGrowingZoneDesc>
+  <DesignatorGrowingZoneDesc>منطقه‌ای ایجاد کنید که استعمارگران شما سعی کنند نوع خاصی از گیاه را در آن بکارند.</DesignatorGrowingZoneDesc>
 
   <!-- EN: Create a stockpile where your colonists will store resources.\nThis tool can also expand any existing stockpile. -->
-  <DesignatorZoneCreateStorageResourcesDesc>یک انبار ایجاد کنید که مهاجران شما منابع را در آن ذخیره کنند.\nاین ابزار همچنین می‌تواند هر انبار موجود را گسترش دهد.</DesignatorZoneCreateStorageResourcesDesc>
+  <DesignatorZoneCreateStorageResourcesDesc>انباری ایجاد کنید که استعمارگران شما منابع را در آن ذخیره کنند.
+این ابزار همچنین می‌تواند هر انبار موجود را گسترش دهد.</DesignatorZoneCreateStorageResourcesDesc>
 
   <!-- EN: Create a stockpile where your colonists will store junk.\nThis tool can also expand any existing stockpile. -->
-  <DesignatorZoneCreateStorageDumpingDesc>یک انبار ایجاد کنید که مهاجران شما زباله‌ها را در آن ذخیره کنند.\nاین ابزار همچنین می‌تواند هر انبار موجود را گسترش دهد.</DesignatorZoneCreateStorageDumpingDesc>
+  <DesignatorZoneCreateStorageDumpingDesc>انباری ایجاد کنید که استعمارگران شما زباله‌ها و لاشه‌ها را در آن انباشته کنند.
+این ابزار همچنین می‌تواند هر انبار موجود را گسترش دهد.</DesignatorZoneCreateStorageDumpingDesc>
 
   <!-- EN: Shrink zones -->
   <DesignatorZoneDelete>کوچک کردن مناطق</DesignatorZoneDelete>
@@ -164,7 +172,7 @@
   <!-- EN: Claim -->
   <DesignatorClaim>ادعا کردن</DesignatorClaim>
   <!-- EN: Claim neutral structures for the colony, including ancient ruins and abandoned siege bases. Claimed structures can be repaired and maintained by your colonists. -->
-  <DesignatorClaimDesc>سازه‌های خنثی را برای کلنی ادعا کنید، از جمله ویرانه‌های باستانی و پایگاه‌های محاصره رها شده. سازه‌های ادعا شده می‌توانند توسط مهاجران شما تعمیر و نگهداری شوند.</DesignatorClaimDesc>
+  <DesignatorClaimDesc>سازه‌های بی‌طرف را برای مستعمره تصاحب کنید، از جمله ویرانه‌های باستانی و پایگاه‌های محاصره رهاشده. سازه‌های تصاحب‌شده می‌توانند توسط استعمارگران شما تعمیر و نگهداری شوند.</DesignatorClaimDesc>
 
   <!-- EN: Remove floor -->
   <DesignatorRemoveFloor>حذف کف</DesignatorRemoveFloor>
@@ -174,7 +182,7 @@
   <!-- EN: Remove bridge -->
   <DesignatorRemoveBridge>حذف پل</DesignatorRemoveBridge>
   <!-- EN: Deconstruct bridges to reclaim partial resources. -->
-  <DesignatorRemoveBridgeDesc>پل‌ها را حذف کنید تا زمین زیر آن نمایان شود.</DesignatorRemoveBridgeDesc>
+  <DesignatorRemoveBridgeDesc>پل‌ها را برچینید تا بخشی از منابع بازیابی شوند.</DesignatorRemoveBridgeDesc>
 
   <!-- EN: Strip -->
   <DesignatorStrip>لخت کردن</DesignatorStrip>
@@ -184,7 +192,7 @@
   <!-- EN: Open -->
   <DesignatorOpen>باز کردن</DesignatorOpen>
   <!-- EN: Open containers. -->
-  <DesignatorOpenDesc>باز کردن ظروف.</DesignatorOpenDesc>
+  <DesignatorOpenDesc>باز کردن محفظه‌ها.</DesignatorOpenDesc>
   
   <!-- EN: Eject fuel -->
   <DesignatorEjectFuel>بیرون ریختن سوخت</DesignatorEjectFuel>
@@ -253,14 +261,14 @@
   <GrabbedColor>رنگ گرفته شده</GrabbedColor>
 
   <!-- EN: Expand plan -->
-  <DesignatorExpandPlan>گسترش برنامه</DesignatorExpandPlan>
+  <DesignatorExpandPlan>گسترش طرح</DesignatorExpandPlan>
   <!-- EN: New plan -->
-  <NewPlan>برنامه جدید</NewPlan>
+  <NewPlan>طرح جدید</NewPlan>
   
   <!-- EN: Shrink plan -->
-  <DesignatorPlanShrinkSingular>کوچک کردن برنامه</DesignatorPlanShrinkSingular>
+  <DesignatorPlanShrinkSingular>کوچک کردن طرح</DesignatorPlanShrinkSingular>
   <!-- EN: Remove plans. -->
-  <DesignatorPlanShrinkDesc>برنامه‌ها را حذف کنید.</DesignatorPlanShrinkDesc>
+  <DesignatorPlanShrinkDesc>طرح‌ها را حذف کنید.</DesignatorPlanShrinkDesc>
 
   <!-- Failure messages -->
   <!-- EN: Unchosen material -->
@@ -294,9 +302,9 @@
   <!-- EN: {0_label} cannot be built on this terrain. -->
   <TerrainCannotSupport>{0_label} نمی‌تواند روی این زمین ساخته شود.</TerrainCannotSupport>
   <!-- EN: {0_label} requires terrain that supports: {1_label} -->
-  <TerrainCannotSupport_TerrainAffordance>{0_label} به زمینی نیاز دارد که پشتیبانی کند: {1_label}</TerrainCannotSupport_TerrainAffordance>
+  <TerrainCannotSupport_TerrainAffordance>{0_label} به زمینی نیاز دارد که از «{1_label}» پشتیبانی کند</TerrainCannotSupport_TerrainAffordance>
   <!-- EN: {0_label} (when made of {2_label}) requires terrain that supports: {1_label} -->
-  <TerrainCannotSupport_TerrainAffordanceFromStuff>{0_label} (هنگامی که از {2_label} ساخته شده است) به زمینی نیاز دارد که پشتیبانی کند: {1_label}</TerrainCannotSupport_TerrainAffordanceFromStuff>
+  <TerrainCannotSupport_TerrainAffordanceFromStuff>{0_label} (هنگامی که از {2_label} ساخته شده) به زمینی نیاز دارد که از «{1_label}» پشتیبانی کند</TerrainCannotSupport_TerrainAffordanceFromStuff>
   <!-- EN: Space already occupied. -->
   <SpaceAlreadyOccupied>فضا قبلاً اشغال شده است.</SpaceAlreadyOccupied>
   <!-- EN: Space being smoothed. -->
@@ -327,9 +335,10 @@
   <CreateNewZone>ایجاد منطقه جدید {0}</CreateNewZone>
   
   <!-- EN: Expand {0} or\nCreate new plan -->
-  <ExpandOrCreatePlan>گسترش {0} یا\nایجاد برنامه جدید</ExpandOrCreatePlan>
+  <ExpandOrCreatePlan>گسترش {0} یا
+ایجاد طرح جدید</ExpandOrCreatePlan>
   <!-- EN: Create new plan -->
-  <CreateNewPlan>ایجاد برنامه جدید</CreateNewPlan>
+  <CreateNewPlan>ایجاد طرح جدید</CreateNewPlan>
   
   <!-- Desc helpers -->
   <!-- EN: Transmits power -->

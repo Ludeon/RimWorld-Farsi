@@ -5,7 +5,7 @@
   <!-- EN: Shuttle could not land on pad: {0} -->
   <ShuttleBlocked>شاتل نتوانست روی پد فرود بیاید: {0}</ShuttleBlocked>
   <!-- EN: The shuttle arrived, but since there were no colonists inside, the contents were lost. -->
-  <MessageShuttleArrivedContentsLost>شاتل رسید، اما از آنجایی که هیچ مستعمره‌نشینی در داخل نبود، محتویات از دست رفت.</MessageShuttleArrivedContentsLost>
+  <MessageShuttleArrivedContentsLost>شاتل رسید، اما از آنجایی که هیچ استعمارگرانی در داخل نبود، محتویات از دست رفت.</MessageShuttleArrivedContentsLost>
 
   <!-- EN: Cannot land in undiscovered area. -->
   <ShuttleCannotLand_Fogged>نمی‌توان در منطقه کشف نشده فرود آمد.</ShuttleCannotLand_Fogged>
@@ -42,6 +42,6 @@
   <MessagePermitTransportDropCaravan>{FACTION_name} منابعی را به کاروان {PAWN_nameDef} ارسال کرده است.</MessagePermitTransportDropCaravan>
 
   <!-- EN: No orbiting mechanoids found. -->
-  <MessageNoFactionForVerbMechCluster>هیچ مکانوئید در مدار یافت نشد.</MessageNoFactionForVerbMechCluster>
+  <MessageNoFactionForVerbMechCluster>هیچ مکانوید در مدار یافت نشد.</MessageNoFactionForVerbMechCluster>
 
 </LanguageData>

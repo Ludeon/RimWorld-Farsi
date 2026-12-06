@@ -19,9 +19,9 @@
   <!-- EN: Any prestige armor -->
   <ApparelRequirementAnyPrestigeArmor>هر زره پرستیژ</ApparelRequirementAnyPrestigeArmor>
   <!-- EN: Any psycaster apparel -->
-  <ApparelRequirementAnyPsycasterApparel>هر لباس پساکستر</ApparelRequirementAnyPsycasterApparel>
+  <ApparelRequirementAnyPsycasterApparel>هر لباس روان‌پیما</ApparelRequirementAnyPsycasterApparel>
   <!-- EN: or any psycaster or prestige apparel -->
-  <ApparelRequirementOrAnyPsycasterOrPrestigeApparel>یا هر لباس پساکستر یا پرستیژ</ApparelRequirementOrAnyPsycasterOrPrestigeApparel>
+  <ApparelRequirementOrAnyPsycasterOrPrestigeApparel>یا هر لباس روان‌پیما یا پرستیژ</ApparelRequirementOrAnyPsycasterOrPrestigeApparel>
   <!-- EN: Disallowed work types -->
   <DisabledWorkTypes>انواع کار ممنوع</DisabledWorkTypes>
   <!-- EN: Allowed foods -->
@@ -67,9 +67,9 @@
   <!-- EN: Since {PAWN_labelShort} is {2}, {PAWN_pronoun} will demand that the title's privileges be fully respected. {PAWN_labelShort} may refuse to do certain work types or eat low-class food, and will issue decrees. Another colonist would probably be more flexible. -->
   <RoyalWithConceitedTrait>از آنجایی که {PAWN_labelShort} {2} است، {PAWN_pronoun} مطالبه خواهد کرد که امتیازات عنوان کاملاً رعایت شود. {PAWN_labelShort} ممکن است از انجام برخی انواع کار یا خوردن غذای سطح پایین خودداری کند و فرمان صادر خواهد کرد. مستعمره‌نشین دیگری احتمالاً انعطاف‌پذیرتر خواهد بود.</RoyalWithConceitedTrait>
   <!-- EN: Since {PAWN_labelShort} is {2}, the psylink might not be useful for {PAWN_objective}. -->
-  <RoyalWithTraitAffectingPsylinkNegatively>از آنجایی که {PAWN_labelShort} {2} است، پسالینک ممکن است برای {PAWN_objective} مفید نباشد.</RoyalWithTraitAffectingPsylinkNegatively>
+  <RoyalWithTraitAffectingPsylinkNegatively>از آنجایی که {PAWN_labelShort} {2} است، پیوند روانی ممکن است برای {PAWN_objective} مفید نباشد.</RoyalWithTraitAffectingPsylinkNegatively>
   <!-- EN: {PAWN_labelShort}'s psylink is not at a high enough level to use {ABILITY}.\n\nGain this power anyways? -->
-  <PsylinkTooLowForGainAbility>پسالینک {PAWN_labelShort} در سطح کافی برای استفاده از {ABILITY} نیست.\n\nبه هر حال این قدرت را کسب کنید؟</PsylinkTooLowForGainAbility>
+  <PsylinkTooLowForGainAbility>پیوند روانی {PAWN_labelShort} در سطح کافی برای استفاده از {ABILITY} نیست.\n\nبه هر حال این قدرت را کسب کنید؟</PsylinkTooLowForGainAbility>
   <!-- EN: This shuttle is empty. If you send it away, you won't be able to use it again.\n\nSend it anyways? -->
   <SendShuttleWithNoContents>این شاتل خالی است. اگر آن را بفرستید، دیگر نمی‌توانید از آن استفاده کنید.\n\nبه هر حال بفرستید؟</SendShuttleWithNoContents>
   <!-- EN: These resources would weigh the caravan down and make it unable to move.\n\nCall for them anyways? -->
