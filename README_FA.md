@@ -67,14 +67,15 @@
 ۲. فایل فشرده را استخراج کرده و `install-windows.bat` یا `./install-linux.sh` را اجرا کنید، یا هر ماژول (`Core`, `Royalty`, `Ideology`, `Biotech`, `Anomaly`, `Odyssey`) را به مسیر زیر منتقل نمایید:  
 `<RimWorld>/Data/<DLC>/Languages/Persian (فارسی)`
 
-۳. در نسخه همراه با ماد، پیش‌نیاز **[Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)** (`brrainz.harmony`) را نصب کنید، پوشه `mods/RTL_Persian_Support` را در `<RimWorld>/Mods/RTL_Persian_Support` کپی کرده و در منوی **Mods** بازی ماد **Persian RTL Support** را **پس از Harmony** فعال نمایید؛ همچنین فایل‌های کش `Persian (فارسی).tar` موجود در پوشه `Languages/` را پاک کنید.
+۳. در نسخه همراه با ماد، پوشه `mods/RTL_Persian_Support` را در `<RimWorld>/Mods/RTL_Persian_Support` کپی کرده و در منوی **Mods** بازی ماد **Persian RTL Support** را فعال نمایید؛ همچنین فایل‌های کش `Persian (فارسی).tar` موجود در پوشه `Languages/` را پاک کنید.
+   > **نکتهٔ Harmony در نسخهٔ ۱.۷ (`.NET 10`)**: ماد `RTL_Persian_Support` نسخهٔ سازگار با `.NET 10` کتابخانهٔ **`0Harmony.dll` (`2.4.3`)** را در پوشهٔ `Assemblies/` خود دارد؛ بنابراین **ماد کارگاهی Harmony نسخهٔ ۱.۶ را نصب نکنید** (نسخه‌های قدیمی روی `.NET 10` با خطای `PlatformNotSupportedException` متوقف می‌شوند). اگر خودتان از نسخهٔ خارجی سازگار با ۱.۷ استفاده می‌کنید، ماد **Persian RTL Support** را بعد از آن قرار دهید.
 
 ---
 
 ## فعال‌سازی درون بازی
 
 ۱. بازی **RimWorld 1.7** را اجرا کنید.
-۲. در صورت استفاده از نسخه ماد، در منوی **Mods** مطمئن شوید **Harmony** و **Persian RTL Support** (به همین ترتیب) فعال هستند.
+۲. در صورت استفاده از نسخه ماد، در منوی **Mods** مطمئن شوید **Persian RTL Support** فعال است (و تنها در صورت داشتن ماد خارجیِ Harmony سازگار با ۱.۷، بعد از آن چیده شده باشد).
 ۳. در منوی اصلی، وارد **Options** شوید یا روی آیکون **پرچم زبان** کلیک کنید و زبان **Persian (فارسی)** را انتخاب نمایید. رابط کاربری بلافاصله بارگذاری می‌شود.
 
 > [!TIP]
@@ -107,8 +108,8 @@
 
 در **RimWorld 1.7** رندرینگ رابط کاربری بازی به موتور جدید **Waylith** (`.NET 10.0`) مهاجرت کرده است، اما برای نمایش و ویرایش صحیح متون فارسی همچنان شکل‌دهی راست‌به‌چپ و مدیریت مکان‌نمای دوجهته لازم است. پروژه برای پوشش هم‌زمان نسخه‌های با ماد و بدون ماد از **معماری دولایه** استفاده می‌کند:
 
-۱. **پیش‌پردازش استاتیک فرم‌های یونی‌کد (`tools/rtl-processor/`):** تبدیل متون خام به اشکال متصل (Presentation Forms-B) و مرتب‌سازی خطوط برای اجرای آفلاین بدون نیاز به ماد.
-۲. **ماد بومی Waylith (`mods/RTL_Persian_Support/`):** اتصال مستقیم به `IGuiBackend` موتور Waylith با اطلس حروف **FreeType 2.15** و پایپ‌لاین **HarfBuzz / SheenBidi** (`UAX #9`) در `RtlTextLayoutEngine`، همراه با قلم **وزیرمتن (`Vazirmatn.ttf`)** و پشتیبانی خودکار از نمادهای رابط کاربری، ویرایشگر کامل متن دوجهته (جعبه‌های متن راست‌چین، انتخاب متن و تشخیص مرز نیم‌فاصله)، شکل‌دهی TMP نقشه جهان، تنظیم اندازه قلم درون بازی، بازخوانی زنده با `Ctrl+F5` و موتور دستوری `LanguageWorker_Persian` (اضافه و جمع خودکار).
+۱. **پیش‌پردازش استاتیک فرم‌های یونی‌کد (`tools/rtl-processor/`):** تبدیل متون خام به اشکال متصل (**Arabic Presentation Forms A & B**؛ `U+FB50–U+FDFF` و `U+FE70–U+FEFC`) و مرتب‌سازی خطوط برای اجرای آفلاین بدون نیاز به ماد.
+۲. **ماد بومی Waylith (`mods/RTL_Persian_Support/`):** یکپارچگی با پایپ‌لاین **`ImGuiGuiBackend` / `IGuiBackend`** موتور Waylith (`RtlGuiBackend` و `WaylithGuiHooks`) همراه با اطلس پایدار RGBA32 در **FreeType 2.15** (`NativeFreeTypeAtlas` سازگار با چرخهٔ Vulkan)، موتور **HarfBuzz / SheenBidi** (`UAX #9`) در `RtlTextLayoutEngine`، قلم **وزیرمتن (`Vazirmatn.ttf`)** با فالبک خودکار نمادهای `Assets.zip` و سیستم‌عامل، باندل `0Harmony.dll` (`2.4.3` مخصوص `.NET 10`)، پچ‌های ویرایش متن دوجهته (`TextField`/`TextArea`، مکان‌نما، مستطیل‌های انتخاب و مرز نیم‌فاصله `ZWNJ`)، شکل‌دهی `WorldFeatureTextMesh_TextMeshPro` در نقشه جهان، تنظیم اندازه قلم درون بازی، بازخوانی زنده با `Ctrl+F5` و موتور دستوری `LanguageWorker_Persian` (اضافه و جمع خودکار).
 
 راهنمای ساخت ماد نسخه ۱.۷ در **[mods/RTL_Persian_Support/README.txt](mods/RTL_Persian_Support/README.txt)** و پیشینه فنی معماری قبلی (Unity IMGUI) در **[docs/TECHNICAL_CHALLENGES.md](docs/TECHNICAL_CHALLENGES.md)** موجود است.
 

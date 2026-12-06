@@ -4,26 +4,23 @@ using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
 using RTL_Persian.Waylith;
-using UnityEngine;
 using UnityStubs.Gui;
 
 namespace RTL_Persian.Patches
 {
+    /// <summary>
+    /// Implements Waylith's recommended <see cref="IGuiBackend"/> Decorator pattern without
+    /// hooking internal <c>ImGuiGuiBackend</c> methods: swaps <see cref="GuiBackend.Current"/>
+    /// with <see cref="RtlGuiBackend"/> around every <c>ImguiDispatch.Dispatch</c> pass
+    /// (covering both input dispatch and frame rendering) and restores any outer wrapper cleanly.
+    /// </summary>
     internal static class WaylithGuiHooks
     {
         private static readonly object MapLock = new object();
         private static readonly Dictionary<IGuiBackend, RtlGuiBackend> BackendsByInner = new Dictionary<IGuiBackend, RtlGuiBackend>();
         private static readonly Type ImGuiHostType = AccessTools.TypeByName("RimWorldWaylith.Imgui.ImGuiHost");
-        private static readonly Type ImGuiBackendType = AccessTools.TypeByName("RimWorldWaylith.Imgui.ImGuiGuiBackend");
         private static readonly FieldInfo HostsField = ImGuiHostType != null ? AccessTools.Field(ImGuiHostType, "hosts") : null;
         private static readonly FieldInfo HostGuiBackendField = ImGuiHostType != null ? AccessTools.Field(ImGuiHostType, "guiBackend") : null;
-
-        [ThreadStatic]
-        private static int _bypassDepth;
-
-        public static bool IsImGuiBackendAvailable => ImGuiBackendType != null;
-        public static MethodBase GetImGuiBackendMethod(string name)
-            => ImGuiBackendType != null ? AccessTools.Method(ImGuiBackendType, name) : null;
 
         public static RtlGuiBackend GetOrWrapBackend(IGuiBackend raw)
         {
@@ -48,28 +45,18 @@ namespace RTL_Persian.Patches
                 if (mgr == null)
                     return null;
 
-                _bypassDepth++;
-                try
+                mgr.EnsureFontsRegistered(raw);
+                ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
+                var wrapped = new RtlGuiBackend(raw, mgr)
                 {
-                    mgr.EnsureFontsRegistered(raw);
-                    ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
-                    var wrapped = new RtlGuiBackend(raw, mgr)
-                    {
-                        UserFontScale = settings?.fontScale ?? 1.0f
-                    };
-                    BackendsByInner[raw] = wrapped;
-                    RTL_Support.ActiveGuiBackend = wrapped;
-                    RTL_Support.dirty = true;
-                    return wrapped;
-                }
-                finally
-                {
-                    _bypassDepth--;
-                }
+                    UserFontScale = settings?.fontScale ?? 1.0f
+                };
+                BackendsByInner[raw] = wrapped;
+                RTL_Support.ActiveGuiBackend = wrapped;
+                RTL_Support.dirty = true;
+                return wrapped;
             }
         }
-
-        public static bool ShouldBypass => _bypassDepth > 0;
 
         public static void InstallImmediate()
         {
@@ -90,17 +77,20 @@ namespace RTL_Persian.Patches
                     }
                 }
 
-                if (GuiBackend.Current != null)
+                IGuiBackend current = GuiBackend.Current;
+                if (current != null && !(current is RtlGuiBackend))
                 {
-                    GetOrWrapBackend(GuiBackend.Current);
+                    RtlGuiBackend wrapped = GetOrWrapBackend(current);
+                    if (wrapped != null)
+                        GuiBackend.Current = wrapped;
                 }
 
-                RTL_Support.LogFile($"InstallImmediate attached to live ImGuiGuiBackend (hosts={foundHosts}).");
+                RTL_Support.LogFile($"InstallImmediate ready for IGuiBackend wrapper (hosts={foundHosts}).");
             }
             catch (Exception ex)
             {
                 RTL_Support.LogFile($"InstallImmediate failed: {ex}");
-                Verse.Log.Error($"[RTL Support] GuiBackend init failed: {ex.Message}");
+                Verse.Log.Error($"[RTL Support] IGuiBackend wrapper init failed: {ex.Message}");
             }
         }
     }
@@ -123,223 +113,36 @@ namespace RTL_Persian.Patches
     }
 
     [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_DrawText
+    internal static class Patch_ImguiDispatch_Dispatch
     {
+        private static readonly MethodBase DispatchMethod = AccessTools.Method("RimWorldWaylith.Imgui.ImguiDispatch:Dispatch");
+
         [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("DrawText") != null;
+        public static bool Prepare() => DispatchMethod != null;
 
         [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("DrawText");
+        public static MethodBase TargetMethod() => DispatchMethod;
 
         [HarmonyPrefix]
-        public static bool Prefix(
-            IGuiBackend __instance,
-            Rect rect,
-            string text,
-            int fontIndex,
-            float fontSize,
-            FontStyle fontStyle,
-            TextAnchor anchor,
-            bool wordWrap,
-            Color color,
-            Rect clipRect,
-            bool richText)
+        public static void Prefix(out IGuiBackend __state)
         {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
+            IGuiBackend current = GuiBackend.Current;
+            __state = current;
 
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptText(fontIndex, text))
-                return true;
-
-            rtl.DrawTextIntercepted(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
-            return false;
+            if (current != null && !(current is RtlGuiBackend))
+            {
+                RtlGuiBackend wrapped = WaylithGuiHooks.GetOrWrapBackend(current);
+                if (wrapped != null)
+                    GuiBackend.Current = wrapped;
+            }
         }
-    }
 
-    [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_MeasureText
-    {
-        [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("MeasureText") != null;
-
-        [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("MeasureText");
-
-        [HarmonyPrefix]
-        public static bool Prefix(
-            IGuiBackend __instance,
-            int fontIndex,
-            float fontSize,
-            FontStyle fontStyle,
-            string text,
-            float wrapWidth,
-            bool richText,
-            ref Vector2 __result)
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, IGuiBackend __state)
         {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
-
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptText(fontIndex, text))
-                return true;
-
-            __result = rtl.MeasureTextIntercepted(fontIndex, fontSize, text, wrapWidth, richText);
-            return false;
-        }
-    }
-
-    [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_LineSpacing
-    {
-        [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("LineSpacing") != null;
-
-        [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("LineSpacing");
-
-        [HarmonyPrefix]
-        public static bool Prefix(IGuiBackend __instance, int fontIndex, float fontSize, ref float __result)
-        {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
-
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptMetrics(fontIndex))
-                return true;
-
-            __result = rtl.LineSpacingIntercepted(fontIndex, fontSize);
-            return false;
-        }
-    }
-
-    [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_FontMetrics
-    {
-        [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("FontMetrics") != null;
-
-        [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("FontMetrics");
-
-        [HarmonyPrefix]
-        public static bool Prefix(
-            IGuiBackend __instance,
-            int fontIndex,
-            ref float importSize,
-            ref float ascent,
-            ref float lineSpacing)
-        {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
-
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptMetrics(fontIndex))
-                return true;
-
-            rtl.FontMetricsIntercepted(fontIndex, out importSize, out ascent, out lineSpacing);
-            return false;
-        }
-    }
-
-    [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_TextIndexAt
-    {
-        [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("TextIndexAt") != null;
-
-        [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("TextIndexAt");
-
-        [HarmonyPrefix]
-        public static bool Prefix(
-            IGuiBackend __instance,
-            int fontIndex,
-            float fontSize,
-            FontStyle fontStyle,
-            string text,
-            float wrapWidth,
-            Vector2 local,
-            bool richText,
-            ref int __result)
-        {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
-
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptText(fontIndex, text))
-                return true;
-
-            __result = rtl.TextIndexAtIntercepted(fontIndex, fontSize, text, wrapWidth, local, richText);
-            return false;
-        }
-    }
-
-    [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_TextCursorPos
-    {
-        [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("TextCursorPos") != null;
-
-        [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("TextCursorPos");
-
-        [HarmonyPrefix]
-        public static bool Prefix(
-            IGuiBackend __instance,
-            int fontIndex,
-            float fontSize,
-            FontStyle fontStyle,
-            string text,
-            float wrapWidth,
-            int index,
-            ref float lineHeight,
-            bool richText,
-            ref Vector2 __result)
-        {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
-
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptText(fontIndex, text))
-                return true;
-
-            __result = rtl.TextCursorPosIntercepted(fontIndex, fontSize, text, wrapWidth, index, out lineHeight, richText);
-            return false;
-        }
-    }
-
-    [HarmonyPatch]
-    internal static class Patch_ImGuiGuiBackend_TextSelectionRects
-    {
-        [HarmonyPrepare]
-        public static bool Prepare() => WaylithGuiHooks.GetImGuiBackendMethod("TextSelectionRects") != null;
-
-        [HarmonyTargetMethod]
-        public static MethodBase TargetMethod() => WaylithGuiHooks.GetImGuiBackendMethod("TextSelectionRects");
-
-        [HarmonyPrefix]
-        public static bool Prefix(
-            IGuiBackend __instance,
-            int fontIndex,
-            float fontSize,
-            FontStyle fontStyle,
-            string text,
-            float wrapWidth,
-            int from,
-            int to,
-            List<Rect> rects,
-            bool richText)
-        {
-            if (WaylithGuiHooks.ShouldBypass)
-                return true;
-
-            RtlGuiBackend rtl = WaylithGuiHooks.GetOrWrapBackend(__instance);
-            if (rtl == null || !rtl.ShouldInterceptText(fontIndex, text))
-                return true;
-
-            rtl.TextSelectionRectsIntercepted(fontIndex, fontSize, text, wrapWidth, from, to, rects, richText);
-            return false;
+            if (__state != null)
+                GuiBackend.Current = __state;
+            return __exception;
         }
     }
 }

@@ -64,7 +64,8 @@ Download only the standalone installer for your OS from the [Latest Release](htt
    * `RimWorld-Farsi-Full-<version>-windows.zip` / `-linux.zip` — Pre-shaped complete Persian translation (no mod required)
 2. Extract the archive and run the bundled `install-windows.bat` or `./install-linux.sh`, **or** copy manually:
    * Copy each module folder (`Core`, `Royalty`, `Ideology`, `Biotech`, `Anomaly`, `Odyssey`) into `<RimWorld>/Data/<DLC>/Languages/Persian (فارسی)`.
-   * If installing **With RTL Mod**, make sure **[Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)** (`brrainz.harmony`) is installed, copy `mods/RTL_Persian_Support` into `<RimWorld>/Mods/RTL_Persian_Support`, and load **Persian RTL Support** after **Harmony** in the in-game **Mods** menu.
+   * If installing **With RTL Mod**, copy `mods/RTL_Persian_Support` into `<RimWorld>/Mods/RTL_Persian_Support` and enable **Persian RTL Support** in the in-game **Mods** menu.
+     > **Harmony Note for 1.7 (`.NET 10`)**: `mods/RTL_Persian_Support` already bundles **`.NET 10`-compatible `0Harmony.dll` (`2.4.3`)** inside `Assemblies/`. Do **not** install legacy `1.6` Steam Workshop Harmony (`brrainz.harmony`), as older `.NET Framework` builds fail on `.NET 10` (`PlatformNotSupportedException`). If you also run a `1.7`-compatible external Harmony mod, load **Persian RTL Support** after it.
    * Delete any cached `Persian (فارسی).tar` file inside those `Languages/` folders so RimWorld reloads loose XML files.
 
 ---
@@ -72,7 +73,7 @@ Download only the standalone installer for your OS from the [Latest Release](htt
 ## ⚙️ In-Game Activation
 
 1. Launch **RimWorld 1.7**.
-2. If using the RTL mod, open **Mods** and ensure **Harmony** and **Persian RTL Support** are enabled (in that order).
+2. If using the RTL mod, open **Mods** and ensure **Persian RTL Support** is enabled (and ordered after **Harmony** only if you also use an external `1.7` Harmony mod).
 3. Click **Options** (or the **Language Flag** icon) and select **Persian (فارسی)** from the list. The UI reloads immediately.
 
 > [!TIP]
@@ -108,8 +109,8 @@ RimWorld `1.7` migrates the UI renderer to the **Waylith** engine (`.NET 10.0`),
 > *"RimWorld uses IMGUI. There are no text meshes."* — **Tynan Sylvester** ([Ludeon/RimWorld-ar#11](https://github.com/Ludeon/RimWorld-ar/issues/11)) *(historical context prior to Waylith)*
 
 To overcome disconnected letters (`پ ا ر س ی` vs `پارسی`) and inverted reading orders, this repository employs a **dual-layer architecture**:
-1. **Static XML Presentation Forms Preprocessor (`tools/rtl-processor/`)**: Converts characters into Unicode Arabic Presentation Forms-B and reorders lines for pure vanilla compatibility without mod requirements.
-2. **Native Waylith RTL Runtime Mod (`mods/RTL_Persian_Support/`)**: Hooks Waylith's `IGuiBackend` with a **FreeType 2.15** glyph atlas and **HarfBuzz / SheenBidi** (`UAX #9`) shaping pipeline (`RtlTextLayoutEngine`), bundles **Vazirmatn (`Vazirmatn.ttf`)** with automatic UI symbol fallback, adds full BiDi text editing (right-aligned inputs, caret hit-testing, ZWNJ word boundaries), world-map TMP shaping, an in-game font-scaling slider, live `Ctrl+F5` translation reload, and `LanguageWorker_Persian` (dynamic Ezāfeh and numeral pluralization).
+1. **Static XML Presentation Forms Preprocessor (`tools/rtl-processor/`)**: Converts characters into Unicode **Arabic Presentation Forms (A & B)** (`U+FB50–U+FDFF` & `U+FE70–U+FEFC`) and reorders lines for pure vanilla compatibility without mod requirements.
+2. **Native Waylith RTL Runtime Mod (`mods/RTL_Persian_Support/`)**: Integrates with Waylith's **`ImGuiGuiBackend` / `IGuiBackend`** pipeline (`RtlGuiBackend` + `WaylithGuiHooks`) using a **FreeType 2.15** Vulkan-safe persistent RGBA32 glyph atlas (`NativeFreeTypeAtlas`) and **HarfBuzz / SheenBidi** (`UAX #9`) shaping engine (`NativeShaperInterop` & `RtlTextLayoutEngine`), bundles **Vazirmatn (`Vazirmatn.ttf`)** with automatic `Assets.zip`/OS UI symbol fallback plus `.NET 10` `0Harmony.dll` (`2.4.3`), adds BiDi text-editing hooks (`GUI` `TextField`/`TextArea` alignment mirroring, caret hit-testing, disjoint selection rects, `ZWNJ` word boundaries), `WorldFeatureTextMesh_TextMeshPro` shaping, an in-game font-scaling slider, live `Ctrl+F5` translation reload, and `LanguageWorker_Persian` (dynamic Ezāfeh and numeral pluralization).
 
 For build instructions of the `1.7` mod see **[mods/RTL_Persian_Support/README.txt](mods/RTL_Persian_Support/README.txt)**, and for historical IMGUI background see **[docs/TECHNICAL_CHALLENGES.md](docs/TECHNICAL_CHALLENGES.md)**.
 

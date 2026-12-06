@@ -63,7 +63,17 @@ namespace RTL_Persian.Waylith
         private readonly Dictionary<int, List<GuiVertex>> _pageVertexBuckets = new Dictionary<int, List<GuiVertex>>(2);
         private readonly List<int> _activePageKeys = new List<int>(2);
 
+        internal struct StatRowLayout
+        {
+            public bool Active;
+            public float RowWidth;
+            public float ValueWidth;
+        }
+
         internal static int TextFieldDrawDepth;
+        internal static float ButtonTextSubtleWidthTrim;
+        internal static float OneShotWidthTrim;
+        internal static StatRowLayout ActiveStatRow;
 
         public IGuiBackend Inner => _inner;
         public float UserFontScale { get; set; } = 1.0f;
@@ -87,94 +97,26 @@ namespace RTL_Persian.Waylith
             }
         }
 
-        public bool ShouldInterceptText(int fontIndex, string text)
-            => ShouldIntercept(fontIndex, text);
-
-        public bool ShouldInterceptMetrics(int fontIndex)
+        private bool ShouldInterceptMetrics(int fontIndex)
             => _fontManager.Atlas.IsAvailable
                 && _fontManager.HasVazirmatnData
                 && RTL_Support.IsPersianActive()
                 && (RTL_Support.GetModSettings()?.enablePersianFont ?? true)
                 && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex));
 
-        public Vector2 MeasureTextIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, bool richText)
-        {
-            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
-            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
-            return new Vector2(block.Width, block.Height);
-        }
-
-        public float LineSpacingIntercepted(int fontIndex, float fontSize)
-        {
-            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
-            _fontManager.Shaper.GetFontMetrics(px, out _, out _, out float lh);
-            return lh;
-        }
-
-        public void FontMetricsIntercepted(int fontIndex, out float importSize, out float ascent, out float lineSpacing)
-        {
-            importSize = _fontManager.GetImportSize(fontIndex) * Math.Max(0.75f, UserFontScale);
-            _fontManager.Shaper.GetFontMetrics(importSize, out ascent, out _, out lineSpacing);
-        }
-
-        public int TextIndexAtIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, Vector2 local, bool richText)
-        {
-            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
-            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
-            return block.HitTest(local.x, local.y);
-        }
-
-        public Vector2 TextCursorPosIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, int index, out float lineHeight, bool richText)
-        {
-            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
-            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
-            block.GetCursorPos(index, out float cx, out float cy, out lineHeight);
-            return new Vector2(cx, cy);
-        }
-
-        public void TextSelectionRectsIntercepted(int fontIndex, float fontSize, string text, float wrapWidth, int from, int to, List<Rect> rects, bool richText)
-        {
-            if (rects == null)
-                return;
-
-            rects.Clear();
-            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
-            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
-            var tmp = new List<RtlSelectionRect>(8);
-            block.GetSelectionRects(from, to, tmp);
-            for (int i = 0; i < tmp.Count; i++)
-            {
-                RtlSelectionRect r = tmp[i];
-                rects.Add(new Rect(r.X, r.Y, r.Width, r.Height));
-            }
-        }
-
-        public void DrawTextIntercepted(
-            Rect rect,
-            string text,
-            int fontIndex,
-            float fontSize,
-            FontStyle fontStyle,
-            TextAnchor anchor,
-            bool wordWrap,
-            Color color,
-            Rect clipRect,
-            bool richText)
-        {
-            DrawTextInternal(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
-        }
-
         public Vector2 MeasureText(int fontIndex, float fontSize, FontStyle fontStyle, string text, float wrapWidth, bool richText)
         {
             if (!ShouldIntercept(fontIndex, text))
                 return _inner.MeasureText(fontIndex, fontSize, fontStyle, text, wrapWidth, richText);
 
-            return MeasureTextIntercepted(fontIndex, fontSize, text, wrapWidth, richText);
+            float px = ResolveEffectiveFontSize(fontIndex, fontSize);
+            RtlLayoutBlock block = GetOrBuildLayout(text, px, wrapWidth, richText);
+            return new Vector2(block.Width, block.Height);
         }
 
         public float LineSpacing(int fontIndex, float fontSize)
         {
-            if (RTL_Support.IsPersianActive() && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex)))
+            if (ShouldInterceptMetrics(fontIndex))
             {
                 float px = ResolveEffectiveFontSize(fontIndex, fontSize);
                 _fontManager.Shaper.GetFontMetrics(px, out _, out _, out float lh);
@@ -186,7 +128,7 @@ namespace RTL_Persian.Waylith
 
         public void FontMetrics(int fontIndex, out float importSize, out float ascent, out float lineSpacing)
         {
-            if (RTL_Support.IsPersianActive() && (fontIndex < 0 || fontIndex <= 2 || _fontManager.IsVazirmatnFontIndex(fontIndex)))
+            if (ShouldInterceptMetrics(fontIndex))
             {
                 importSize = _fontManager.GetImportSize(fontIndex) * Math.Max(0.75f, UserFontScale);
                 _fontManager.Shaper.GetFontMetrics(importSize, out ascent, out _, out lineSpacing);
@@ -258,13 +200,43 @@ namespace RTL_Persian.Waylith
             Rect clipRect,
             bool richText)
         {
+            float oneShotTrim = OneShotWidthTrim;
+            OneShotWidthTrim = 0f;
+
+            bool suppressMirror = false;
+            if (ActiveStatRow.Active)
+            {
+                const float gutter = 8f;
+                float labelWidth = ActiveStatRow.RowWidth - ActiveStatRow.ValueWidth;
+                if (Math.Abs(rect.width - labelWidth) < 1f && rect.x <= 9f)
+                {
+                    rect = new Rect(
+                        rect.x + ActiveStatRow.ValueWidth + gutter,
+                        rect.y,
+                        Math.Max(1f, rect.width - gutter),
+                        rect.height);
+                    anchor = SetHorizontalAnchor(anchor, 2);
+                    if (clipRect.width > 0f && clipRect.height > 0f)
+                        clipRect = rect;
+                    suppressMirror = true;
+                }
+                else if (Math.Abs(rect.width - ActiveStatRow.ValueWidth) < 1f && rect.x > 9f)
+                {
+                    rect = new Rect(8f, rect.y, rect.width, rect.height);
+                    anchor = SetHorizontalAnchor(anchor, 0);
+                    if (clipRect.width > 0f && clipRect.height > 0f)
+                        clipRect = rect;
+                    suppressMirror = true;
+                }
+            }
+
             if (!ShouldIntercept(fontIndex, text))
             {
                 _inner.DrawText(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
                 return;
             }
 
-            DrawTextInternal(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText);
+            DrawTextInternal(rect, text, fontIndex, fontSize, fontStyle, anchor, wordWrap, color, clipRect, richText, oneShotTrim, suppressMirror);
         }
 
         private void DrawTextInternal(
@@ -277,7 +249,9 @@ namespace RTL_Persian.Waylith
             bool wordWrap,
             Color color,
             Rect clipRect,
-            bool richText)
+            bool richText,
+            float oneShotTrim,
+            bool suppressMirror)
         {
 
             if (string.IsNullOrEmpty(text))
@@ -290,15 +264,32 @@ namespace RTL_Persian.Waylith
             if (block.Lines.Count == 0)
                 return;
 
+            // RimWorld uses dummy rect widths (999f, 9999f, >=5000f) for single-line cursor/map-anchored
+            // labels (e.g. Designator_Build, GenUI.DrawMouseAttachment, MouseoverReadout). Mirroring
+            // Left->Right inside an unbounded sentinel rect throws labels 1000+ px away from their anchor.
+            bool isUnboundedDummyRect = !wordWrap && (Math.Abs(rect.width - 999f) < 0.01f || rect.width >= 5000f);
+
             TextAnchor effectiveAnchor = anchor;
             ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
             bool rtlAlignEnabled = settings == null || settings.enableRTLAlignment;
-            if (rtlAlignEnabled && TextFieldDrawDepth == 0 && !RTL_Support.suppressAnchorPatch && block.AnyRtlParagraph)
+            bool mirroredToRight = false;
+            if (!suppressMirror && rtlAlignEnabled && TextFieldDrawDepth == 0 && !RTL_Support.suppressAnchorPatch && !isUnboundedDummyRect && block.AnyRtlParagraph)
             {
-                effectiveAnchor = MirrorLeftAnchorToRight(anchor);
+                TextAnchor mirrored = MirrorLeftAnchorToRight(anchor);
+                mirroredToRight = mirrored != anchor;
+                effectiveAnchor = mirrored;
             }
 
-            float blockStartY = ComputeVerticalStart(rect, block.Height, effectiveAnchor);
+            // Widgets.ButtonTextSubtle and Dialog_InfoCard's title shift rect.x rightward without shrinking
+            // rect.width, pushing rect.xMax past the right edge; compensate symmetrically when right-aligned.
+            Rect layoutRect = rect;
+            float widthTrim = ButtonTextSubtleWidthTrim + oneShotTrim;
+            if (mirroredToRight && widthTrim > 0f)
+            {
+                layoutRect = new Rect(rect.x, rect.y, Math.Max(1f, rect.width - widthTrim), rect.height);
+            }
+
+            float blockStartY = ComputeVerticalStart(layoutRect, block.Height, effectiveAnchor);
             Color32 baseColor = (Color32)color;
 
             if (baseColor.a == 0)
@@ -312,7 +303,7 @@ namespace RTL_Persian.Waylith
             for (int l = 0; l < block.Lines.Count; l++)
             {
                 RtlLayoutLine line = block.Lines[l];
-                float lineX = ComputeLineHorizontalStart(rect, line.Width, effectiveAnchor);
+                float lineX = ComputeLineHorizontalStart(layoutRect, line.Width, effectiveAnchor);
                 float lineBaselineY = blockStartY + line.TopY + line.Ascender;
 
                 for (int g = 0; g < line.Glyphs.Count; g++)
@@ -497,6 +488,19 @@ namespace RTL_Persian.Waylith
                 TextAnchor.MiddleLeft => TextAnchor.MiddleRight,
                 TextAnchor.LowerLeft => TextAnchor.LowerRight,
                 _ => anchor
+            };
+        }
+
+        private static TextAnchor SetHorizontalAnchor(TextAnchor anchor, int horizontal)
+        {
+            // horizontal: 0 = Left, 2 = Right; preserves vertical row (Upper/Middle/Lower).
+            return anchor switch
+            {
+                TextAnchor.MiddleLeft or TextAnchor.MiddleCenter or TextAnchor.MiddleRight
+                    => horizontal == 0 ? TextAnchor.MiddleLeft : TextAnchor.MiddleRight,
+                TextAnchor.LowerLeft or TextAnchor.LowerCenter or TextAnchor.LowerRight
+                    => horizontal == 0 ? TextAnchor.LowerLeft : TextAnchor.LowerRight,
+                _ => horizontal == 0 ? TextAnchor.UpperLeft : TextAnchor.UpperRight
             };
         }
 

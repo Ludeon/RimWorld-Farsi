@@ -7,20 +7,12 @@
     <description>پشتیبانی کامل و نیتیو از زبان فارسی در ریم‌ورلد ۱.۷ (موتور جدید Waylith) با موتور حروف‌چینی راست‌به‌چپ (RTL)، رندر مستقیم FreeType و HarfBuzz، قلم وزیرمتن (Vazirmatn)، ویرایش کامل متن فارسی، و موتور دستور زبان فارسی.
 
 Features (RimWorld 1.7 Native Waylith):
-- Native IGuiBackend + FreeType 2.15 glyph atlas + OpenType/HarfBuzz RTL shaping pipeline.
-- Modern Vazirmatn (وزیرمتن) typeface with automatic UI symbol fallback.
+- Waylith ImGuiGuiBackend / IGuiBackend integration + FreeType 2.15 Vulkan-safe glyph atlas + OpenType/HarfBuzz RTL shaping pipeline.
+- Modern Vazirmatn (وزیرمتن) typeface with automatic UI symbol fallback and bundled .NET 10 0Harmony (2.4.3).
 - BiDi text editing: right-aligned input boxes, caret hit-testing, disjoint selection boxes, and ZWNJ word boundaries.
-- In-game Font Scaling slider and live Ctrl+F5 translation reload.
+- World-map TMP shaping, in-game Font Scaling slider, and live Ctrl+F5 translation reload.
 - Advanced Persian LanguageWorker: dynamic Ezāfeh connectors and smart numeral pluralization.
     </description>
-    <modDependencies>
-        <li>
-            <packageId>brrainz.harmony</packageId>
-            <displayName>Harmony</displayName>
-            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-        </li>
-    </modDependencies>
     <loadAfter>
         <li>brrainz.harmony</li>
     </loadAfter>

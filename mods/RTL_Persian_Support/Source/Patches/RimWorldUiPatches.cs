@@ -49,17 +49,21 @@ namespace RTL_Persian.Patches
     public static class Patch_Widgets_ButtonTextSubtle
     {
         [HarmonyPrefix]
-        public static void Prefix(out bool __state)
+        public static void Prefix(Rect rect, float textLeftMargin, out float __state)
         {
-            __state = RTL_Support.suppressAnchorPatch;
+            __state = RtlGuiBackend.ButtonTextSubtleWidthTrim;
             if (RTL_Support.IsPersianActive())
-                RTL_Support.suppressAnchorPatch = true;
+            {
+                float usedMargin = textLeftMargin < 0f ? rect.width * 0.15f : textLeftMargin;
+                float rightPad = textLeftMargin < 0f ? rect.width * 0.15f : Math.Min(textLeftMargin, rect.width * 0.15f);
+                RtlGuiBackend.ButtonTextSubtleWidthTrim = Math.Max(0f, usedMargin + rightPad);
+            }
         }
 
         [HarmonyFinalizer]
-        public static Exception Finalizer(Exception __exception, bool __state)
+        public static Exception Finalizer(Exception __exception, float __state)
         {
-            RTL_Support.suppressAnchorPatch = __state;
+            RtlGuiBackend.ButtonTextSubtleWidthTrim = __state;
             return __exception;
         }
     }
@@ -158,6 +162,62 @@ namespace RTL_Persian.Patches
         }
     }
 
+    /// <summary>
+    /// Keeps floating cursor-attached, blueprint-cost, map-pinned, and mouseover readout labels
+    /// anchored at their origin instead of right-aligning inside 200f/999f/9999f sentinel rects.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_SuppressFloatingAnchorMirror
+    {
+        private static readonly List<MethodBase> CachedTargets = CollectTargets();
+
+        private static List<MethodBase> CollectTargets()
+        {
+            var list = new List<MethodBase>();
+            void AddAll(string typeName, string methodName)
+            {
+                Type t = AccessTools.TypeByName(typeName);
+                if (t == null) return;
+                foreach (MethodInfo m in AccessTools.GetDeclaredMethods(t))
+                {
+                    if (string.Equals(m.Name, methodName, StringComparison.Ordinal))
+                        list.Add(m);
+                }
+            }
+
+            AddAll("Verse.GenUI", "DrawMouseAttachment");
+            AddAll("Verse.Designator", "DrawMouseAttachments");
+            AddAll("RimWorld.Designator_Place", "DrawMouseAttachments");
+            AddAll("RimWorld.Designator_Build", "DrawPlaceMouseAttachments");
+            AddAll("Verse.GenMapUI", "DrawThingLabel");
+            AddAll("Verse.GenMapUI", "DrawText");
+            AddAll("Verse.MouseoverReadout", "MouseoverReadoutOnGUI");
+            AddAll("Verse.Widgets", "HyperlinkWithIcon");
+            return list;
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => CachedTargets.Count > 0;
+
+        [HarmonyTargetMethods]
+        public static IEnumerable<MethodBase> TargetMethods() => CachedTargets;
+
+        [HarmonyPrefix]
+        public static void Prefix(out bool __state)
+        {
+            __state = RTL_Support.suppressAnchorPatch;
+            if (RTL_Support.IsPersianActive())
+                RTL_Support.suppressAnchorPatch = true;
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, bool __state)
+        {
+            RTL_Support.suppressAnchorPatch = __state;
+            return __exception;
+        }
+    }
+
     [HarmonyPatch(typeof(GenText), nameof(GenText.Truncate), new[] { typeof(string), typeof(float), typeof(Dictionary<string, string>) })]
     public static class Patch_GenText_Truncate_String
     {
@@ -216,6 +276,246 @@ namespace RTL_Persian.Patches
             if (settings == null || settings.enablePersianFixer)
             {
                 value = PersianFixer.FixNoMarker(value);
+            }
+        }
+    }
+
+    /// <summary>
+    /// Dialog_InfoCard.DoWindowContents shifts rect.x += 34f past the left icon without shrinking
+    /// rect.width, pushing right-aligned RTL titles under/past the top-right close button.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_Dialog_InfoCard_DoWindowContents
+    {
+        private static readonly MethodBase Target = ResolveTarget();
+        internal static int Depth;
+
+        private static MethodBase ResolveTarget()
+        {
+            Type t = AccessTools.TypeByName("Verse.Dialog_InfoCard");
+            return t == null ? null : AccessTools.Method(t, "DoWindowContents", new[] { typeof(Rect) });
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Target != null;
+
+        [HarmonyTargetMethod]
+        public static MethodBase TargetMethod() => Target;
+
+        [HarmonyPrefix]
+        public static void Prefix(out float __state)
+        {
+            __state = RtlGuiBackend.OneShotWidthTrim;
+            RtlGuiBackend.OneShotWidthTrim = 0f;
+            Depth++;
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, float __state)
+        {
+            Depth = Math.Max(0, Depth - 1);
+            RtlGuiBackend.OneShotWidthTrim = __state;
+            return __exception;
+        }
+    }
+
+    [HarmonyPatch]
+    public static class Patch_Dialog_InfoCard_GetTitle
+    {
+        private static readonly MethodBase Target = ResolveTarget();
+
+        private static MethodBase ResolveTarget()
+        {
+            Type t = AccessTools.TypeByName("Verse.Dialog_InfoCard");
+            return t == null ? null : AccessTools.Method(t, "GetTitle");
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Target != null;
+
+        [HarmonyTargetMethod]
+        public static MethodBase TargetMethod() => Target;
+
+        [HarmonyPostfix]
+        public static void Postfix()
+        {
+            if (Patch_Dialog_InfoCard_DoWindowContents.Depth > 0
+                && RTL_Support.IsPersianActive()
+                && (RTL_Support.GetModSettings()?.enableRTLAlignment ?? true))
+            {
+                // 34f icon shift + 8f breathing room left of the top-right close 'X' button.
+                RtlGuiBackend.OneShotWidthTrim = 42f;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Swaps StatDrawEntry's two-column layout in Persian UI so Labels sit on the right column
+    /// (55%, right-aligned under category headers) and Values sit in a unified left column (45%, left-aligned)
+    /// with an 8px gutter preventing label-value collisions.
+    /// </summary>
+    [HarmonyPatch]
+    internal static class Patch_StatDrawEntry_Draw
+    {
+        private static readonly MethodBase Target = ResolveTarget();
+
+        private static MethodBase ResolveTarget()
+        {
+            Type t = AccessTools.TypeByName("RimWorld.StatDrawEntry");
+            return t == null ? null : AccessTools.DeclaredMethod(t, "Draw");
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Target != null;
+
+        [HarmonyTargetMethod]
+        public static MethodBase TargetMethod() => Target;
+
+        [HarmonyPrefix]
+        public static void Prefix(float width, out RtlGuiBackend.StatRowLayout __state)
+        {
+            __state = RtlGuiBackend.ActiveStatRow;
+            if (RTL_Support.IsPersianActive()
+                && (RTL_Support.GetModSettings()?.enableRTLAlignment ?? true)
+                && width > 20f)
+            {
+                RtlGuiBackend.ActiveStatRow = new RtlGuiBackend.StatRowLayout
+                {
+                    Active = true,
+                    RowWidth = width,
+                    ValueWidth = width * 0.45f
+                };
+            }
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, RtlGuiBackend.StatRowLayout __state)
+        {
+            RtlGuiBackend.ActiveStatRow = __state;
+            return __exception;
+        }
+    }
+
+    /// <summary>
+    /// Reserves space for the top-right dismiss/resume and optional charity icons in
+    /// MainTabWindow_Quests.DoTitle so right-aligned Persian quest titles do not overlap them.
+    /// </summary>
+    [HarmonyPatch]
+    internal static class Patch_MainTabWindow_Quests_DoTitle
+    {
+        private static readonly MethodBase Target = ResolveTarget();
+        private static readonly FieldInfo SelectedField = AccessTools.Field(AccessTools.TypeByName("RimWorld.MainTabWindow_Quests"), "selected");
+        private static readonly FieldInfo CharityField = AccessTools.Field(AccessTools.TypeByName("RimWorld.Quest"), "charity");
+
+        private static MethodBase ResolveTarget()
+        {
+            Type t = AccessTools.TypeByName("RimWorld.MainTabWindow_Quests");
+            return t == null ? null : AccessTools.Method(t, "DoTitle");
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Target != null;
+
+        [HarmonyTargetMethod]
+        public static MethodBase TargetMethod() => Target;
+
+        [HarmonyPrefix]
+        public static void Prefix(object __instance, ref Rect innerRect)
+        {
+            if (!RTL_Support.IsPersianActive()
+                || !(RTL_Support.GetModSettings()?.enableRTLAlignment ?? true))
+            {
+                return;
+            }
+
+            float reserveRight = 42f; // 32f dismiss button + 4f margin + 6f breathing room
+            if (__instance != null && SelectedField != null && CharityField != null)
+            {
+                object selected = SelectedField.GetValue(__instance);
+                if (selected != null && CharityField.GetValue(selected) is bool isCharity && isCharity)
+                {
+                    reserveRight = 98f; // Dismiss (36f) + gap (26f) + charity icon (32f) + 4f room
+                }
+            }
+
+            innerRect.width = Math.Max(40f, innerRect.width - reserveRight);
+        }
+    }
+
+    /// <summary>
+    /// InspectPaneUtility.InspectPaneOnGUI appends +300f to labelRect.width right after GetLabel()
+    /// to avoid accidental LTR wrapping, which pushes right-aligned RTL titles 300px past the
+    /// clipped inspect pane boundary off-screen. Trim the +300f (+4f margin before pane buttons).
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_InspectPaneUtility_InspectPaneOnGUI
+    {
+        private static readonly MethodBase Target = ResolveTarget();
+        internal static int Depth;
+
+        private static MethodBase ResolveTarget()
+        {
+            Type t = AccessTools.TypeByName("RimWorld.InspectPaneUtility");
+            return t == null ? null : AccessTools.Method(t, "InspectPaneOnGUI");
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Target != null;
+
+        [HarmonyTargetMethod]
+        public static MethodBase TargetMethod() => Target;
+
+        [HarmonyPrefix]
+        public static void Prefix(out float __state)
+        {
+            __state = RtlGuiBackend.OneShotWidthTrim;
+            RtlGuiBackend.OneShotWidthTrim = 0f;
+            Depth++;
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, float __state)
+        {
+            Depth = Math.Max(0, Depth - 1);
+            RtlGuiBackend.OneShotWidthTrim = __state;
+            return __exception;
+        }
+    }
+
+    [HarmonyPatch]
+    public static class Patch_InspectPane_GetLabel
+    {
+        private static readonly List<MethodBase> Targets = CollectTargets();
+
+        private static List<MethodBase> CollectTargets()
+        {
+            var list = new List<MethodBase>(2);
+            void AddGetLabel(string typeName)
+            {
+                Type t = AccessTools.TypeByName(typeName);
+                MethodInfo m = t == null ? null : AccessTools.DeclaredMethod(t, "GetLabel");
+                if (m != null) list.Add(m);
+            }
+
+            AddGetLabel("RimWorld.MainTabWindow_Inspect");
+            AddGetLabel("RimWorld.Planet.WorldInspectPane");
+            return list;
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Targets.Count > 0;
+
+        [HarmonyTargetMethods]
+        public static IEnumerable<MethodBase> TargetMethods() => Targets;
+
+        [HarmonyPostfix]
+        public static void Postfix()
+        {
+            if (Patch_InspectPaneUtility_InspectPaneOnGUI.Depth > 0
+                && RTL_Support.IsPersianActive()
+                && (RTL_Support.GetModSettings()?.enableRTLAlignment ?? true))
+            {
+                RtlGuiBackend.OneShotWidthTrim = 300f;
             }
         }
     }

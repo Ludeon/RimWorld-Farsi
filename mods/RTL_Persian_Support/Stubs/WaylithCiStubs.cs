@@ -320,7 +320,7 @@ namespace Verse
     public static class Widgets
     {
         public static void ClearLabelCache() { }
-        public static bool ButtonTextSubtle(UnityEngine.Rect rect, string label) => false;
+        public static bool ButtonTextSubtle(UnityEngine.Rect rect, string label, float barPercent = 0f, float textLeftMargin = -1f) => false;
     }
 
     public static class ModSummaryWindow

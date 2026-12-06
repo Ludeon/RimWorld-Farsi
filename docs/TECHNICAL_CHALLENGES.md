@@ -1,5 +1,8 @@
 # Technical Challenges in RimWorld RTL Localization
 
+> [!NOTE]
+> This document describes the **historical RimWorld 1.5 / 1.6 Unity IMGUI architecture** and offline `tools/rtl-processor/` (`Presentation Forms A & B` / `IranianSans.ttf`). On the **`rimworld-1.7`** branch, live runtime rendering migrates natively to **Waylith (`.NET 10.0`)** via `ImGuiGuiBackend` / `IGuiBackend`, a Vulkan-safe **FreeType 2.15** glyph atlas, **HarfBuzz / SheenBidi** shaping, and **Vazirmatn (`Vazirmatn.ttf`)** — see [mods/RTL_Persian_Support/README.txt](../mods/RTL_Persian_Support/README.txt).
+
 This document details the architectural and rendering challenges involved in providing Right-to-Left (RTL) Arabic script language support (specifically Persian/Farsi and Arabic) in RimWorld, drawing upon findings from both the official Arabic localization effort ([Ludeon/RimWorld-ar#11](https://github.com/Ludeon/RimWorld-ar/issues/11), [Ludeon/RimWorld-ar#13](https://github.com/Ludeon/RimWorld-ar/issues/13)) and the Persian localization pipeline.
 
 ---
