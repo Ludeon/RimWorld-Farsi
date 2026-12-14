@@ -92,6 +92,37 @@ namespace RTL_Persian.TextRendering
             ['\u06CC'] = new GlyphForms('\uFBFC', '\uFBFD', '\uFBFE', '\uFBFF'), // ی
         };
 
+        private static readonly Dictionary<char, string> PresentationFormToBase = BuildPresentationFormToBase();
+
+        private static Dictionary<char, string> BuildPresentationFormToBase()
+        {
+            var map = new Dictionary<char, string>(160);
+            foreach (KeyValuePair<char, GlyphForms> kvp in LetterForms)
+            {
+                string baseStr = kvp.Key.ToString();
+                GlyphForms f = kvp.Value;
+                if (f.Isolated != '\0') map[f.Isolated] = baseStr;
+                if (f.Final != '\0') map[f.Final] = baseStr;
+                if (f.Initial != '\0') map[f.Initial] = baseStr;
+                if (f.Medial != '\0') map[f.Medial] = baseStr;
+            }
+
+            map['\uFEF5'] = "\u0644\u0622"; // لآ isolated
+            map['\uFEF6'] = "\u0644\u0622"; // لآ final
+            map['\uFEF7'] = "\u0644\u0623"; // لأ isolated
+            map['\uFEF8'] = "\u0644\u0623"; // لأ final
+            map['\uFEF9'] = "\u0644\u0625"; // لإ isolated
+            map['\uFEFA'] = "\u0644\u0625"; // لإ final
+            map['\uFEFB'] = "\u0644\u0627"; // لا isolated
+            map['\uFEFC'] = "\u0644\u0627"; // لا final
+            return map;
+        }
+
+        public static bool TryUnshapeForm(char form, out string expandedBase)
+        {
+            return PresentationFormToBase.TryGetValue(form, out expandedBase);
+        }
+
         public static string NormalizePersianCharacters(string text)
         {
             if (string.IsNullOrEmpty(text))

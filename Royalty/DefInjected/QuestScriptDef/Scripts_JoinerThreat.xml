@@ -60,7 +60,7 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_Infestation_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription->[introduction] به نام [joiner_nameDef] از همین نزدیکی تماس می‌گیرد. [joiner_pronoun] می‌گوید [joiner_pronoun] یک کلنی حشره زیرزمینی را مسموم کرد، اما اکنون [joiner_pronoun] آغشته به فرمون‌های حشرات است و حشرات در حال شکار [joiner_objective] هستند!\n\n[joiner_pronoun] برای امنیت درخواست می‌کند و پیشنهاد می‌کند در [map_definite].[joiner_relationInfo] به شما بپیوندد. hives(/Threat) در [infestationDelayTicks_duration] شروع می‌شود.\n\n[joiner_nameDef] برای ارائه اطلاعات بیشتر بسیار عصبانی است.</li>
+    <li>questDescription->[introduction] به نام [joiner_nameDef] از همین نزدیکی تماس می‌گیرد. [joiner_pronoun] می‌گوید [joiner_pronoun] یک کلنی حشره زیرزمینی را مسموم کرد، اما اکنون [joiner_pronoun] آغشته به فرمون‌های حشرات است و حشرات در حال شکار [joiner_objective] هستند!\n\n[joiner_pronoun] برای امنیت درخواست می‌کند و پیشنهاد می‌کند در [map_definite].[joiner_relationInfo] به شما بپیوندد.\n\nاگر بپذیرید، (*Threat)هجوم [hivesCount] کندو(/Threat) در [infestationDelayTicks_duration] شروع می‌شود.\n\n[joiner_nameDef] برای ارائه اطلاعات بیشتر بسیار دستپاچه است.</li>
     <li>introduction(childCount==1,priority=1)->یک کودک [joiner_age] ساله</li>
     <li>introduction->یک [joiner_age] ساله [joiner_title]</li>
   </ThreatReward_Infestation_Joiner.questDescriptionRules.rulesStrings>

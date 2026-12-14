@@ -10,6 +10,7 @@ inside parameter braces.
 from __future__ import annotations
 
 import argparse
+import html
 import os
 import re
 import sys
@@ -29,6 +30,10 @@ GENDER_MACRO_RE = re.compile(
 # Detect Persian or Arabic characters inside token keys (before any ? or :)
 PERSIAN_IN_KEY_RE = re.compile(r"[\u0600-\u06FF\uFB50-\uFEFC]")
 PERSIAN_DIGITS_RE = re.compile(r"[۰-۹]")
+RICHTEXT_TAG_RE = re.compile(
+    r"<(/?)(color|b|i|size)(?:\b[^<>]*)?>|\((\*|/)([^\s()<>]+)\)",
+    re.IGNORECASE,
+)
 
 
 @dataclass
@@ -53,6 +58,42 @@ def extract_positional_indices(text: str) -> set[str]:
         if m:
             indices.add(m.group(1))
     return indices
+
+
+def check_rich_text_tags(text: str) -> list[str]:
+    """Validate ordering and pairing of escaped rich-text tags and (*Tag)...(/Tag) blocks."""
+    decoded = html.unescape(text)
+    stack: list[tuple[str, str]] = []
+    messages: list[str] = []
+
+    for m in RICHTEXT_TAG_RE.finditer(decoded):
+        if m.group(2):
+            is_close = m.group(1) == "/"
+            tag_key = m.group(2).lower()
+            raw = m.group(0)
+        else:
+            is_close = m.group(3) == "/"
+            tag_key = "paren:" + m.group(4).lower()
+            raw = m.group(0)
+
+        if not is_close:
+            stack.append((tag_key, raw))
+        else:
+            if not stack or stack[-1][0] != tag_key:
+                messages.append(f"Inverted or unmatched closing rich-text tag '{raw}'")
+                if any(s[0] == tag_key for s in stack):
+                    while stack and stack[-1][0] != tag_key:
+                        stack.pop()
+                    if stack:
+                        stack.pop()
+            else:
+                stack.pop()
+
+    if stack:
+        unclosed = ", ".join(raw for _, raw in stack)
+        messages.append(f"Unclosed rich-text tag(s): {unclosed}")
+
+    return messages
 
 
 def check_file_placeholders(file_path: Path) -> list[PlaceholderError]:
@@ -156,6 +197,18 @@ def check_file_placeholders(file_path: Path) -> list[PlaceholderError]:
                                 content=line.strip(),
                             )
                         )
+
+            # 2b. Validate rich-text tag balance and ordering (catches inverted </color>...<color> or translated (/Threat))
+            for rt_msg in check_rich_text_tags(tag_content):
+                errors.append(
+                    PlaceholderError(
+                        file=file_path,
+                        line_num=idx,
+                        tag=tag_name,
+                        message=rt_msg,
+                        content=line.strip(),
+                    )
+                )
 
             # 3. Compare with EN source if comment is within 3 lines
             if last_en_text and (idx - last_en_line <= 3):

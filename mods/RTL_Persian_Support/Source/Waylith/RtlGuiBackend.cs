@@ -56,8 +56,9 @@ namespace RTL_Persian.Waylith
         private readonly IGuiBackend _inner;
         private readonly WaylithFontManager _fontManager;
         private readonly object _cacheLock = new object();
-        private readonly Dictionary<LayoutCacheKey, RtlLayoutBlock> _layoutCache = new Dictionary<LayoutCacheKey, RtlLayoutBlock>();
-        private readonly Queue<LayoutCacheKey> _layoutCacheOrder = new Queue<LayoutCacheKey>();
+        private readonly RtlGenerationalCache<LayoutCacheKey, RtlLayoutBlock> _layoutCache =
+            new RtlGenerationalCache<LayoutCacheKey, RtlLayoutBlock>(MaxLayoutCacheSize);
+        private readonly RtlClipGeometry _clipGeometry = new RtlClipGeometry();
 
         // Scratch per-page vertex lists reused across frames to minimize allocations inside DrawText.
         private readonly Dictionary<int, List<GuiVertex>> _pageVertexBuckets = new Dictionary<int, List<GuiVertex>>(2);
@@ -71,7 +72,9 @@ namespace RTL_Persian.Waylith
         }
 
         internal static int TextFieldDrawDepth;
+        internal static int InvertHorizontalAnchorDepth;
         internal static float ButtonTextSubtleWidthTrim;
+        internal static float RightReserveTrim;
         internal static float OneShotWidthTrim;
         internal static StatRowLayout ActiveStatRow;
 
@@ -93,7 +96,6 @@ namespace RTL_Persian.Waylith
             lock (_cacheLock)
             {
                 _layoutCache.Clear();
-                _layoutCacheOrder.Clear();
             }
         }
 
@@ -204,7 +206,12 @@ namespace RTL_Persian.Waylith
             OneShotWidthTrim = 0f;
 
             bool suppressMirror = false;
-            if (ActiveStatRow.Active)
+            if (InvertHorizontalAnchorDepth > 0 && !ActiveStatRow.Active)
+            {
+                anchor = InvertHorizontalAnchor(anchor);
+                suppressMirror = true;
+            }
+            else if (ActiveStatRow.Active)
             {
                 const float gutter = 8f;
                 float labelWidth = ActiveStatRow.RowWidth - ActiveStatRow.ValueWidth;
@@ -282,14 +289,29 @@ namespace RTL_Persian.Waylith
 
             // Widgets.ButtonTextSubtle and Dialog_InfoCard's title shift rect.x rightward without shrinking
             // rect.width, pushing rect.xMax past the right edge; compensate symmetrically when right-aligned.
+            // Widgets.RadioButtonLabeled / CheckboxLabeledSelectable draw a 24px icon inside the right edge.
             Rect layoutRect = rect;
-            float widthTrim = ButtonTextSubtleWidthTrim + oneShotTrim;
-            if (mirroredToRight && widthTrim > 0f)
+            float widthTrim = ButtonTextSubtleWidthTrim + RightReserveTrim + oneShotTrim;
+            if (mirroredToRight)
             {
-                layoutRect = new Rect(rect.x, rect.y, Math.Max(1f, rect.width - widthTrim), rect.height);
+                float trimmedWidth = widthTrim > 0f
+                    ? Math.Max(1f, rect.width - widthTrim)
+                    : rect.width;
+
+                float visibleRight = ComputeEffectiveVisibleRight(clipRect);
+                float clampedWidth = RtlClipGeometry.ClampRightAlignedWidth(rect.x, trimmedWidth, visibleRight);
+                if (Math.Abs(clampedWidth - rect.width) > 0.001f)
+                {
+                    layoutRect = new Rect(rect.x, rect.y, clampedWidth, rect.height);
+                }
             }
 
             float blockStartY = ComputeVerticalStart(layoutRect, block.Height, effectiveAnchor);
+            if (!suppressMirror && rtlAlignEnabled && !isUnboundedDummyRect && block.AnyRtlParagraph
+                && TryComputeEffectiveVisibleVertical(clipRect, out float visibleTop, out float visibleBottom))
+            {
+                blockStartY = RtlClipGeometry.ClampVerticallyIntoView(blockStartY, block.Height, visibleTop, visibleBottom);
+            }
             Color32 baseColor = (Color32)color;
 
             if (baseColor.a == 0)
@@ -404,6 +426,49 @@ namespace RTL_Persian.Waylith
             return _fontManager.GetImportSize(fontIndex) * scale;
         }
 
+        private float ComputeEffectiveVisibleRight(Rect explicitClipRect)
+        {
+            int innerGroups = _inner.GroupCount;
+            if (innerGroups == 0 && _clipGeometry.Depth != 0)
+                _clipGeometry.Clear();
+
+            float visibleRight = float.PositiveInfinity;
+            if (_clipGeometry.Depth == innerGroups && _clipGeometry.TryGetLocalVisibleRight(out float groupRight))
+                visibleRight = groupRight;
+
+            if (explicitClipRect.width > 0f && explicitClipRect.height > 0f)
+                visibleRight = Math.Min(visibleRight, explicitClipRect.xMax);
+
+            return visibleRight;
+        }
+
+        private bool TryComputeEffectiveVisibleVertical(Rect explicitClipRect, out float visibleTop, out float visibleBottom)
+        {
+            int innerGroups = _inner.GroupCount;
+            if (innerGroups == 0 && _clipGeometry.Depth != 0)
+                _clipGeometry.Clear();
+
+            visibleTop = float.NegativeInfinity;
+            visibleBottom = float.PositiveInfinity;
+            bool hasBounds = false;
+
+            if (_clipGeometry.Depth == innerGroups && _clipGeometry.TryGetLocalVisibleVertical(out float groupTop, out float groupBottom))
+            {
+                visibleTop = groupTop;
+                visibleBottom = groupBottom;
+                hasBounds = true;
+            }
+
+            if (explicitClipRect.width > 0f && explicitClipRect.height > 0f)
+            {
+                visibleTop = hasBounds ? Math.Max(visibleTop, explicitClipRect.y) : explicitClipRect.y;
+                visibleBottom = hasBounds ? Math.Min(visibleBottom, explicitClipRect.yMax) : explicitClipRect.yMax;
+                hasBounds = true;
+            }
+
+            return hasBounds;
+        }
+
         private RtlLayoutBlock GetOrBuildLayout(string text, float effectivePx, float wrapWidth, bool richText)
         {
             var key = new LayoutCacheKey(text, effectivePx, wrapWidth, richText);
@@ -423,17 +488,7 @@ namespace RTL_Persian.Waylith
 
             lock (_cacheLock)
             {
-                if (_layoutCache.Count >= MaxLayoutCacheSize && _layoutCacheOrder.Count > 0)
-                {
-                    LayoutCacheKey oldest = _layoutCacheOrder.Dequeue();
-                    _layoutCache.Remove(oldest);
-                }
-
-                if (!_layoutCache.ContainsKey(key))
-                {
-                    _layoutCache[key] = built;
-                    _layoutCacheOrder.Enqueue(key);
-                }
+                _layoutCache.Set(key, built);
             }
 
             return built;
@@ -487,6 +542,20 @@ namespace RTL_Persian.Waylith
                 TextAnchor.UpperLeft => TextAnchor.UpperRight,
                 TextAnchor.MiddleLeft => TextAnchor.MiddleRight,
                 TextAnchor.LowerLeft => TextAnchor.LowerRight,
+                _ => anchor
+            };
+        }
+
+        private static TextAnchor InvertHorizontalAnchor(TextAnchor anchor)
+        {
+            return anchor switch
+            {
+                TextAnchor.UpperLeft => TextAnchor.UpperRight,
+                TextAnchor.MiddleLeft => TextAnchor.MiddleRight,
+                TextAnchor.LowerLeft => TextAnchor.LowerRight,
+                TextAnchor.UpperRight => TextAnchor.UpperLeft,
+                TextAnchor.MiddleRight => TextAnchor.MiddleLeft,
+                TextAnchor.LowerRight => TextAnchor.LowerLeft,
                 _ => anchor
             };
         }
@@ -574,13 +643,22 @@ namespace RTL_Persian.Waylith
             => _inner.SetMatrix(matrix);
 
         public void PushGroup(Rect rect)
-            => _inner.PushGroup(rect);
+        {
+            _clipGeometry.PushGroup(rect.x, rect.y, rect.width, rect.height);
+            _inner.PushGroup(rect);
+        }
 
         public void PushScrollView(Rect clipRect, Vector2 contentOffset)
-            => _inner.PushScrollView(clipRect, contentOffset);
+        {
+            _clipGeometry.PushScrollView(clipRect.x, clipRect.y, clipRect.width, clipRect.height, contentOffset.x, contentOffset.y);
+            _inner.PushScrollView(clipRect, contentOffset);
+        }
 
         public void PopGroup()
-            => _inner.PopGroup();
+        {
+            _clipGeometry.Pop();
+            _inner.PopGroup();
+        }
 
         public void GetGroup(int index, out Rect rect, out Vector2 contentOrigin)
             => _inner.GetGroup(index, out rect, out contentOrigin);

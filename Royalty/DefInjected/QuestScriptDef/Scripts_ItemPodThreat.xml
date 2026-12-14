@@ -85,16 +85,16 @@
     <li>manhuntingBeastIndef(animalCount==1)->یک (*Threat)manhunting [animalKind_label](/Threat)</li>
     <li>manhuntingBeastIndef(animalCount>=2)->یک بسته (*Threat)[animalCount] در حال شکار انسان [animalKind_labelPlural](/Threat)</li>
     <li>endSection->[helpersParagraph][animalKindLabelCorrect] پس از پذیرش به [map_definite] [manhuntersDelayTicks_duration] می‌رسد.</li>
-    <li>questDescription(askerIsNull==true,animalCount==1)->یک معامله گر در حال تماس است. (*Threat)A وحشی [animalKind_label](/تهدید) او را شکار می‌کند! او از شما کمک می‌خواهد تا جانور را از خود دور کند. [endSection]</li>
+    <li>questDescription(askerIsNull==true,animalCount==1)->یک معامله گر در حال تماس است. (*Threat)یک [animalKind_label] وحشی(/Threat) او را شکار می‌کند! او از شما کمک می‌خواهد تا جانور را از خود دور کند. [endSection]</li>
     <li>manhunterArrivalLetterEnd(askerIsNull==true,animalCount==1)->[animalKind_label] در حال شکار یک تاجر نزدیک بود.</li>
-    <li>questDescription(askerIsNull==true,animalCount>=2)->یک معامله گر در حال تماس است. یک بسته (*Threat)[animalCount] وحشی [animalKind_labelPlural](/تهدید) او را شکار می‌کنند! او از شما کمک می‌خواهد تا حیوانات را از خود دور کند. [endSection]</li>
+    <li>questDescription(askerIsNull==true,animalCount>=2)->یک معامله گر در حال تماس است. یک بسته (*Threat)[animalCount] [animalKind_labelPlural] وحشی(/Threat) او را شکار می‌کنند! او از شما کمک می‌خواهد تا حیوانات را از خود دور کند. [endSection]</li>
     <li>manhunterArrivalLetterEnd(askerIsNull==true,animalCount>=2)->[animalKind_labelPlural] در حال شکار یک تاجر نزدیک بود.</li>
     <li>questDescription(asker_factionLeader==True)->کاروان های [asker_faction_name] توسط [manhuntingBeastIndef] مورد آزار و اذیت قرار می‌گیرند. [asker_faction_leaderTitle] [asker_nameFull] از شما کمک می‌خواهد تا جانوران را از کاروان‌ها دور کند. [endSection]</li>
     <li>manhunterArrivalLetterEnd(asker_factionLeader==True,animalCount==1)->[animalKind_label] کاروان‌های [asker_faction_name] را آزار می‌داد.</li>
     <li>manhunterArrivalLetterEnd(asker_factionLeader==True,animalCount>=2)->[animalKind_labelPlural] کاروان‌های [asker_faction_name] را آزار می‌داد.</li>
     <li>questDescription(asker_royalInCurrentFaction==True,animalCount==1)->[asker_nameFull]، یک [asker_royalTitleInCurrentFaction] از [asker_faction_name]، اخیراً یک پیشاهنگ را به خاطر (*Threat)a در حال شکار [animalKind_label](/Threat) از دست داده است. [asker_pronoun] می‌خواهد آن را به سمت شما بکشد تا کشته شوید، تا افتخار [asker_possessive] را حفظ کنید. [endSection]</li>
     <li>manhunterArrivalLetterEnd(asker_royalInCurrentFaction==True,animalCount==1)->این [animalKind_label] است که پیشاهنگ [asker_royalTitleInCurrentFaction] [asker_nameFull] [asker_faction_name] را کشت.</li>
-    <li>questDescription(asker_royalInCurrentFaction==True,animalCount>=2)->[asker_nameFull]، یک [asker_royalTitleInCurrentFaction] از [asker_faction_name]، اخیراً یک مهمانی جاسوسی را به گروهی از (*Threat)[animalCount] در حال شکار [animalKind_labelPlural](/Th) از دست داده است. [asker_pronoun] می‌خواهد جانوران را به سمت شما بکشاند تا کشته شوند، تا افتخار [asker_possessive] را حفظ کنند. [endSection]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True,animalCount>=2)->[asker_nameFull]، یک [asker_royalTitleInCurrentFaction] از [asker_faction_name]، اخیراً یک گروه پیشاهنگی را در حمله (*Threat)[animalCount] [animalKind_labelPlural] مهاجم(/Threat) از دست داده است. [asker_pronoun] می‌خواهد جانوران را به سمت شما بکشد تا کشته شوند، تا افتخار [asker_possessive] حفظ شود. [endSection]</li>
     <li>manhunterArrivalLetterEnd(asker_royalInCurrentFaction==True,animalCount>=2)->اینها [animalKind_labelPlural] هستند که گروه جاسوسی [asker_royalTitleInCurrentFaction] [asker_nameFull] [asker_faction_name] را کشتند.</li>
   </ThreatReward_Manhunters_ItemPod.questDescriptionRules.rulesStrings>
   <!-- EN:

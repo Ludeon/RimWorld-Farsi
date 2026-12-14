@@ -1,9 +1,12 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
 using HarmonyLib;
+using RimWorld;
 using RTL_Persian.Patches;
+using RTL_Persian.TextRendering;
 using RTL_Persian.Waylith;
 using UnityEngine;
 using UnityStubs.Gui;
@@ -45,7 +48,7 @@ namespace RTL_Persian
                 LogLoadedMods();
             }
 
-            if (!FontManager.Initialize(_contentPack.RootDir))
+            if (!FontManager.Initialize(_contentPack.RootDir, initSettings?.selectedFont))
             {
                 Log.Warning("[RTL Support] Could not load Vazirmatn.ttf from mod root.");
             }
@@ -125,6 +128,9 @@ namespace RTL_Persian
             ModSettings_RTL_Persian_Support settings = GetModSettings();
             bool enableFont = settings == null || settings.enablePersianFont;
             float fontScale = settings?.fontScale ?? 1.0f;
+            string requestedFont = settings?.selectedFont ?? WaylithFontManager.DefaultFontId;
+
+            FontManager.SelectFont(requestedFont);
 
             IGuiBackend innerOrCurrent = ActiveGuiBackend?.Inner ?? GuiBackend.Current;
             if (innerOrCurrent != null)
@@ -135,12 +141,19 @@ namespace RTL_Persian
             if (ActiveGuiBackend != null)
             {
                 ActiveGuiBackend.UserFontScale = fontScale;
-                ActiveGuiBackend.ClearLayoutCache();
             }
 
             // Do not destroy active FreeType Texture2D atlas pages mid-session: Vulkan may still
             // reference them in in-flight command buffers, and glyphs are keyed cleanly by pixel size.
+            ClearAllCaches();
+        }
+
+        public static void ClearAllCaches()
+        {
+            ActiveGuiBackend?.ClearLayoutCache();
             PersianFixer.ClearCache();
+            PersianSearchMatcher.ClearCache();
+            Widgets.ClearLabelCache();
         }
 
         private static void InitDebugLog()
@@ -238,6 +251,7 @@ namespace RTL_Persian
         public bool enablePersianFixer = true;
         public bool enableDebugLogging = false;
         public float fontScale = 1.0f;
+        public string selectedFont = WaylithFontManager.DefaultFontId;
 
         public override void ExposeData()
         {
@@ -246,6 +260,17 @@ namespace RTL_Persian
             Scribe_Values.Look(ref enablePersianFixer, "enablePersianFixer", true);
             Scribe_Values.Look(ref enableDebugLogging, "enableDebugLogging", false);
             Scribe_Values.Look(ref fontScale, "fontScale", 1.0f);
+            Scribe_Values.Look(ref selectedFont, "selectedFont", WaylithFontManager.DefaultFontId);
+        }
+
+        public void ResetDefaults()
+        {
+            enablePersianFont = true;
+            enableRTLAlignment = true;
+            enablePersianFixer = true;
+            enableDebugLogging = false;
+            fontScale = 1.0f;
+            selectedFont = WaylithFontManager.DefaultFontId;
         }
     }
 
@@ -258,23 +283,63 @@ namespace RTL_Persian
             settings = GetSettings<ModSettings_RTL_Persian_Support>();
         }
 
+        private static string T(string key, string fallback)
+        {
+            return Translator.TryTranslate(key, out TaggedString translated) ? translated.ToString() : fallback;
+        }
+
         public override void DoSettingsWindowContents(Rect inRect)
         {
             var listing = new Listing_Standard();
             listing.Begin(inRect);
 
             bool prevFont = settings.enablePersianFont;
-            listing.CheckboxLabeled("Enable Persian font - Vazirmatn (default: Enabled)", ref settings.enablePersianFont);
-            listing.CheckboxLabeled("Enable RTL text alignments (default: Enabled)", ref settings.enableRTLAlignment);
-            listing.CheckboxLabeled("Enable Persian text fixing - world labels (default: Enabled)", ref settings.enablePersianFixer);
-            listing.CheckboxLabeled("Enable debug logging to error.log (default: Off, requires restart)", ref settings.enableDebugLogging);
+            bool prevAlign = settings.enableRTLAlignment;
+            bool prevFixer = settings.enablePersianFixer;
 
-            if (prevFont != settings.enablePersianFont)
+            listing.CheckboxLabeled(T("RTLSupport.EnableFont", "Enable Persian font (default: Enabled)"), ref settings.enablePersianFont);
+            listing.CheckboxLabeled(T("RTLSupport.EnableRTLAlignment", "Enable RTL text alignment (default: Enabled)"), ref settings.enableRTLAlignment);
+            listing.CheckboxLabeled(T("RTLSupport.EnablePersianFixer", "Enable Persian text fixing - world labels (default: Enabled)"), ref settings.enablePersianFixer);
+            listing.CheckboxLabeled(T("RTLSupport.EnableDebugLogging", "Enable debug logging to error.log (default: Off, requires restart)"), ref settings.enableDebugLogging);
+
+            if (prevFont != settings.enablePersianFont || prevAlign != settings.enableRTLAlignment || prevFixer != settings.enablePersianFixer)
                 RTL_Support.dirty = true;
 
-            listing.Gap(12f);
+            listing.Gap(10f);
+
+            IReadOnlyList<string> fonts = RTL_Support.FontManager.AvailableFontIds;
+            string currentFont = RTL_Support.FontManager.ActiveFontId;
+            if (fonts.Count > 1)
+            {
+                string fontBtnLabel = string.Format(T("RTLSupport.SelectFontButton", "Active Font: {0} (Click to switch)"), currentFont);
+                if (listing.ButtonText(fontBtnLabel))
+                {
+                    int idx = 0;
+                    for (int i = 0; i < fonts.Count; i++)
+                    {
+                        if (string.Equals(fonts[i], currentFont, StringComparison.OrdinalIgnoreCase))
+                        {
+                            idx = (i + 1) % fonts.Count;
+                            break;
+                        }
+                    }
+
+                    settings.selectedFont = fonts[idx];
+                    RTL_Support.FontManager.SelectFont(settings.selectedFont);
+                    RTL_Support.dirty = true;
+                }
+            }
+            else
+            {
+                string singleFontNote = string.Format(
+                    T("RTLSupport.SingleFontInfo", "Active Font: {0} (Drop extra .ttf/.otf files into the mod's Fonts/ folder to add more)"),
+                    currentFont);
+                listing.Label(singleFontNote);
+            }
+
+            listing.Gap(8f);
             int scalePct = Mathf.RoundToInt(settings.fontScale * 100);
-            string scaleLabel = $"Font Scale: {scalePct}% (Handheld / 4K: 110%-125%)";
+            string scaleLabel = string.Format(T("RTLSupport.FontScale", "Font Scale: {0}% (Handheld / 4K: 110%-125%)"), scalePct);
             float newScale = listing.SliderLabeled(scaleLabel, settings.fontScale, 0.8f, 1.4f, 0.5f);
             if (Mathf.Abs(newScale - settings.fontScale) > 0.01f)
             {
@@ -282,9 +347,42 @@ namespace RTL_Persian
                 RTL_Support.dirty = true;
             }
 
+            listing.Gap(10f);
+            Rect btnRow = listing.GetRect(30f);
+            float halfW = Math.Max(40f, (btnRow.width - 12f) * 0.5f);
+            Rect leftBtn = new Rect(btnRow.x, btnRow.y, halfW, btnRow.height);
+            Rect rightBtn = new Rect(btnRow.x + halfW + 12f, btnRow.y, halfW, btnRow.height);
+
+            if (Widgets.ButtonText(leftBtn, T("RTLSupport.ClearCaches", "Clear Caches")))
+            {
+                RTL_Support.ClearAllCaches();
+                Messages.Message(T("RTLSupport.CachesCleared", "RTL text and search caches cleared."), MessageTypeDefOf.TaskCompletion, false);
+            }
+
+            if (Widgets.ButtonText(rightBtn, T("RTLSupport.ResetDefaults", "Reset Defaults")))
+            {
+                settings.ResetDefaults();
+                RTL_Support.dirty = true;
+            }
+
+            listing.Gap(14f);
+            listing.Label(T("RTLSupport.PreviewHeader", "Live Preview:"));
+            Rect previewBox = listing.GetRect(78f);
+            Widgets.DrawBoxSolidWithOutline(
+                previewBox,
+                new Color(0.11f, 0.12f, 0.14f, 0.85f),
+                new Color(0.35f, 0.37f, 0.42f, 0.9f),
+                1);
+
+            Rect previewInner = new Rect(previewBox.x + 10f, previewBox.y + 8f, Math.Max(10f, previewBox.width - 20f), Math.Max(10f, previewBox.height - 16f));
+            string previewText = T(
+                "RTLSupport.PreviewSample",
+                "پیش‌نمایش زنده: استعمارگر <color=#87F6F6>Randall</color> در حال حمل ۱۲۳ واحد فولاد است (۹۱٪).");
+            Widgets.Label(previewInner, previewText);
+
             listing.End();
         }
 
-        public override string SettingsCategory() => "RTL Persian Support";
+        public override string SettingsCategory() => T("RTLSupport.SettingsCategory", "RTL Persian Support");
     }
 }

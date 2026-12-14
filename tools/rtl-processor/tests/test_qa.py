@@ -64,6 +64,24 @@ def test_placeholder_validation_defects(tmp_path: Path) -> None:
     assert "Persian text found in token identifier" in msgs
 
 
+def test_inverted_and_unclosed_richtext_tags(tmp_path: Path) -> None:
+    test_file = tmp_path / "richtext_defect.xml"
+    content = """<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ValidRich>&lt;color=#FF0000&gt;متن&lt;/color&gt; و (*Threat)تهدید(/Threat)</ValidRich>
+  <InvertedColor>&lt;/color&gt;متن&lt;color=#FF0000&gt;</InvertedColor>
+  <TranslatedCloseTag>(*Threat)حمله(/تهدید)</TranslatedCloseTag>
+</LanguageData>
+"""
+    test_file.write_text(content, encoding="utf-8")
+    errors = check_file_placeholders(test_file)
+    msgs = " | ".join(e.message for e in errors)
+    assert "Inverted or unmatched closing rich-text tag '</color>'" in msgs
+    assert "Inverted or unmatched closing rich-text tag '(/تهدید)'" in msgs
+    assert "Unclosed rich-text tag(s): (*Threat)" in msgs
+    assert all(e.tag != "ValidRich" for e in errors)
+
+
 def test_fix_typography_in_text() -> None:
     # Arabic letters
     raw = "كتاب عربي و موسيقى"

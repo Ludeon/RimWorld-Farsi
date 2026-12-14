@@ -253,14 +253,35 @@ namespace Verse
         public static void Look<T>(ref T value, string label, T defaultValue = default, bool forceSave = false) { }
     }
 
+    public struct TaggedString
+    {
+        public string RawText;
+        public TaggedString(string raw) { RawText = raw; }
+        public override string ToString() => RawText ?? string.Empty;
+        public static implicit operator string(TaggedString ts) => ts.RawText ?? string.Empty;
+        public static implicit operator TaggedString(string s) => new TaggedString(s);
+    }
+
+    public static class Translator
+    {
+        public static bool CanTranslate(string key) => false;
+        public static bool TryTranslate(string key, out TaggedString result)
+        {
+            result = default;
+            return false;
+        }
+    }
+
     public class Listing_Standard
     {
         public void Begin(UnityEngine.Rect rect) { }
         public void End() { }
         public void Gap(float gapHeight = 12f) { }
-        public void Label(string label) { }
-        public void CheckboxLabeled(string label, ref bool checkOn) { }
-        public float SliderLabeled(string label, float val, float min, float max, float labelPct = 0.5f) => val;
+        public void Label(string label, float maxHeight = -1f, string tooltip = null) { }
+        public void CheckboxLabeled(string label, ref bool checkOn, string tooltip = null, float height = 0f, float labelPct = 1f) { }
+        public float SliderLabeled(string label, float val, float min, float max, float labelPct = 0.5f, string tooltip = null) => val;
+        public bool ButtonText(string label, string highlightTag = null, float widthPct = 1f) => false;
+        public UnityEngine.Rect GetRect(float height, float widthPct = 1f) => new UnityEngine.Rect(0f, 0f, 300f, height);
     }
 
     public static class LoadedModManager
@@ -320,6 +341,9 @@ namespace Verse
     public static class Widgets
     {
         public static void ClearLabelCache() { }
+        public static void Label(UnityEngine.Rect rect, string label) { }
+        public static void DrawBoxSolidWithOutline(UnityEngine.Rect rect, UnityEngine.Color solidColor, UnityEngine.Color outlineColor, int outlineThickness = 1) { }
+        public static bool ButtonText(UnityEngine.Rect rect, string label, bool drawBackground = true, bool doMouseoverSound = true, bool active = true, UnityEngine.TextAnchor? overrideTextAnchor = null) => false;
         public static bool ButtonTextSubtle(UnityEngine.Rect rect, string label, float barPercent = 0f, float textLeftMargin = -1f) => false;
     }
 
@@ -351,10 +375,6 @@ namespace Verse
     }
 
     public class MessageTypeDef { }
-    public static class MessageTypeDefOf
-    {
-        public static MessageTypeDef TaskCompletion = new MessageTypeDef();
-    }
 
     public static class Messages
     {
@@ -372,6 +392,11 @@ namespace Verse
 
 namespace RimWorld
 {
+    public static class MessageTypeDefOf
+    {
+        public static Verse.MessageTypeDef TaskCompletion = new Verse.MessageTypeDef();
+    }
+
     public class Bill
     {
         public virtual void DoInterface(float x, float y, float width, int index) { }

@@ -22,6 +22,7 @@ namespace RTL_Persian.Patches
             RTL_Support.dirty = true;
             RTL_Support.ActiveGuiBackend?.ClearLayoutCache();
             PersianFixer.ClearCache();
+            PersianSearchMatcher.ClearCache();
             Widgets.ClearLabelCache();
         }
     }
@@ -517,6 +518,236 @@ namespace RTL_Persian.Patches
             {
                 RtlGuiBackend.OneShotWidthTrim = 300f;
             }
+        }
+    }
+
+    /// <summary>
+    /// Swaps Left and Right horizontal anchors for UI rows that draw a label (MiddleLeft) and a
+    /// colored value/percentage (MiddleRight) into the same Rect (e.g. HealthCardUtility.DrawLeftRow),
+    /// preventing RTL mirroring from stacking both strings on top of each other on the right edge.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_InvertSameRectPairAnchors
+    {
+        private static readonly List<MethodBase> Targets = CollectTargets();
+
+        private static List<MethodBase> CollectTargets()
+        {
+            var list = new List<MethodBase>(1);
+            Type healthCard = AccessTools.TypeByName("RimWorld.HealthCardUtility");
+            MethodInfo drawLeftRow = healthCard == null ? null : AccessTools.DeclaredMethod(healthCard, "DrawLeftRow");
+            if (drawLeftRow != null)
+                list.Add(drawLeftRow);
+            return list;
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Targets.Count > 0;
+
+        [HarmonyTargetMethods]
+        public static IEnumerable<MethodBase> TargetMethods() => Targets;
+
+        [HarmonyPrefix]
+        public static void Prefix(out bool __state)
+        {
+            if (RTL_Support.IsPersianActive()
+                && (RTL_Support.GetModSettings()?.enableRTLAlignment ?? true))
+            {
+                __state = true;
+                RtlGuiBackend.InvertHorizontalAnchorDepth++;
+            }
+            else
+            {
+                __state = false;
+            }
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, bool __state)
+        {
+            if (__state)
+                RtlGuiBackend.InvertHorizontalAnchorDepth = Math.Max(0, RtlGuiBackend.InvertHorizontalAnchorDepth - 1);
+            return __exception;
+        }
+    }
+
+    /// <summary>
+    /// Normalizes Persian/Arabic queries and labels in QuickSearchFilter so searches match across
+    /// ZWNJ (نیم‌فاصله) differences, Arabic/Persian keyboard variants (ك/ي/ى/ة/آ/أ/إ), diacritics,
+    /// and Persian/Arabic digits (۰-۹ / ٠-٩). Targets MatchImpl(string) behind RimWorld's cachedMatches LRU.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_QuickSearchFilter_MatchImpl
+    {
+        private const int MaxFailures = 3;
+
+        private static readonly Type QuickSearchType = AccessTools.TypeByName("RimWorld.QuickSearchFilter");
+        private static readonly MethodBase Target = ResolveTarget();
+        private static readonly MethodInfo TextGetter = QuickSearchType == null ? null : AccessTools.PropertyGetter(QuickSearchType, "Text");
+        private static readonly FieldInfo InputTextField = QuickSearchType == null ? null : AccessTools.Field(QuickSearchType, "inputText");
+
+        private static int _failures;
+        private static bool _disabled;
+
+        private static MethodBase ResolveTarget()
+        {
+            if (QuickSearchType == null)
+                return null;
+
+            return AccessTools.Method(QuickSearchType, "MatchImpl", new[] { typeof(string) })
+                ?? AccessTools.Method(QuickSearchType, "Matches", new[] { typeof(string) });
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Target != null && (TextGetter != null || InputTextField != null);
+
+        [HarmonyTargetMethod]
+        public static MethodBase TargetMethod() => Target;
+
+        [HarmonyPrefix]
+        public static bool Prefix(object __instance, string __0, ref bool __result)
+        {
+            if (_disabled || __instance == null || string.IsNullOrEmpty(__0) || !RTL_Support.IsPersianActive())
+                return true;
+
+            try
+            {
+                string query = TextGetter != null
+                    ? TextGetter.Invoke(__instance, null) as string
+                    : InputTextField.GetValue(__instance) as string;
+
+                if (string.IsNullOrEmpty(query))
+                    return true;
+
+                if (!PersianSearchMatcher.ContainsSearchableScript(query)
+                    && !PersianSearchMatcher.ContainsSearchableScript(__0))
+                {
+                    return true;
+                }
+
+                __result = PersianSearchMatcher.Matches(query, __0);
+                return false;
+            }
+            catch (Exception ex)
+            {
+                _failures++;
+                if (_failures >= MaxFailures)
+                    _disabled = true;
+                Log.WarningOnce($"[RTL Support] QuickSearch normalization disabled after error: {ex.Message}", 0x52544C10);
+                return true;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Reserves 28px on the right edge for Widgets that draw their 24px control icon on top of
+    /// the right end of an unshrunk label Rect (RadioButtonLabeled, CheckboxLabeledSelectable).
+    /// Note: Widgets.CheckboxLabeled in RimWorld 1.7 already shrinks rect.xMax by 24f itself.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_ReserveRightIconRoom
+    {
+        private const float IconReservePx = 28f;
+        private static readonly List<MethodBase> Targets = CollectTargets();
+
+        private static List<MethodBase> CollectTargets()
+        {
+            var list = new List<MethodBase>(4);
+            foreach (MethodInfo m in AccessTools.GetDeclaredMethods(typeof(Widgets)))
+            {
+                if (!m.IsStatic || m.IsGenericMethodDefinition)
+                    continue;
+
+                if (!string.Equals(m.Name, "RadioButtonLabeled", StringComparison.Ordinal)
+                    && !string.Equals(m.Name, "CheckboxLabeledSelectable", StringComparison.Ordinal))
+                {
+                    continue;
+                }
+
+                ParameterInfo[] p = m.GetParameters();
+                if (p.Length >= 1 && p[0].ParameterType == typeof(Rect))
+                    list.Add(m);
+            }
+            return list;
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Targets.Count > 0;
+
+        [HarmonyTargetMethods]
+        public static IEnumerable<MethodBase> TargetMethods() => Targets;
+
+        [HarmonyPrefix]
+        public static void Prefix(out float __state)
+        {
+            __state = RtlGuiBackend.RightReserveTrim;
+            if (RTL_Support.IsPersianActive()
+                && (RTL_Support.GetModSettings()?.enableRTLAlignment ?? true))
+            {
+                RtlGuiBackend.RightReserveTrim = IconReservePx;
+            }
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, float __state)
+        {
+            RtlGuiBackend.RightReserveTrim = __state;
+            return __exception;
+        }
+    }
+
+    /// <summary>
+    /// Keeps left and right endpoint labels of HorizontalSlider / FloatRange / IntRange / QualityRange
+    /// pinned to their slider ends instead of right-aligning both onto the same edge.
+    /// </summary>
+    [HarmonyPatch]
+    public static class Patch_SuppressRangeEndLabelMirror
+    {
+        private static readonly List<MethodBase> Targets = CollectTargets();
+
+        private static List<MethodBase> CollectTargets()
+        {
+            var list = new List<MethodBase>(8);
+            foreach (MethodInfo m in AccessTools.GetDeclaredMethods(typeof(Widgets)))
+            {
+                if (!m.IsStatic || m.IsGenericMethodDefinition)
+                    continue;
+
+                bool isRangeWidget = m.Name.StartsWith("HorizontalSlider", StringComparison.Ordinal)
+                    || string.Equals(m.Name, "FloatRange", StringComparison.Ordinal)
+                    || string.Equals(m.Name, "FloatRangeWithTypeIn", StringComparison.Ordinal)
+                    || string.Equals(m.Name, "IntRange", StringComparison.Ordinal)
+                    || string.Equals(m.Name, "QualityRange", StringComparison.Ordinal);
+
+                if (!isRangeWidget)
+                    continue;
+
+                ParameterInfo[] p = m.GetParameters();
+                if (p.Length >= 1 && p[0].ParameterType == typeof(Rect))
+                    list.Add(m);
+            }
+            return list;
+        }
+
+        [HarmonyPrepare]
+        public static bool Prepare() => Targets.Count > 0;
+
+        [HarmonyTargetMethods]
+        public static IEnumerable<MethodBase> TargetMethods() => Targets;
+
+        [HarmonyPrefix]
+        public static void Prefix(out bool __state)
+        {
+            __state = RTL_Support.suppressAnchorPatch;
+            if (RTL_Support.IsPersianActive())
+                RTL_Support.suppressAnchorPatch = true;
+        }
+
+        [HarmonyFinalizer]
+        public static Exception Finalizer(Exception __exception, bool __state)
+        {
+            RTL_Support.suppressAnchorPatch = __state;
+            return __exception;
         }
     }
 }

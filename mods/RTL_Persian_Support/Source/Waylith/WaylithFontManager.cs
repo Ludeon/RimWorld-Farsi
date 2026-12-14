@@ -217,18 +217,54 @@ namespace RTL_Persian.Waylith
 
     internal sealed class WaylithFontManager : IDisposable
     {
+        public const string DefaultFontId = "Vazirmatn";
+
         private static readonly float[] CanonicalImportSizes = { 12f, 14f, 21f };
 
         private static readonly FieldInfo FontsField = AccessTools.Field(typeof(Text), "fonts");
         private static readonly FieldInfo LineHeightsField = AccessTools.Field(typeof(Text), "lineHeights");
         private static readonly FieldInfo SpaceBetweenLinesField = AccessTools.Field(typeof(Text), "spaceBetweenLines");
 
+        private sealed class FontProfile : IDisposable
+        {
+            public readonly string Id;
+            public readonly byte[] Bytes;
+            public readonly NativeFreeTypeAtlas Atlas = new NativeFreeTypeAtlas();
+            public IntPtr NativeShaperFont;
+            public readonly Dictionary<IGuiBackend, int[]> RegisteredIndicesByBackend = new Dictionary<IGuiBackend, int[]>();
+            public readonly Font[] GameFonts = new Font[3];
+            public TMP_FontAsset TmpFontAsset;
+
+            public FontProfile(string id, byte[] bytes)
+            {
+                Id = id;
+                Bytes = bytes;
+            }
+
+            public bool HasData => Bytes != null && Bytes.Length > 0;
+
+            public void Dispose()
+            {
+                Atlas.Dispose();
+                if (NativeShaperFont != IntPtr.Zero)
+                {
+                    NativeShaperInterop.DestroyFont(NativeShaperFont);
+                    NativeShaperFont = IntPtr.Zero;
+                }
+            }
+        }
+
         private readonly object _sync = new object();
-        private byte[] _vazirmatnBytes;
-        private readonly Dictionary<IGuiBackend, int[]> _registeredIndicesByBackend = new Dictionary<IGuiBackend, int[]>();
-        private readonly HashSet<int> _allVazirmatnFontIndices = new HashSet<int>();
+        private readonly NativeFreeTypeAtlas _emptyAtlas = new NativeFreeTypeAtlas();
+        private readonly Dictionary<string, string> _fontPathsById = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        private readonly List<string> _availableFontIds = new List<string>();
+        private readonly Dictionary<string, FontProfile> _profilesById = new Dictionary<string, FontProfile>(StringComparer.OrdinalIgnoreCase);
+        private readonly HashSet<int> _allCustomFontIndices = new HashSet<int>();
         private readonly Dictionary<int, float> _importSizeByFontIndex = new Dictionary<int, float>();
-        private readonly Font[] _vazirmatnFonts = new Font[3];
+
+        private string _modRootDir;
+        private bool _nativeShaperLoaded;
+        private FontProfile _activeProfile;
 
         private Font[] _originalFonts;
         private Font[] _originalStyleFonts;
@@ -239,80 +275,178 @@ namespace RTL_Persian.Waylith
         private float[] _baseLineHeights;
         private float[] _baseSpaceBetweenLines;
 
-        public NativeFreeTypeAtlas Atlas { get; } = new NativeFreeTypeAtlas();
+        public NativeFreeTypeAtlas Atlas => _activeProfile?.Atlas ?? _emptyAtlas;
         public VazirmatnShaper Shaper { get; }
-        public IntPtr NativeShaperFont { get; private set; }
+        public IntPtr NativeShaperFont => _activeProfile?.NativeShaperFont ?? IntPtr.Zero;
         public object NativeShapeLock { get; } = new object();
-        public TMP_FontAsset VazirmatnTmpFontAsset { get; private set; }
-        public bool HasVazirmatnData => _vazirmatnBytes != null && _vazirmatnBytes.Length > 0;
+        public TMP_FontAsset VazirmatnTmpFontAsset => _activeProfile?.TmpFontAsset;
+        public bool HasVazirmatnData => _activeProfile != null && _activeProfile.HasData;
+        public string ActiveFontId => _activeProfile?.Id ?? DefaultFontId;
+        public IReadOnlyList<string> AvailableFontIds
+        {
+            get
+            {
+                lock (_sync)
+                {
+                    return _availableFontIds.ToArray();
+                }
+            }
+        }
 
         public WaylithFontManager()
         {
             Shaper = new VazirmatnShaper(this);
         }
 
-        public bool Initialize(string modRootDir)
+        public bool Initialize(string modRootDir, string preferredFontId = null)
         {
             lock (_sync)
             {
-                if (HasVazirmatnData)
+                _modRootDir = modRootDir;
+                DiscoverFontsLocked(modRootDir);
+
+                if (!_nativeShaperLoaded && !string.IsNullOrEmpty(modRootDir))
+                {
+                    _nativeShaperLoaded = NativeShaperInterop.TryLoad(modRootDir);
+                    if (_nativeShaperLoaded)
+                        RTL_Support.LogFile($"Native HarfBuzz/SheenBidi shaper active ({NativeShaperInterop.LoadedLibraryPath}).");
+                    else
+                        RTL_Support.LogFile($"Native shaper unavailable ({NativeShaperInterop.LastLoadError}); using Managed+FreeType fallback.");
+                }
+
+                if (_activeProfile != null && string.Equals(_activeProfile.Id, preferredFontId, StringComparison.OrdinalIgnoreCase))
                     return true;
 
-                string ttfPath = !string.IsNullOrEmpty(modRootDir)
-                    ? Path.Combine(modRootDir, "Vazirmatn.ttf")
-                    : null;
+                string targetId = !string.IsNullOrEmpty(preferredFontId) ? preferredFontId : DefaultFontId;
+                return SelectFontLocked(targetId);
+            }
+        }
 
-                if (string.IsNullOrEmpty(ttfPath) || !File.Exists(ttfPath))
+        public bool SelectFont(string fontId)
+        {
+            lock (_sync)
+            {
+                if (!string.IsNullOrEmpty(_modRootDir) && _fontPathsById.Count == 0)
+                    DiscoverFontsLocked(_modRootDir);
+
+                return SelectFontLocked(fontId);
+            }
+        }
+
+        private void DiscoverFontsLocked(string modRootDir)
+        {
+            _fontPathsById.Clear();
+            _availableFontIds.Clear();
+
+            if (string.IsNullOrEmpty(modRootDir))
+                return;
+
+            string defaultPath = Path.Combine(modRootDir, "Vazirmatn.ttf");
+            if (File.Exists(defaultPath))
+            {
+                _fontPathsById[DefaultFontId] = defaultPath;
+                _availableFontIds.Add(DefaultFontId);
+            }
+
+            string fontsDir = Path.Combine(modRootDir, "Fonts");
+            if (!Directory.Exists(fontsDir))
+                return;
+
+            var discovered = new List<(string Id, string Path)>();
+            foreach (string file in Directory.EnumerateFiles(fontsDir))
+            {
+                string ext = Path.GetExtension(file);
+                if (!string.Equals(ext, ".ttf", StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(ext, ".otf", StringComparison.OrdinalIgnoreCase))
                 {
-                    RTL_Support.LogFile($"Vazirmatn.ttf not found at '{ttfPath}'.");
-                    return false;
+                    continue;
                 }
 
-                _vazirmatnBytes = File.ReadAllBytes(ttfPath);
-                if (_vazirmatnBytes.Length == 0)
-                    return false;
+                string id = Path.GetFileNameWithoutExtension(file);
+                if (string.IsNullOrEmpty(id) || _fontPathsById.ContainsKey(id))
+                    continue;
 
-                if (!Atlas.Initialize(_vazirmatnBytes))
-                {
-                    RTL_Support.LogFile($"NativeFreeTypeAtlas init failed: {Atlas.LastError}");
-                }
+                discovered.Add((id, file));
+            }
 
-                if (NativeShaperInterop.TryLoad(modRootDir))
-                {
-                    NativeShaperFont = NativeShaperInterop.CreateFont(_vazirmatnBytes);
-                    RTL_Support.LogFile($"Native HarfBuzz/SheenBidi shaper active ({NativeShaperInterop.LoadedLibraryPath}).");
-                }
-                else
-                {
-                    RTL_Support.LogFile($"Native shaper unavailable ({NativeShaperInterop.LastLoadError}); using Managed+FreeType fallback.");
-                }
+            discovered.Sort((a, b) => string.Compare(a.Id, b.Id, StringComparison.OrdinalIgnoreCase));
+            for (int i = 0; i < discovered.Count; i++)
+            {
+                _fontPathsById[discovered[i].Id] = discovered[i].Path;
+                _availableFontIds.Add(discovered[i].Id);
+            }
+        }
 
+        private bool SelectFontLocked(string requestedId)
+        {
+            string targetId = !string.IsNullOrEmpty(requestedId) && _fontPathsById.ContainsKey(requestedId)
+                ? requestedId
+                : DefaultFontId;
+
+            if (!_fontPathsById.TryGetValue(targetId, out string fontPath) || !File.Exists(fontPath))
+            {
+                RTL_Support.LogFile($"Font '{targetId}' not found at '{fontPath}'.");
+                return false;
+            }
+
+            if (_activeProfile != null && string.Equals(_activeProfile.Id, targetId, StringComparison.OrdinalIgnoreCase))
+                return true;
+
+            if (_profilesById.TryGetValue(targetId, out FontProfile cachedProfile))
+            {
+                _activeProfile = cachedProfile;
                 return true;
             }
+
+            byte[] bytes = File.ReadAllBytes(fontPath);
+            if (bytes.Length == 0)
+                return false;
+
+            var profile = new FontProfile(targetId, bytes);
+            if (!profile.Atlas.Initialize(bytes))
+            {
+                RTL_Support.LogFile($"NativeFreeTypeAtlas init failed for '{targetId}': {profile.Atlas.LastError}");
+                profile.Dispose();
+                if (!string.Equals(targetId, DefaultFontId, StringComparison.OrdinalIgnoreCase))
+                    return SelectFontLocked(DefaultFontId);
+                return false;
+            }
+
+            if (_nativeShaperLoaded)
+                profile.NativeShaperFont = NativeShaperInterop.CreateFont(bytes);
+
+            _profilesById[targetId] = profile;
+            _activeProfile = profile;
+            RTL_Support.LogFile($"Activated Persian UI font '{targetId}' ({fontPath}).");
+            return true;
         }
 
         public void EnsureFontsRegistered(IGuiBackend rawBackend)
         {
-            if (rawBackend == null || !HasVazirmatnData)
+            if (rawBackend == null)
                 return;
 
             lock (_sync)
             {
-                if (!_registeredIndicesByBackend.TryGetValue(rawBackend, out int[] indices))
+                FontProfile profile = _activeProfile;
+                if (profile == null || !profile.HasData)
+                    return;
+
+                if (!profile.RegisteredIndicesByBackend.TryGetValue(rawBackend, out int[] indices))
                 {
                     indices = new int[3];
                     for (int i = 0; i < 3; i++)
                     {
                         float importSize = CanonicalImportSizes[i];
-                        int idx = rawBackend.RegisterFont("Vazirmatn", _vazirmatnBytes, importSize, 0);
+                        int idx = rawBackend.RegisterFont(profile.Id, profile.Bytes, importSize, 0);
                         indices[i] = idx;
                         if (idx >= 0)
                         {
-                            _allVazirmatnFontIndices.Add(idx);
+                            _allCustomFontIndices.Add(idx);
                             _importSizeByFontIndex[idx] = importSize;
                         }
                     }
-                    _registeredIndicesByBackend[rawBackend] = indices;
+                    profile.RegisteredIndicesByBackend[rawBackend] = indices;
                 }
 
                 for (int i = 0; i < 3; i++)
@@ -320,21 +454,21 @@ namespace RTL_Persian.Waylith
                     if (indices[i] < 0)
                         continue;
 
-                    if (_vazirmatnFonts[i] == null)
+                    if (profile.GameFonts[i] == null)
                     {
-                        _vazirmatnFonts[i] = new Font($"Vazirmatn_{i}") { GameFontIndex = indices[i] };
+                        profile.GameFonts[i] = new Font($"{profile.Id}_{i}") { GameFontIndex = indices[i] };
                     }
-                    else if (_vazirmatnFonts[i].GameFontIndex != indices[i])
+                    else if (profile.GameFonts[i].GameFontIndex != indices[i])
                     {
-                        _vazirmatnFonts[i].GameFontIndex = indices[i];
+                        profile.GameFonts[i].GameFontIndex = indices[i];
                     }
                 }
 
-                if (VazirmatnTmpFontAsset == null && _vazirmatnFonts[(int)GameFont.Medium] != null)
+                if (profile.TmpFontAsset == null && profile.GameFonts[(int)GameFont.Medium] != null)
                 {
                     try
                     {
-                        VazirmatnTmpFontAsset = TMP_FontAsset.CreateFontAsset(_vazirmatnFonts[(int)GameFont.Medium]);
+                        profile.TmpFontAsset = TMP_FontAsset.CreateFontAsset(profile.GameFonts[(int)GameFont.Medium]);
                     }
                     catch (Exception ex)
                     {
@@ -348,7 +482,7 @@ namespace RTL_Persian.Waylith
         {
             lock (_sync)
             {
-                return _allVazirmatnFontIndices.Contains(fontIndex);
+                return _allCustomFontIndices.Contains(fontIndex);
             }
         }
 
@@ -370,8 +504,15 @@ namespace RTL_Persian.Waylith
 
         public Font GetVazirmatnGameFont(GameFont gf)
         {
-            int idx = Math.Max(0, Math.Min((int)gf, _vazirmatnFonts.Length - 1));
-            return _vazirmatnFonts[idx];
+            lock (_sync)
+            {
+                FontProfile profile = _activeProfile;
+                if (profile == null)
+                    return null;
+
+                int idx = Math.Max(0, Math.Min((int)gf, profile.GameFonts.Length - 1));
+                return profile.GameFonts[idx];
+            }
         }
 
         public void ApplyFontsToRimWorld(IGuiBackend activeBackend, bool isPersianActive, bool enableFont, float userScale)
@@ -383,28 +524,29 @@ namespace RTL_Persian.Waylith
             EnsureFontsRegistered(activeBackend);
 
             float clampedScale = Math.Max(0.75f, Math.Min(userScale, 1.50f));
+            Font[] activeFonts = _activeProfile?.GameFonts;
 
-            if (isPersianActive && enableFont && _vazirmatnFonts[0] != null)
+            if (isPersianActive && enableFont && activeFonts != null && activeFonts[0] != null)
             {
                 if (FontsField?.GetValue(null) is Font[] fontsArr)
                 {
-                    for (int i = 0; i < Math.Min(fontsArr.Length, _vazirmatnFonts.Length); i++)
+                    for (int i = 0; i < Math.Min(fontsArr.Length, activeFonts.Length); i++)
                     {
-                        if (_vazirmatnFonts[i] != null)
-                            fontsArr[i] = _vazirmatnFonts[i];
+                        if (activeFonts[i] != null)
+                            fontsArr[i] = activeFonts[i];
                     }
                 }
 
-                ApplyStyleGroup(Text.fontStyles, _baseFontSizes, _vazirmatnFonts, clampedScale);
-                ApplyStyleGroup(Text.textFieldStyles, _baseTextFieldSizes, _vazirmatnFonts, clampedScale);
-                ApplyStyleGroup(Text.textAreaStyles, _baseTextAreaSizes, _vazirmatnFonts, clampedScale);
-                ApplyStyleGroup(Text.textAreaReadOnlyStyles, _baseTextAreaReadOnlySizes, _vazirmatnFonts, clampedScale);
+                ApplyStyleGroup(Text.fontStyles, _baseFontSizes, activeFonts, clampedScale);
+                ApplyStyleGroup(Text.textFieldStyles, _baseTextFieldSizes, activeFonts, clampedScale);
+                ApplyStyleGroup(Text.textAreaStyles, _baseTextAreaSizes, activeFonts, clampedScale);
+                ApplyStyleGroup(Text.textAreaReadOnlyStyles, _baseTextAreaReadOnlySizes, activeFonts, clampedScale);
 
-                GUI.skin.font = _vazirmatnFonts[(int)GameFont.Small];
-                GUI.skin.label.font = _vazirmatnFonts[(int)GameFont.Small];
-                GUI.skin.button.font = _vazirmatnFonts[(int)GameFont.Small];
-                GUI.skin.textField.font = _vazirmatnFonts[(int)GameFont.Small];
-                GUI.skin.textArea.font = _vazirmatnFonts[(int)GameFont.Small];
+                GUI.skin.font = activeFonts[(int)GameFont.Small];
+                GUI.skin.label.font = activeFonts[(int)GameFont.Small];
+                GUI.skin.button.font = activeFonts[(int)GameFont.Small];
+                GUI.skin.textField.font = activeFonts[(int)GameFont.Small];
+                GUI.skin.textArea.font = activeFonts[(int)GameFont.Small];
 
                 UpdateLineMetrics(clampedScale);
             }
@@ -420,12 +562,12 @@ namespace RTL_Persian.Waylith
         {
             lock (_sync)
             {
-                Atlas.Dispose();
-                if (NativeShaperFont != IntPtr.Zero)
-                {
-                    NativeShaperInterop.DestroyFont(NativeShaperFont);
-                    NativeShaperFont = IntPtr.Zero;
-                }
+                foreach (FontProfile profile in _profilesById.Values)
+                    profile.Dispose();
+
+                _profilesById.Clear();
+                _activeProfile = null;
+                _emptyAtlas.Dispose();
             }
         }
 
