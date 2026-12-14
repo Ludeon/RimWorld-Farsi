@@ -49,7 +49,8 @@ namespace RTL_Persian.Patches
                 ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
                 var wrapped = new RtlGuiBackend(raw, mgr)
                 {
-                    UserFontScale = settings?.fontScale ?? 1.0f
+                    UserFontScale = settings?.fontScale ?? 1.0f,
+                    WrapMarginPx = settings?.wrapMargin ?? 0
                 };
                 BackendsByInner[raw] = wrapped;
                 RTL_Support.ActiveGuiBackend = wrapped;

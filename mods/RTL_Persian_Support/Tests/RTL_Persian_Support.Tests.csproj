@@ -35,6 +35,7 @@
     <Compile Include="..\Source\Text\PersianTextNormalizer.cs" Link="Source\Text\PersianTextNormalizer.cs" />
     <Compile Include="..\Source\Text\RichTextTokenizer.cs" Link="Source\Text\RichTextTokenizer.cs" />
     <Compile Include="..\Source\Text\RtlClipGeometry.cs" Link="Source\Text\RtlClipGeometry.cs" />
+    <Compile Include="..\Source\Text\RtlDiagnostics.cs" Link="Source\Text\RtlDiagnostics.cs" />
     <Compile Include="..\Source\Text\RtlGenerationalCache.cs" Link="Source\Text\RtlGenerationalCache.cs" />
     <Compile Include="..\Source\Text\RtlTextLayout.cs" Link="Source\Text\RtlTextLayout.cs" />
     <Compile Include="..\Source\Text\Uax9Bidi.cs" Link="Source\Text\Uax9Bidi.cs" />

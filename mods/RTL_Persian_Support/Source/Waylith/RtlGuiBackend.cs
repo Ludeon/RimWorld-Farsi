@@ -14,15 +14,16 @@ namespace RTL_Persian.Waylith
             public readonly string Text;
             public readonly int SizeKey;
             public readonly int WrapWidthKey;
+            public readonly int WrapMarginKey;
             public readonly bool RichText;
 
-            public LayoutCacheKey(string text, float resolvedPx, float wrapWidth, bool richText)
+            public LayoutCacheKey(string text, float resolvedPx, float wrapWidth, int wrapMargin, bool richText)
             {
                 Text = text ?? string.Empty;
                 SizeKey = Mathf.RoundToInt(resolvedPx * 100f);
-                WrapWidthKey = wrapWidth > 0f && !float.IsPositiveInfinity(wrapWidth)
-                    ? Mathf.RoundToInt(wrapWidth * 100f)
-                    : -1;
+                bool hasWrap = wrapWidth > 0f && !float.IsPositiveInfinity(wrapWidth);
+                WrapWidthKey = hasWrap ? Mathf.RoundToInt(wrapWidth * 100f) : -1;
+                WrapMarginKey = hasWrap ? wrapMargin : 0;
                 RichText = richText;
             }
 
@@ -30,6 +31,7 @@ namespace RTL_Persian.Waylith
             {
                 return SizeKey == other.SizeKey
                     && WrapWidthKey == other.WrapWidthKey
+                    && WrapMarginKey == other.WrapMarginKey
                     && RichText == other.RichText
                     && string.Equals(Text, other.Text, StringComparison.Ordinal);
             }
@@ -43,6 +45,7 @@ namespace RTL_Persian.Waylith
                     int h = Text.GetHashCode();
                     h = (h * 397) ^ SizeKey;
                     h = (h * 397) ^ WrapWidthKey;
+                    h = (h * 397) ^ WrapMarginKey;
                     h = (h * 397) ^ (RichText ? 1 : 0);
                     return h;
                 }
@@ -59,6 +62,7 @@ namespace RTL_Persian.Waylith
         private readonly RtlGenerationalCache<LayoutCacheKey, RtlLayoutBlock> _layoutCache =
             new RtlGenerationalCache<LayoutCacheKey, RtlLayoutBlock>(MaxLayoutCacheSize);
         private readonly RtlClipGeometry _clipGeometry = new RtlClipGeometry();
+        private readonly RtlDiagnostics _diagnostics = new RtlDiagnostics();
 
         // Scratch per-page vertex lists reused across frames to minimize allocations inside DrawText.
         private readonly Dictionary<int, List<GuiVertex>> _pageVertexBuckets = new Dictionary<int, List<GuiVertex>>(2);
@@ -80,6 +84,7 @@ namespace RTL_Persian.Waylith
 
         public IGuiBackend Inner => _inner;
         public float UserFontScale { get; set; } = 1.0f;
+        public int WrapMarginPx { get; set; } = 0;
 
         public RtlGuiBackend(IGuiBackend inner, WaylithFontManager fontManager)
         {
@@ -97,6 +102,7 @@ namespace RTL_Persian.Waylith
             {
                 _layoutCache.Clear();
             }
+            _diagnostics.Clear();
         }
 
         private bool ShouldInterceptMetrics(int fontIndex)
@@ -312,6 +318,21 @@ namespace RTL_Persian.Waylith
             {
                 blockStartY = RtlClipGeometry.ClampVerticallyIntoView(blockStartY, block.Height, visibleTop, visibleBottom);
             }
+
+            if (wordWrap
+                && !isUnboundedDummyRect
+                && block.AnyRtlParagraph
+                && (Verse.Prefs.DevMode || settings?.enableDebugLogging == true))
+            {
+                _fontManager.Shaper.GetFontMetrics(px, out _, out _, out float singleLineH);
+                if (_diagnostics.TryClaimHiddenLineReport(text, fontIndex, layoutRect.width, layoutRect.height, singleLineH, block.Lines.Count))
+                {
+                    RtlLayoutBlock singleLine = GetOrBuildLayout(text, px, -1f, richText);
+                    string msg = $"[RTL Support] Wrapped label ({block.Lines.Count} lines, fullWidth={singleLine.Width:0.#}px) clipped inside 1-line box ({layoutRect.width:0.#}x{layoutRect.height:0.#}px, line={singleLineH:0.#}px): {text}";
+                    Verse.Log.Warning(msg);
+                    RTL_Support.LogFile(msg);
+                }
+            }
             Color32 baseColor = (Color32)color;
 
             if (baseColor.a == 0)
@@ -471,7 +492,8 @@ namespace RTL_Persian.Waylith
 
         private RtlLayoutBlock GetOrBuildLayout(string text, float effectivePx, float wrapWidth, bool richText)
         {
-            var key = new LayoutCacheKey(text, effectivePx, wrapWidth, richText);
+            int margin = Math.Max(0, Math.Min(WrapMarginPx, 12));
+            var key = new LayoutCacheKey(text, effectivePx, wrapWidth, margin, richText);
             lock (_cacheLock)
             {
                 if (_layoutCache.TryGetValue(key, out RtlLayoutBlock cached))
@@ -484,7 +506,8 @@ namespace RTL_Persian.Waylith
                 effectivePx,
                 255, 255, 255, 255,
                 wrapWidth,
-                richText);
+                richText,
+                wrapMargin: margin);
 
             lock (_cacheLock)
             {

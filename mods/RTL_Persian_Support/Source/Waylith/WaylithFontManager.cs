@@ -265,6 +265,12 @@ namespace RTL_Persian.Waylith
         private string _modRootDir;
         private bool _nativeShaperLoaded;
         private FontProfile _activeProfile;
+        private long _lastDriftCheckMs;
+        private int _driftReapplies;
+        private bool _fontReplaceDisabledForSession;
+
+        private const long DriftCheckIntervalMs = 500;
+        private const int MaxDriftReapplies = 3;
 
         private Font[] _originalFonts;
         private Font[] _originalStyleFonts;
@@ -326,10 +332,68 @@ namespace RTL_Persian.Waylith
         {
             lock (_sync)
             {
+                _driftReapplies = 0;
+                _fontReplaceDisabledForSession = false;
+
                 if (!string.IsNullOrEmpty(_modRootDir) && _fontPathsById.Count == 0)
                     DiscoverFontsLocked(_modRootDir);
 
                 return SelectFontLocked(fontId);
+            }
+        }
+
+        public void CheckForDrift(bool isPersianActive, bool enableFont)
+        {
+            if (!isPersianActive || !enableFont || _fontReplaceDisabledForSession)
+                return;
+
+            long now = Environment.TickCount64;
+            if (now - _lastDriftCheckMs < DriftCheckIntervalMs)
+                return;
+            _lastDriftCheckMs = now;
+
+            lock (_sync)
+            {
+                FontProfile profile = _activeProfile;
+                if (profile == null || !(FontsField?.GetValue(null) is Font[] fontsArr))
+                    return;
+
+                bool drifted = false;
+                int count = Math.Min(fontsArr.Length, profile.GameFonts.Length);
+                for (int i = 0; i < count; i++)
+                {
+                    if (profile.GameFonts[i] == null || fontsArr[i] == null)
+                        continue;
+
+                    if (fontsArr[i].GameFontIndex != profile.GameFonts[i].GameFontIndex)
+                    {
+                        drifted = true;
+                        break;
+                    }
+                }
+
+                if (!drifted)
+                    return;
+
+                if (_driftReapplies >= MaxDriftReapplies)
+                {
+                    _fontReplaceDisabledForSession = true;
+                    Log.WarningOnce("[RTL Support] Another mod keeps replacing Text.fonts; custom font swap disabled for this session (RTL shaping stays active).", 0x52544C20);
+                    RTL_Support.ClearAllCaches();
+                    return;
+                }
+
+                _driftReapplies++;
+                if (_originalFonts != null)
+                {
+                    for (int i = 0; i < Math.Min(count, _originalFonts.Length); i++)
+                    {
+                        if (fontsArr[i] != null && profile.GameFonts[i] != null && fontsArr[i].GameFontIndex != profile.GameFonts[i].GameFontIndex)
+                            _originalFonts[i] = fontsArr[i];
+                    }
+                }
+
+                RTL_Support.dirty = true;
             }
         }
 
@@ -526,7 +590,7 @@ namespace RTL_Persian.Waylith
             float clampedScale = Math.Max(0.75f, Math.Min(userScale, 1.50f));
             Font[] activeFonts = _activeProfile?.GameFonts;
 
-            if (isPersianActive && enableFont && activeFonts != null && activeFonts[0] != null)
+            if (isPersianActive && enableFont && !_fontReplaceDisabledForSession && activeFonts != null && activeFonts[0] != null)
             {
                 if (FontsField?.GetValue(null) is Font[] fontsArr)
                 {

@@ -128,6 +128,7 @@ namespace RTL_Persian
             ModSettings_RTL_Persian_Support settings = GetModSettings();
             bool enableFont = settings == null || settings.enablePersianFont;
             float fontScale = settings?.fontScale ?? 1.0f;
+            int wrapMargin = settings?.wrapMargin ?? 0;
             string requestedFont = settings?.selectedFont ?? WaylithFontManager.DefaultFontId;
 
             FontManager.SelectFont(requestedFont);
@@ -141,6 +142,7 @@ namespace RTL_Persian
             if (ActiveGuiBackend != null)
             {
                 ActiveGuiBackend.UserFontScale = fontScale;
+                ActiveGuiBackend.WrapMarginPx = wrapMargin;
             }
 
             // Do not destroy active FreeType Texture2D atlas pages mid-session: Vulkan may still
@@ -251,6 +253,7 @@ namespace RTL_Persian
         public bool enablePersianFixer = true;
         public bool enableDebugLogging = false;
         public float fontScale = 1.0f;
+        public int wrapMargin = 0;
         public string selectedFont = WaylithFontManager.DefaultFontId;
 
         public override void ExposeData()
@@ -260,6 +263,7 @@ namespace RTL_Persian
             Scribe_Values.Look(ref enablePersianFixer, "enablePersianFixer", true);
             Scribe_Values.Look(ref enableDebugLogging, "enableDebugLogging", false);
             Scribe_Values.Look(ref fontScale, "fontScale", 1.0f);
+            Scribe_Values.Look(ref wrapMargin, "wrapMargin", 0);
             Scribe_Values.Look(ref selectedFont, "selectedFont", WaylithFontManager.DefaultFontId);
         }
 
@@ -270,6 +274,7 @@ namespace RTL_Persian
             enablePersianFixer = true;
             enableDebugLogging = false;
             fontScale = 1.0f;
+            wrapMargin = 0;
             selectedFont = WaylithFontManager.DefaultFontId;
         }
     }
@@ -344,6 +349,14 @@ namespace RTL_Persian
             if (Mathf.Abs(newScale - settings.fontScale) > 0.01f)
             {
                 settings.fontScale = (float)Math.Round(newScale, 2);
+                RTL_Support.dirty = true;
+            }
+
+            string marginLabel = string.Format(T("RTLSupport.WrapMargin", "Wrap Safety Margin: {0}px (Custom font edge buffer)"), settings.wrapMargin);
+            int newMargin = Mathf.RoundToInt(listing.SliderLabeled(marginLabel, settings.wrapMargin, 0f, 12f, 0.5f));
+            if (newMargin != settings.wrapMargin)
+            {
+                settings.wrapMargin = newMargin;
                 RTL_Support.dirty = true;
             }
 

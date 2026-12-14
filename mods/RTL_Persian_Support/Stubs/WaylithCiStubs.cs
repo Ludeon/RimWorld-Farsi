@@ -133,6 +133,11 @@ namespace UnityEngine
         public static int WordEnd(string text, int index) => text?.Length ?? 0;
     }
 
+    public static class Input
+    {
+        public static bool GetMouseButton(int button) => false;
+    }
+
     public static class Application
     {
         public delegate void LogCallback(string condition, string stackTrace, LogType type);
@@ -387,6 +392,11 @@ namespace Verse
         public static void Warning(string text) { }
         public static void WarningOnce(string text, int key) { }
         public static void Error(string text) { }
+    }
+
+    public static class Prefs
+    {
+        public static bool DevMode => false;
     }
 }
 

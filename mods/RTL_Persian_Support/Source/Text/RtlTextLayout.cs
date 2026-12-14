@@ -403,6 +403,7 @@ namespace RTL_Persian.TextRendering
     public static class RtlTextLayoutEngine
     {
         private const float WrapEpsilon = 0.75f;
+        private const float FitSlackPx = 1.0f;
 
         public static RtlLayoutBlock BuildLayout(
             IRtlGlyphShaper shaper,
@@ -414,7 +415,8 @@ namespace RTL_Persian.TextRendering
             byte baseA,
             float wrapWidth,
             bool richText,
-            int baseDirOverride = -1)
+            int baseDirOverride = -1,
+            float wrapMargin = 0f)
         {
             if (shaper == null)
                 throw new ArgumentNullException(nameof(shaper));
@@ -554,29 +556,19 @@ namespace RTL_Persian.TextRendering
                         paraIsRtl ? 1 : 0,
                         scratchAdvances);
 
-                    int lineStart = paraStart;
-                    while (lineStart < paraEnd)
+                    float paraTotalAdvance = 0f;
+                    for (int a = 0; a < paraLen; a++)
+                        paraTotalAdvance += scratchAdvances[a];
+
+                    if (paraTotalAdvance <= wrapWidth + FitSlackPx)
                     {
-                        FindNextWrappedSlice(
-                            plainText,
-                            paraStart,
-                            paraEnd,
-                            lineStart,
-                            wrapWidth,
-                            scratchAdvances,
-                            out int contentEnd,
-                            out int nextStart);
-
-                        bool isLastWrappedLineOfPara = nextStart >= paraEnd;
-                        int lineNextLogical = isLastWrappedLineOfPara ? afterBreak : nextStart;
-
-                        RtlLayoutLine line = BuildSingleVisualLine(
+                        RtlLayoutLine singleLine = BuildSingleVisualLine(
                             shaper,
                             plainText,
                             styles,
-                            lineStart,
-                            contentEnd,
-                            lineNextLogical,
+                            paraStart,
+                            paraEnd,
+                            afterBreak,
                             paraIsRtl,
                             baseFontSize,
                             baseAscender,
@@ -584,10 +576,51 @@ namespace RTL_Persian.TextRendering
                             yCursor,
                             tempGlyphs);
 
-                        block.Lines.Add(line);
-                        if (line.Width > maxWidth) maxWidth = line.Width;
-                        yCursor += line.Height;
-                        lineStart = nextStart;
+                        block.Lines.Add(singleLine);
+                        if (singleLine.Width > maxWidth) maxWidth = singleLine.Width;
+                        yCursor += singleLine.Height;
+                    }
+                    else
+                    {
+                        float effectiveWrapWidth = wrapMargin > 0f && wrapWidth > 24f
+                            ? Math.Max(8f, wrapWidth - wrapMargin)
+                            : wrapWidth;
+
+                        int lineStart = paraStart;
+                        while (lineStart < paraEnd)
+                        {
+                            FindNextWrappedSlice(
+                                plainText,
+                                paraStart,
+                                paraEnd,
+                                lineStart,
+                                effectiveWrapWidth,
+                                scratchAdvances,
+                                out int contentEnd,
+                                out int nextStart);
+
+                            bool isLastWrappedLineOfPara = nextStart >= paraEnd;
+                            int lineNextLogical = isLastWrappedLineOfPara ? afterBreak : nextStart;
+
+                            RtlLayoutLine line = BuildSingleVisualLine(
+                                shaper,
+                                plainText,
+                                styles,
+                                lineStart,
+                                contentEnd,
+                                lineNextLogical,
+                                paraIsRtl,
+                                baseFontSize,
+                                baseAscender,
+                                baseLineHeight,
+                                yCursor,
+                                tempGlyphs);
+
+                            block.Lines.Add(line);
+                            if (line.Width > maxWidth) maxWidth = line.Width;
+                            yCursor += line.Height;
+                            lineStart = nextStart;
+                        }
                     }
                 }
 

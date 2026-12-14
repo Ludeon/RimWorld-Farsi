@@ -38,12 +38,40 @@ namespace RTL_Persian.Patches
                 WaylithGuiHooks.GetOrWrapBackend(UnityStubs.Gui.GuiBackend.Current);
             }
 
+            ModSettings_RTL_Persian_Support settings = RTL_Support.GetModSettings();
             if (RTL_Support.dirty)
             {
+                if (IsMouseHeld())
+                {
+                    if (RTL_Support.ActiveGuiBackend != null && settings != null)
+                        RTL_Support.ActiveGuiBackend.UserFontScale = settings.fontScale;
+                    return;
+                }
+
                 RTL_Support.ApplyChanges();
                 RTL_Support.dirty = false;
+                return;
+            }
+
+            RTL_Support.FontManager.CheckForDrift(
+                RTL_Support.IsPersianActive(),
+                settings?.enablePersianFont ?? true);
+        }
+
+        private static bool IsMouseHeld()
+        {
+            try
+            {
+                return IsMouseHeldCore();
+            }
+            catch
+            {
+                return false;
             }
         }
+
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        private static bool IsMouseHeldCore() => Input.GetMouseButton(0);
     }
 
     [HarmonyPatch(typeof(Widgets), nameof(Widgets.ButtonTextSubtle))]

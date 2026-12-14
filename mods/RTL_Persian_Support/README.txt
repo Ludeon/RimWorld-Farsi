@@ -18,3 +18,7 @@ dotnet build mods/RTL_Persian_Support/Source/RTL_Persian_Support.csproj -c Relea
 ```
 
 Or open `RimWorld-Farsi.sln` at the repository root in Visual Studio / Rider.
+
+## Custom Fonts & Licenses
+- Default bundled font: `Vazirmatn.ttf` (SIL Open Font License 1.1 — see `Licenses/Vazirmatn-OFL.txt`).
+- To add extra Persian/Arabic fonts at runtime, place any `.ttf` or `.otf` font files into `Fonts/` inside the mod folder and select them under **Options -> Mod settings -> RTL Persian Support**.
