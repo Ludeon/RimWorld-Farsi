@@ -77,9 +77,7 @@
   <!-- EN: {PAWN_nameDef} is showing early signs of a severe condition which will soon cause severe mental degradation. {SURGEON_nameDef} can't yet tell exactly what is causing this, but {PAWN_nameDef} will become very ill within the next few days. -->
   <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} نشان‌های اولیه وضعیت جدی را نشان می‌دهد که به زودی کاهش روانی شدید ایجاد خواهد کرد. {SURGEON_nameDef} هنوز نمی‌تواند با دقیق آن را تشخیص دهد، اما {PAWN_nameDef} طی چند روز آینده بسیار بیمار خواهد شد.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
   <!-- EN: {PAWN_nameDef} has begun experiencing pounding headaches and begs for help. {PAWN_pronoun} can't think straight and is losing {PAWN_possessive} cognitive function. {PAWN_nameDef} claims that {PAWN_pronoun} has seen a vision of the future. Within a matter of days, {PAWN_possessive} mind will crumble and {PAWN_pronoun} will become incapable of most tasks.\n\nThe condition is currently reversible with sufficient technology, like a healer mech serum, but will soon become permanent. -->
-  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} دچار سردردهای کوبنده شده است و درخواست کمک می‌کند. {PAWN_pronoun} نمی‌تواند درست فکر کند و عملکرد شناختی‌اش را از دست می‌دهد. {PAWN_nameDef} ادعا می‌کند که رؤیایی از آینده دیده است. ظرف چند روز، ذهنش فرو می‌پاشد و از انجام بیشتر کارها ناتوان خواهد شد.
-
-این وضعیت فعلاً با فناوری کافی مانند سرم شفابخش مکانیکی قابل بازگشت است، اما به‌زودی دائمی خواهد شد.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
+  <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>{PAWN_nameDef} دچار سردردهای کوبنده شده است و درخواست کمک می‌کند. {PAWN_pronoun} نمی‌تواند درست فکر کند و عملکرد شناختی‌اش را از دست می‌دهد. {PAWN_nameDef} ادعا می‌کند که رؤیایی از آینده دیده است. ظرف چند روز، ذهنش فرو می‌پاشد و از انجام بیشتر کارها ناتوان خواهد شد.\n\nاین وضعیت فعلاً با فناوری کافی مانند سرم شفابخش مکانیکی قابل بازگشت است، اما به‌زودی دائمی خواهد شد.</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterDesc>
   <!-- EN: Crumbling mind: {PAWN_nameDef} -->
   <CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>فروپاشی ذهن: {PAWN_nameDef}</CrumblingMindUndiagnosedCreepjoiner.comps.HediffComp_ReplaceHediff.letterLabel>
   <!-- EN: diagnosed -->
@@ -131,9 +129,7 @@
   <!-- EN: This person is upset that their cube sculptures have been destroyed. Continuing to destroy their sculptures may cause them to become violent. -->
   <CubeRage.description>این شخص نسبت به تخریب مجسمه‌های مکعب‌یش ناراحت است. ادامه تخریب مجسمه‌ها ممکن است او را خشنونت‌آمیز کند.</CubeRage.description>
   <!-- EN: {PAWN_nameDef} can no longer control {PAWN_possessive} anger. Too many of {PAWN_possessive} precious cube sculptures have been destroyed.\n\n{PAWN_nameDef} has flown into a berserk rage! -->
-  <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>{PAWN_nameDef} دیگر نمی‌تواند خشم خود را کنترل کند. بسیاری از مجسمه‌های مکعبی ارزشمندش نابود شده‌اند.
-
-{PAWN_nameDef} دچار جنون خشمگینانه شده است!</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>
+  <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>{PAWN_nameDef} دیگر نمی‌تواند خشم خود را کنترل کند. بسیاری از مجسمه‌های مکعبی ارزشمندش نابود شده‌اند.\n\n{PAWN_nameDef} دچار جنون خشمگینانه شده است!</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterDesc>
   <!-- EN: Cube rage: {PAWN_nameDef} -->
   <CubeRage.comps.HediffComp_CauseMentalState.overrideLetterLabel>خشم مکعب: {PAWN_nameDef}</CubeRage.comps.HediffComp_CauseMentalState.overrideLetterLabel>
   

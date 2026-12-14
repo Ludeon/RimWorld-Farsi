@@ -1,12 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: {0} hurls some epithets into the microphone and disconnects. -->
   <FactionGreetingHostile>{0} چند ناسزا به میکروفون پرتاب می‌کند و قطع می‌کند.</FactionGreetingHostile>
   <!-- EN: {0} demands that you make a gesture of goodwill, like bringing gifts to one of {0_possessive} settlements or releasing {0_possessive} faction's prisoners unharmed. Until then, {0_pronoun} is unwilling to talk.\n\nMuttering an insult, {0_pronoun} disconnects. -->
-  <FactionGreetingHostileAppreciative>{0} از شما می‌خواهد نشانه حسن نیتی نشان دهید، مانند بردن هدیه به یکی از سکونتگاه‌های {0_possessive} یا آزاد کردن بدون آسیب زندانیان گروه {0_possessive}. تا آن زمان، {0_pronoun} مایل به گفتگو نیست.
-
-{0_pronoun} با زیر لب گفتن توهینی، تماس را قطع می‌کند.</FactionGreetingHostileAppreciative>
+  <FactionGreetingHostileAppreciative>{0} از شما می‌خواهد نشانه حسن نیتی نشان دهید، مانند بردن هدیه به یکی از سکونتگاه‌های {0_possessive} یا آزاد کردن بدون آسیب زندانیان گروه {0_possessive}. تا آن زمان، {0_pronoun} مایل به گفتگو نیست.\n\n{0_pronoun} با زیر لب گفتن توهینی، تماس را قطع می‌کند.</FactionGreetingHostileAppreciative>
   <!-- EN: {0} greets {NEGOTIATOR_labelShort} and asks what business you want to handle. -->
   <FactionGreetingWary>{0} به {NEGOTIATOR_labelShort} سلام می‌کند و می‌پرسد چه کاری می‌خواهید انجام دهید.</FactionGreetingWary>
   <!-- EN: {0} greets {NEGOTIATOR_labelShort} warmly and asks what {LEADER_pronoun} can do to help you. -->
@@ -71,9 +69,7 @@
   <!-- EN: {0} agrees to send fighters to help you. -->
   <MilitaryAidSent>{0} موافقت می‌کند که جنگندگانی برای کمک به شما بفرستد.</MilitaryAidSent>
   <!-- EN: {0} apologizes and says they won't be able to arrive in time.\n\n(This faction's technology level is too low for transport pods) -->
-  <CantSendMilitaryAidInTime>{0} عذرخواهی می‌کند و می‌گوید نمی‌توانند به موقع برسند.
-
-(سطح فناوری این گروه برای کپسول‌های حمل‌ونقل خیلی پایین است)</CantSendMilitaryAidInTime>
+  <CantSendMilitaryAidInTime>{0} عذرخواهی می‌کند و می‌گوید نمی‌توانند به موقع برسند.\n\n(سطح فناوری این گروه برای کپسول‌های حمل‌ونقل خیلی پایین است)</CantSendMilitaryAidInTime>
   <!-- EN: hostile visitors present -->
   <HostileVisitorsPresent>بازدیدکنندگان متخاصم حضور دارند</HostileVisitorsPresent>
 

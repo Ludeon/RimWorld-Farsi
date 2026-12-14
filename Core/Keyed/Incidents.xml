@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Mad {ANIMAL_labelShort} -->
@@ -8,9 +8,7 @@
   <!-- EN: Mad {0} -->
   <LetterLabelAnimalInsanityMultiple>دیوانگی {0}</LetterLabelAnimalInsanityMultiple>
   <!-- EN: Some sort of psychic wave has swept over the landscape. Your colonists are okay, but...\n\nIt seems many of the {0} in the area have been driven insane. -->
-  <AnimalInsanityMultiple>نوعی موج روانی در سراسر منطقه گسترش یافته است. استعمارگران شما حالشان خوب است، اما...
-
-به نظر می‌رسد بسیاری از {0} در منطقه دیوانه شده‌اند.</AnimalInsanityMultiple>
+  <AnimalInsanityMultiple>نوعی موج روانی در سراسر منطقه گسترش یافته است. استعمارگران شما حالشان خوب است، اما...\n\nبه نظر می‌رسد بسیاری از {0} در منطقه دیوانه شده‌اند.</AnimalInsanityMultiple>
 
   <!-- EN: Blight: {PLANTDEF_labelPlural} -->
   <LetterLabelCropBlight>آفت: {PLANTDEF_labelPlural}</LetterLabelCropBlight>
@@ -42,16 +40,12 @@
   <!-- EN: {PAWN_nameDef} is from your enemy {PAWN_factionName}. You can capture {PAWN_objective} for recruitment or slavery purposes. -->
   <RefugeePodCrash_Hostile>{PAWN_nameDef} از دشمن شما {PAWN_factionName} است. می‌توانید {PAWN_objective} را برای استخدام یا بردگی بگیرید.</RefugeePodCrash_Hostile>
   <!-- EN: {PAWN_nameDef} is from {PAWN_factionName}. If {PAWN_pronoun} returns home safely, {PAWN_pronoun} will spread goodwill between your factions.\n\nYou can also capture {PAWN_objective} for recruitment or slavery purposes, but this will anger {PAWN_possessive} faction. -->
-  <RefugeePodCrash_NonHostile>{PAWN_nameDef} از گروه {PAWN_factionName} است. اگر {PAWN_pronoun} به سلامت به خانه بازگردد، حسن نیت بین گروه‌های شما را افزایش خواهد داد.
-
-همچنین می‌توانید {PAWN_objective} را برای جذب یا بردگی اسیر کنید، اما این کار گروه {PAWN_possessive} را خشمگین خواهد کرد.</RefugeePodCrash_NonHostile>
+  <RefugeePodCrash_NonHostile>{PAWN_nameDef} از گروه {PAWN_factionName} است. اگر {PAWN_pronoun} به سلامت به خانه بازگردد، حسن نیت بین گروه‌های شما را افزایش خواهد داد.\n\nهمچنین می‌توانید {PAWN_objective} را برای جذب یا بردگی اسیر کنید، اما این کار گروه {PAWN_possessive} را خشمگین خواهد کرد.</RefugeePodCrash_NonHostile>
 
   <!-- EN: Wanderer joins: {PAWN_nameDef} -->
   <LetterLabelWandererJoins>سرگردان می‌پیوندد: {PAWN_nameDef}</LetterLabelWandererJoins>
   <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
-  <LetterWandererJoins>یک {PAWN_title} به نام {PAWN_nameDef} از راه رسیده و می‌خواهد به مستعمره بپیوندد.
-
-{PAWN_pronoun} مایل به همکاری است، اما داوطلبانه نمی‌رود و ادعا می‌کند جای دیگری برای رفتن ندارد. می‌توانید {PAWN_objective} را رد کرده و روانه کنید. با این حال، استعمارگران شما از راندن کسی که در تنگناست ناراحت خواهند شد.</LetterWandererJoins>
+  <LetterWandererJoins>یک {PAWN_title} به نام {PAWN_nameDef} از راه رسیده و می‌خواهد به مستعمره بپیوندد.\n\n{PAWN_pronoun} مایل به همکاری است، اما داوطلبانه نمی‌رود و ادعا می‌کند جای دیگری برای رفتن ندارد. می‌توانید {PAWN_objective} را رد کرده و روانه کنید. با این حال، استعمارگران شما از راندن کسی که در تنگناست ناراحت خواهند شد.</LetterWandererJoins>
 
   <!-- EN: Cargo pods -->
   <LetterLabelCargoPodCrash>کپسول‌های بار</LetterLabelCargoPodCrash>
@@ -171,9 +165,7 @@
   <!-- EN: Ransom demand at {0} -->
   <RansomDemandTitle>درخواست باج در {0}</RansomDemandTitle>
   <!-- EN: {1} contacts you on radio. They are holding former colonist {PAWN_labelShort} for ransom.\n\nThey're willing to release {PAWN_objective} back to you in exchange for {2} silver. -->
-  <RansomDemand>{1} از طریق رادیو با شما تماس می‌گیرد. آن‌ها استعمارگر سابق {PAWN_labelShort} را برای باج‌گیری نگه داشته‌اند.
-
-آن‌ها حاضرند {PAWN_objective} را در ازای {2} نقره به شما بازگردانند.</RansomDemand>
+  <RansomDemand>{1} از طریق رادیو با شما تماس می‌گیرد. آن‌ها استعمارگر سابق {PAWN_labelShort} را برای باج‌گیری نگه داشته‌اند.\n\nآن‌ها حاضرند {PAWN_objective} را در ازای {2} نقره به شما بازگردانند.</RansomDemand>
   <!-- EN: Accept -->
   <RansomDemand_Accept>پذیرفتن</RansomDemand_Accept>
   <!-- EN: Reject -->
@@ -183,19 +175,9 @@
   <!-- EN: Ship found -->
   <EscapeShipFoundLabel>کشتی پیدا شد</EscapeShipFoundLabel>
   <!-- EN: You've reached the coordinates sent by (*Name)Charlon Whitestone(/Name) and discovered the hidden starship.\n\nThe ship's reactor is still in deep hibernation mode, so it can't fly yet. You can start it up by interacting with the computer core.\n\n(*Name)Charlon Whitestone(/Name) warns you that the startup process will take about 15 days, and the energy signature will be detectable from a long distance away. This sort of energy signature indicates interstellar flight capability, and will attract gangs of desperate raiders and swarms of deadly mechanoids.\n\nYou will be assaulted with an intensity you've never seen. Make sure your defenses are prepared first. -->
-  <EscapeShipFound>شما به مختصات ارسال‌شده توسط (*Name)Charlon Whitestone(/Name) رسیده‌اید و سفینه فضایی پنهان را کشف کرده‌اید.
-
-راکتور کشتی هنوز در حالت خواب عمیق است، بنابراین هنوز نمی‌تواند پرواز کند. می‌توانید با تعامل با هسته کامپیوتر آن را راه‌اندازی کنید.
-
-(*Name)Charlon Whitestone(/Name) به شما هشدار می‌دهد که فرآیند راه‌اندازی حدود ۱۵ روز طول می‌کشد و امضای انرژی از فاصله دور قابل تشخیص خواهد بود. این نوع امضای انرژی نشان‌دهنده قابلیت پرواز بین‌ستاره‌ای است و دسته‌هایی از غارتگران ناامید و انبوهی از مکانویدهای مرگبار را جذب خواهد کرد.
-
-با شدتی که هرگز ندیده‌اید مورد حمله قرار خواهید گرفت. ابتدا مطمئن شوید که دفاعیات شما آماده است.</EscapeShipFound>
+  <EscapeShipFound>شما به مختصات ارسال‌شده توسط (*Name)Charlon Whitestone(/Name) رسیده‌اید و سفینه فضایی پنهان را کشف کرده‌اید.\n\nراکتور کشتی هنوز در حالت خواب عمیق است، بنابراین هنوز نمی‌تواند پرواز کند. می‌توانید با تعامل با هسته کامپیوتر آن را راه‌اندازی کنید.\n\n(*Name)Charlon Whitestone(/Name) به شما هشدار می‌دهد که فرآیند راه‌اندازی حدود ۱۵ روز طول می‌کشد و امضای انرژی از فاصله دور قابل تشخیص خواهد بود. این نوع امضای انرژی نشان‌دهنده قابلیت پرواز بین‌ستاره‌ای است و دسته‌هایی از غارتگران ناامید و انبوهی از مکانویدهای مرگبار را جذب خواهد کرد.\n\nبا شدتی که هرگز ندیده‌اید مورد حمله قرار خواهید گرفت. ابتدا مطمئن شوید که دفاعیات شما آماده است.</EscapeShipFound>
   <!-- EN: You've reached the coordinates sent by (*Name)Charlon Whitestone(/Name) and discovered the hidden starship.\n\nThe ship's reactor is still in deep hibernation mode, so it can't fly yet. You can start it up by interacting with the computer core.\n\n(*Name)Charlon Whitestone(/Name) warns you that the startup process will take about 15 days. -->
-  <EscapeShipFoundPeaceful>شما به مختصات ارسال‌شده توسط (*Name)Charlon Whitestone(/Name) رسیده‌اید و سفینه فضایی پنهان را کشف کرده‌اید.
-
-راکتور کشتی هنوز در حالت خواب عمیق است، بنابراین هنوز نمی‌تواند پرواز کند. می‌توانید با تعامل با هسته کامپیوتر آن را راه‌اندازی کنید.
-
-(*Name)Charlon Whitestone(/Name) به شما هشدار می‌دهد که فرآیند راه‌اندازی حدود ۱۵ روز طول می‌کشد.</EscapeShipFoundPeaceful>
+  <EscapeShipFoundPeaceful>شما به مختصات ارسال‌شده توسط (*Name)Charlon Whitestone(/Name) رسیده‌اید و سفینه فضایی پنهان را کشف کرده‌اید.\n\nراکتور کشتی هنوز در حالت خواب عمیق است، بنابراین هنوز نمی‌تواند پرواز کند. می‌توانید با تعامل با هسته کامپیوتر آن را راه‌اندازی کنید.\n\n(*Name)Charlon Whitestone(/Name) به شما هشدار می‌دهد که فرآیند راه‌اندازی حدود ۱۵ روز طول می‌کشد.</EscapeShipFoundPeaceful>
 
   <!-- Caravan meeting -->
   <!-- EN: Caravan meeting by {0} -->

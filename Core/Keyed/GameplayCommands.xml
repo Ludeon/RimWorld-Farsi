@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Forbid -->
@@ -40,9 +40,7 @@
   <!-- EN: Undraft -->
   <CommandUndraftLabel>لغو آماده‌باش</CommandUndraftLabel>
   <!-- EN: Toggle military draft.\n\nDrafted people take orders and fight. They will not work, eat, or rest. -->
-  <CommandToggleDraftDesc>تغییر وضعیت آماده‌باش نظامی.
-
-افراد در حالت آماده‌باش فرمان می‌برند و می‌جنگند. آن‌ها کار، غذا خوردن یا استراحت نخواهند کرد.</CommandToggleDraftDesc>
+  <CommandToggleDraftDesc>تغییر وضعیت آماده‌باش نظامی.\n\nافراد در حالت آماده‌باش فرمان می‌برند و می‌جنگند. آن‌ها کار، غذا خوردن یا استراحت نخواهند کرد.</CommandToggleDraftDesc>
   <!-- EN: {1_labelShort} cannot walk. -->
   <IsIncapped>{1_labelShort} نمی‌تواند راه برود.</IsIncapped>
   <!-- EN: {0_labelShort} is participating in {1}. -->
@@ -97,19 +95,13 @@
   <!-- EN: Whether this bed is for medical use. -->
   <CommandBedSetAsMedicalDesc>آیا این تخت برای استفاده پزشکی است.</CommandBedSetAsMedicalDesc>
   <!-- EN: Turning on prisoner mode affects the whole room (since prisoners and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
-  <TurningOnPrisonerBedWarning>روشن کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و استعمارگران نمی‌توانند در یک اتاق بخوابند).
-
-این افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOnPrisonerBedWarning>
+  <TurningOnPrisonerBedWarning>روشن کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و استعمارگران نمی‌توانند در یک اتاق بخوابند).\n\nاین افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOnPrisonerBedWarning>
   <!-- EN: Turning off prisoner mode affects the whole room (since prisoners and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
-  <TurningOffPrisonerBedWarning>خاموش کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و استعمارگران نمی‌توانند در یک اتاق بخوابند).
-
-این افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOffPrisonerBedWarning>
+  <TurningOffPrisonerBedWarning>خاموش کردن حالت زندانی بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان و استعمارگران نمی‌توانند در یک اتاق بخوابند).\n\nاین افراد مالکیت تخت‌های خود را از دست خواهند داد:</TurningOffPrisonerBedWarning>
   <!-- EN: Are you sure you want to do this? -->
   <AreYouSure>آیا مطمئن هستید که می‌خواهید این کار را انجام دهید؟</AreYouSure>
   <!-- EN: Changing bed use affects the whole room (since prisoners, slaves and colonists cannot sleep in the same room).\n\nThese people will lose ownership of their beds: -->
-  <ChangingOwnerTypeBedWarning>تغییر کاربری تخت بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان، بردگان و استعمارگران نمی‌توانند در یک اتاق بخوابند).
-
-این افراد مالکیت تخت‌های خود را از دست خواهند داد:</ChangingOwnerTypeBedWarning>
+  <ChangingOwnerTypeBedWarning>تغییر کاربری تخت بر کل اتاق تأثیر می‌گذارد (زیرا زندانیان، بردگان و استعمارگران نمی‌توانند در یک اتاق بخوابند).\n\nاین افراد مالکیت تخت‌های خود را از دست خواهند داد:</ChangingOwnerTypeBedWarning>
   
   <!-- EN: Detonate -->
   <CommandDetonateLabel>انفجار</CommandDetonateLabel>
@@ -505,9 +497,7 @@
   <!-- EN: This determines whether colonists will automatically refuel this. If enabled, colonists will fill this up to {0}.\n\nAutomatic refueling is currently {ONOFF}. -->
   <CommandToggleAllowAutoRefuelDesc>تعیین می‌کند که آیا ساکنان به طور خودکار این را سوخت‌گیری کنند یا خیر. در صورت فعال بودن، ساکنان آن را تا {0} پر خواهند کرد.\n\nسوخت‌گیری خودکار در حال حاضر {ONOFF} است.</CommandToggleAllowAutoRefuelDesc>
   <!-- EN: This determines whether colonists will automatically refuel these buildings.\n\nAutomatic refueling is currently {ONOFF}. -->
-  <CommandToggleAllowAutoRefuelDescMult>تعیین می‌کند آیا استعمارگران به طور خودکار این ساختمان‌ها را سوخت‌گیری کنند یا خیر.
-
-سوخت‌گیری خودکار در حال حاضر {ONOFF} است.</CommandToggleAllowAutoRefuelDescMult>
+  <CommandToggleAllowAutoRefuelDescMult>تعیین می‌کند آیا استعمارگران به طور خودکار این ساختمان‌ها را سوخت‌گیری کنند یا خیر.\n\nسوخت‌گیری خودکار در حال حاضر {ONOFF} است.</CommandToggleAllowAutoRefuelDescMult>
 
   <!-- Cancel load -->
   <!-- EN: Cancel load -->
@@ -601,11 +591,7 @@
   <!-- EN: Rest -->
   <CommandPauseCaravan>استراحت</CommandPauseCaravan>
   <!-- EN: Start resting. This has the following benefits:\n\n  - People can interact socially\n  - Forage for food {0} times faster\n  - Visibility multiplied by {1} -->
-  <CommandToggleCaravanPauseDesc>شروع استراحت. این کار مزایای زیر را دارد:
-
-  - افراد می‌توانند تعامل اجتماعی داشته باشند
-  - جستجوی غذا {0} برابر سریع‌تر است
-  - میزان دیده شدن در {1} ضرب می‌شود</CommandToggleCaravanPauseDesc>
+  <CommandToggleCaravanPauseDesc>شروع استراحت. این کار مزایای زیر را دارد:\n\n  - افراد می‌توانند تعامل اجتماعی داشته باشند\n  - جستجوی غذا {0} برابر سریع‌تر است\n  - میزان دیده شدن در {1} ضرب می‌شود</CommandToggleCaravanPauseDesc>
   
   <!-- Show sellable items -->
   <!-- EN: Show what will buy -->

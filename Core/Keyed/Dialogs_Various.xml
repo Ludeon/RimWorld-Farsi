@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Confirm -->
@@ -553,10 +553,7 @@
   <!-- EN: Nuzzle interval -->
   <NuzzleInterval>فاصله زمانی نوازش</NuzzleInterval>
   <!-- EN: How often an animal will nuzzle friendly colonists, on average.\n\nNuzzling is a behavior shared by many animal species, where the animal presses its nose or muzzle against a friend as a sign of affection.\nMost humans find this cute and it will leave them in a good mood for a period of time. -->
-  <NuzzleIntervalExplanation>به طور متوسط هر چند وقت یک‌بار حیوان به استعمارگران دوست‌داشتنی پوزه می‌مالد.
-
-نوازش با پوزه رفتاری است در بسیاری از گونه‌های حیوانی که طی آن حیوان بینی یا پوزه خود را به نشانه محبت به دوستش می‌مالد.
-بیشتر انسان‌ها این کار را بامزه می‌دانند و برای مدتی روحیه خوبی به آن‌ها می‌دهد.</NuzzleIntervalExplanation>
+  <NuzzleIntervalExplanation>به طور متوسط هر چند وقت یک‌بار حیوان به استعمارگران دوست‌داشتنی پوزه می‌مالد.\n\nنوازش با پوزه رفتاری است در بسیاری از گونه‌های حیوانی که طی آن حیوان بینی یا پوزه خود را به نشانه محبت به دوستش می‌مالد.\nبیشتر انسان‌ها این کار را بامزه می‌دانند و برای مدتی روحیه خوبی به آن‌ها می‌دهد.</NuzzleIntervalExplanation>
   <!-- EN: Revenge chance on harm -->
   <HarmedRevengeChance>شانس انتقام در صورت آسیب</HarmedRevengeChance>
   <!-- EN: The chance this creature will attack when harmed.\n\nThis chance increases up to three times if the attacker is closer.\n\nThis chance is applied each time damage is taken. This means that slower-firing, higher-damage weapons are less likely to trigger it while hunting. -->
@@ -634,9 +631,7 @@
   <!-- EN: For this item, this price is {0}. -->
   <PriceTypeDesc>برای این آیتم، این قیمت {0} است.</PriceTypeDesc>
   <!-- EN: How many of this item the colony has ready to trade.\n\nYou can only sell items to orbital traders if they are near an orbital trade beacon. -->
-  <ColonyCount>تعداد این قلم کالا که مستعمره برای تجارت آماده دارد.
-
-تنها در صورتی می‌توانید اقلام را به تاجران مداری بفروشید که نزدیک یک فانوس تجاری مداری باشند.</ColonyCount>
+  <ColonyCount>تعداد این قلم کالا که مستعمره برای تجارت آماده دارد.\n\nتنها در صورتی می‌توانید اقلام را به تاجران مداری بفروشید که نزدیک یک فانوس تجاری مداری باشند.</ColonyCount>
   <!-- EN: How many of this item the trader has to trade. -->
   <TraderCount>تعداد این آیتم که تاجر برای تجارت دارد.</TraderCount>
   <!-- EN: Accept -->
@@ -894,9 +889,7 @@
   
   <!-- Caravan misc -->
   <!-- EN: Are you sure you want to attack {0}?\n\nThis will make {1} hostile to you, and they will eventually start raiding your colony! -->
-  <ConfirmAttackFriendlyFaction>آیا مطمئن هستید که می‌خواهید به {0} حمله کنید؟
-
-این کار باعث می‌شود {1} با شما دشمن شوند و در نهایت به مستعمره شما حمله کنند!</ConfirmAttackFriendlyFaction>
+  <ConfirmAttackFriendlyFaction>آیا مطمئن هستید که می‌خواهید به {0} حمله کنید؟\n\nاین کار باعث می‌شود {1} با شما دشمن شوند و در نهایت به مستعمره شما حمله کنند!</ConfirmAttackFriendlyFaction>
   
   <!-- Load transporters -->
   <!-- EN: Load {0} -->
@@ -1085,9 +1078,7 @@
   <!-- EN: Default medicine settings -->
   <DefaultMedicineSettings>تنظیمات پیش‌فرض دارو</DefaultMedicineSettings>
   <!-- EN: These medical settings are assigned to creatures when they first join a given group. You can manually assign a setting to an individual in their health tab.\n\nNote: If the creature joins a new group, they will always take the settings of that group, even if you previously assigned them a setting. -->
-  <DefaultMedicineSettingsDesc>این تنظیمات پزشکی هنگام پیوستن موجودات به یک گروه مشخص اعمال می‌شود. می‌توانید به صورت دستی در برگه سلامتی هر فرد تنظیماتش را تغییر دهید.
-
-توجه: اگر موجودی به گروه جدیدی بپیوندد، همیشه تنظیمات آن گروه را می‌گیرد، حتی اگر قبلاً تنظیمی به او اختصاص داده باشید.</DefaultMedicineSettingsDesc>
+  <DefaultMedicineSettingsDesc>این تنظیمات پزشکی هنگام پیوستن موجودات به یک گروه مشخص اعمال می‌شود. می‌توانید به صورت دستی در برگه سلامتی هر فرد تنظیماتش را تغییر دهید.\n\nتوجه: اگر موجودی به گروه جدیدی بپیوندد، همیشه تنظیمات آن گروه را می‌گیرد، حتی اگر قبلاً تنظیمی به او اختصاص داده باشید.</DefaultMedicineSettingsDesc>
   
   <!-- EN: Defaults -->
   <MedGroupDefaults>پیش‌فرض‌ها</MedGroupDefaults>
@@ -1320,33 +1311,23 @@
   <!-- EN: The current number of animals in the colony, both male and female. -->
   <AutoSlaugtherHeaderTooltipCurrentTotal>تعداد فعلی حیوانات در مستعمره، هم نر و هم ماده.</AutoSlaugtherHeaderTooltipCurrentTotal>
   <!-- EN: The maximum number of animals in the colony, both male and female.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaugtherHeaderTooltipMaxTotal>حداکثر تعداد حیوانات در مستعمره، هم نر و هم ماده.
-
-رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxTotal>
+  <AutoSlaugtherHeaderTooltipMaxTotal>حداکثر تعداد حیوانات در مستعمره، هم نر و هم ماده.\n\nرام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxTotal>
   <!-- EN: The current number of males of breeding age in the colony. -->
   <AutoSlaugtherHeaderTooltipCurrentMales>تعداد فعلی نرهای در سن تولید مثل در مستعمره.</AutoSlaugtherHeaderTooltipCurrentMales>
   <!-- EN: The current number of baby and juvenile males in the colony. -->
   <AutoSlaughterHeaderTooltipCurrentMalesYoung>تعداد فعلی نرهای نوزاد و جوان در مستعمره.</AutoSlaughterHeaderTooltipCurrentMalesYoung>
   <!-- EN: The maximum number of males of breeding age in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaugtherHeaderTooltipMaxMales>حداکثر تعداد نرهای در سن تولید مثل در مستعمره.
-
-رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxMales>
+  <AutoSlaugtherHeaderTooltipMaxMales>حداکثر تعداد نرهای در سن تولید مثل در مستعمره.\n\nرام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxMales>
   <!-- EN: The maximum number of baby and juvenile males in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaughterHeaderTooltipMaxMalesYoung>حداکثر تعداد نرهای نوزاد و جوان در مستعمره.
-
-رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxMalesYoung>
+  <AutoSlaughterHeaderTooltipMaxMalesYoung>حداکثر تعداد نرهای نوزاد و جوان در مستعمره.\n\nرام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxMalesYoung>
   <!-- EN: The current number of females of breeding age in the colony. -->
   <AutoSlaugtherHeaderTooltipCurrentFemales>تعداد فعلی ماده‌های در سن تولید مثل در مستعمره.</AutoSlaugtherHeaderTooltipCurrentFemales>
   <!-- EN: The current number of baby and juvenile females in the colony. -->
   <AutoSlaugtherHeaderTooltipCurrentFemalesYoung>تعداد فعلی ماده‌های نوزاد و جوان در مستعمره.</AutoSlaugtherHeaderTooltipCurrentFemalesYoung>
   <!-- EN: The maximum number of females in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaugtherHeaderTooltipMaxFemales>حداکثر تعداد ماده‌ها در مستعمره.
-
-رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxFemales>
+  <AutoSlaugtherHeaderTooltipMaxFemales>حداکثر تعداد ماده‌ها در مستعمره.\n\nرام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaugtherHeaderTooltipMaxFemales>
   <!-- EN: The maximum number of baby and juvenile females in the colony.\n\nHandlers will automatically slaughter any extras. -->
-  <AutoSlaughterHeaderTooltipMaxFemalesYoung>حداکثر تعداد ماده‌های نوزاد و جوان در مستعمره.
-
-رام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
+  <AutoSlaughterHeaderTooltipMaxFemalesYoung>حداکثر تعداد ماده‌های نوزاد و جوان در مستعمره.\n\nرام‌کنندگان به طور خودکار هر حیوان اضافی را ذبح خواهند کرد.</AutoSlaughterHeaderTooltipMaxFemalesYoung>
   <!-- EN: The current number of pregnant animals in the colony. -->
   <AutoSlaughterHeaderTooltipCurrentPregnant>تعداد فعلی حیوانات باردار در مستعمره.</AutoSlaughterHeaderTooltipCurrentPregnant>
   <!-- EN: Allow pregnant animals to be slaughtered along with other females of the same species. -->

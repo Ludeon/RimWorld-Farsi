@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Click to jump to problem -->
@@ -11,35 +11,22 @@
   <!-- EN: Extreme break risk -->
   <BreakRiskExtreme>خطر فروپاشی شدید</BreakRiskExtreme>
   <!-- EN: These colonists are in a poor mood and may have a minor mental break at any time:\n{0} -->
-  <BreakRiskMinorDesc>این استعمارگران روحیه پایینی دارند و ممکن است هر لحظه دچار فروپاشی روانی جزئی شوند:
-{0}</BreakRiskMinorDesc>
+  <BreakRiskMinorDesc>این استعمارگران روحیه پایینی دارند و ممکن است هر لحظه دچار فروپاشی روانی جزئی شوند:\n{0}</BreakRiskMinorDesc>
   <!-- EN: These colonists are in a very poor mood and may have a major mental break at any time:\n{0} -->
-  <BreakRiskMajorDesc>این استعمارگران روحیه بسیار پایینی دارند و ممکن است هر لحظه دچار فروپاشی روانی جدی شوند:
-{0}</BreakRiskMajorDesc>
+  <BreakRiskMajorDesc>این استعمارگران روحیه بسیار پایینی دارند و ممکن است هر لحظه دچار فروپاشی روانی جدی شوند:\n{0}</BreakRiskMajorDesc>
   <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n{0} -->
   <BreakRiskExtremeDesc>این افراد به شدت تحت فشار هستند و ممکن است هر لحظه دچار فروپاشی ذهنی شدید و احتمالا خشونت آمیز شوند: \n\n{0}</BreakRiskExtremeDesc>
   <!-- EN: Check these colonists' Needs tab to see what's bothering them.\n\nTo make colonists feel better, you can do things like make them fancy meals, give them more recreation hours per day and nicer recreation objects, place them in beautiful environments, have them drink and smoke, and much more. -->
-  <BreakRiskDescEnding>برگه نیازهای این استعمارگران را بررسی کنید تا ببینید چه چیزی آن‌ها را آزار می‌دهد.
-
-برای اینکه روحیه استعمارگران بهتر شود، می‌توانید کارهایی مانند تهیه غذاهای بهتر، اختصاص ساعات تفریح بیشتر در روز و وسایل تفریحی مرغوب‌تر، قرار دادن آن‌ها در محیط‌های زیبا، مصرف نوشیدنی یا دود و موارد دیگر انجام دهید.</BreakRiskDescEnding>
+  <BreakRiskDescEnding>برگه نیازهای این استعمارگران را بررسی کنید تا ببینید چه چیزی آن‌ها را آزار می‌دهد.\n\nبرای اینکه روحیه استعمارگران بهتر شود، می‌توانید کارهایی مانند تهیه غذاهای بهتر، اختصاص ساعات تفریح بیشتر در روز و وسایل تفریحی مرغوب‌تر، قرار دادن آن‌ها در محیط‌های زیبا، مصرف نوشیدنی یا دود و موارد دیگر انجام دهید.</BreakRiskDescEnding>
 
   <!-- EN: Colonist needs rescue -->
   <ColonistNeedsRescue>استعمارگر نیاز به نجات دارد</ColonistNeedsRescue>
   <!-- EN: Colonists need rescue -->
   <ColonistsNeedRescue>استعمارگران نیاز به نجات دارند</ColonistsNeedRescue>
   <!-- EN: These colonists are incapacitated on the ground:\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue.) -->
-  <ColonistsNeedRescueDesc>این استعمارگران روی زمین ناتوان افتاده‌اند:
-{0}
-استعمارگر دیگری را بفرستید تا آن‌ها را نجات دهد و به تخت برگرداند.
-
-(برای نجات، استعمارگر دیگری را انتخاب کنید، سپس روی فرد آسیب‌دیده راست‌کلیک کرده و گزینه نجات را بزنید.)</ColonistsNeedRescueDesc>
+  <ColonistsNeedRescueDesc>این استعمارگران روی زمین ناتوان افتاده‌اند:\n{0}\nاستعمارگر دیگری را بفرستید تا آن‌ها را نجات دهد و به تخت برگرداند.\n\n(برای نجات، استعمارگر دیگری را انتخاب کنید، سپس روی فرد آسیب‌دیده راست‌کلیک کرده و گزینه نجات را بزنید.)</ColonistsNeedRescueDesc>
   <!-- EN: These colonists are incapacitated on the ground:\n{0}\n\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then press the left trigger button on the victim and select Rescue.) -->
-  <ColonistsNeedRescueDescController>این استعمارگران روی زمین ناتوان افتاده‌اند:
-{0}
-
-استعمارگر دیگری را بفرستید تا آن‌ها را نجات دهد و به تخت برگرداند.
-
-(برای نجات، استعمارگر دیگری را انتخاب کنید، سپس دکمه ماشه چپ را روی فرد آسیب‌دیده فشار داده و نجات را انتخاب کنید.)</ColonistsNeedRescueDescController>
+  <ColonistsNeedRescueDescController>این استعمارگران روی زمین ناتوان افتاده‌اند:\n{0}\n\nاستعمارگر دیگری را بفرستید تا آن‌ها را نجات دهد و به تخت برگرداند.\n\n(برای نجات، استعمارگر دیگری را انتخاب کنید، سپس دکمه ماشه چپ را روی فرد آسیب‌دیده فشار داده و نجات را انتخاب کنید.)</ColonistsNeedRescueDescController>
 
   <!-- EN: Need defenses -->
   <NeedDefenses>نیاز به دفاع</NeedDefenses>
@@ -49,35 +36,22 @@
   <!-- EN: Need doctor -->
   <NeedDoctor>نیاز به پزشک</NeedDoctor>
   <!-- EN: These colonists need medical care, but you have no healthy colonists assigned as doctors.\n{0}\n\nAssign a healthy colonist to the Doctor work type. If left untreated, wounds may never heal properly and may become permanent. -->
-  <NeedDoctorDesc>این استعمارگران به مراقبت پزشکی نیاز دارند، اما شما هیچ استعمارگر سالمی را به عنوان پزشک تعیین نکرده‌اید.
-{0}
-
-یک استعمارگر سالم را به کار پزشکی اختصاص دهید. اگر زخم‌ها درمان نشوند، ممکن است هرگز به درستی بهبود نیابند و دائمی شوند.</NeedDoctorDesc>
+  <NeedDoctorDesc>این استعمارگران به مراقبت پزشکی نیاز دارند، اما شما هیچ استعمارگر سالمی را به عنوان پزشک تعیین نکرده‌اید.\n{0}\n\nیک استعمارگر سالم را به کار پزشکی اختصاص دهید. اگر زخم‌ها درمان نشوند، ممکن است هرگز به درستی بهبود نیابند و دائمی شوند.</NeedDoctorDesc>
 
   <!-- EN: Need miner -->
   <NeedMiner>نیاز به معدنچی</NeedMiner>
   <!-- EN: You have designated some rocks to be mined, but no colonist has the Mining work type.\n\nAssign a colonist the Mining work type. -->
-  <NeedMinerDesc>شما برخی سنگ‌ها را برای استخراج تعیین کرده‌اید، اما هیچ استعمارگری به کار معدن‌کاری اختصاص داده نشده است.
-
-یک استعمارگر را به کار معدن‌کاری اختصاص دهید.</NeedMinerDesc>
+  <NeedMinerDesc>شما برخی سنگ‌ها را برای استخراج تعیین کرده‌اید، اما هیچ استعمارگری به کار معدن‌کاری اختصاص داده نشده است.\n\nیک استعمارگر را به کار معدن‌کاری اختصاص دهید.</NeedMinerDesc>
 
   <!-- EN: Need warden -->
   <NeedWarden>نیاز به نگهبان</NeedWarden>
   <!-- EN: You have a prisoner, but no colonist has the Warden work type.\n\nAssign a colonist the Warden work type. -->
-  <NeedWardenDesc>شما یک زندانی دارید، اما هیچ استعمارگری به کار نگهبانی اختصاص داده نشده است.
-
-یک استعمارگر را به کار نگهبانی اختصاص دهید.</NeedWardenDesc>
+  <NeedWardenDesc>شما یک زندانی دارید، اما هیچ استعمارگری به کار نگهبانی اختصاص داده نشده است.\n\nیک استعمارگر را به کار نگهبانی اختصاص دهید.</NeedWardenDesc>
 
   <!-- EN: Low food -->
   <LowFood>غذای کم</LowFood>
   <!-- EN: You are dangerously low on food.\n\n    Full bars worth of food in storage: {0}\n    Colonists and prisoners getting food: {1}\n    Days worth of food in storage: {2}\n\nGrow, buy, find, or kill some food. -->
-  <LowFoodDesc>غذای شما به طور خطرناکی کم است.
-
-    میزان جیره‌های کامل غذا در انبار: {0}
-    استعمارگران و زندانیان مصرف‌کننده غذا: {1}
-    تعداد روزهای غذای موجود در انبار: {2}
-
-کمی غذا بکارید، بخرید، پیدا کنید یا شکار کنید.</LowFoodDesc>
+  <LowFoodDesc>غذای شما به طور خطرناکی کم است.\n\n    میزان جیره‌های کامل غذا در انبار: {0}\n    استعمارگران و زندانیان مصرف‌کننده غذا: {1}\n    تعداد روزهای غذای موجود در انبار: {2}\n\nکمی غذا بکارید، بخرید، پیدا کنید یا شکار کنید.</LowFoodDesc>
 
   <!-- EN: Low medicine -->
   <LowMedicine>داروی کم</LowMedicine>
@@ -89,62 +63,37 @@
   <!-- EN: Need colonist beds -->
   <NeedColonistBeds>استعمارگران به تخت نیاز دارند</NeedColonistBeds>
   <!-- EN: You have more colonists than you have colonist beds. Someone will lack a place to sleep.\n\nEither make more beds, or change a prisoner bed to a colonist bed.\n\nIf you have no resources, sleeping spots are free and can be placed instantly. -->
-  <NeedColonistBedsDesc>تعداد استعمارگران شما بیشتر از تخت‌های موجود است و یک نفر جایی برای خواب نخواهد داشت.
-
-یا تخت‌های بیشتری بسازید، یا یک تخت زندانی را به تخت استعمارگر تغییر دهید.
-
-اگر منابعی ندارید، جای خواب رایگان است و فوراً می‌توان آن را قرار داد.</NeedColonistBedsDesc>
+  <NeedColonistBedsDesc>تعداد استعمارگران شما بیشتر از تخت‌های موجود است و یک نفر جایی برای خواب نخواهد داشت.\n\nیا تخت‌های بیشتری بسازید، یا یک تخت زندانی را به تخت استعمارگر تغییر دهید.\n\nاگر منابعی ندارید، جای خواب رایگان است و فوراً می‌توان آن را قرار داد.</NeedColonistBedsDesc>
   
   <!-- EN: Colonist left unburied -->
   <AlertColonistLeftUnburied>استعمارگر دفن‌نشده رها شده است</AlertColonistLeftUnburied>
   <!-- EN: A colonist is left unburied.\n\nThis may negatively affect your colonists' mood. -->
-  <AlertColonistLeftUnburiedDesc>یک استعمارگر بدون دفن رها شده است.
-
-این موضوع ممکن است بر روحیه استعمارگران شما تأثیر منفی بگذارد.</AlertColonistLeftUnburiedDesc>
+  <AlertColonistLeftUnburiedDesc>یک استعمارگر بدون دفن رها شده است.\n\nاین موضوع ممکن است بر روحیه استعمارگران شما تأثیر منفی بگذارد.</AlertColonistLeftUnburiedDesc>
 
   <!-- EN: Tattered apparel -->
   <AlertTatteredApparel>پوشاک پاره</AlertTatteredApparel>
   <!-- EN: These colonists are wearing tattered apparel, which is making them sad:\n{0}\n\nGet them some apparel that isn't so badly damaged.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
-  <AlertTatteredApparelDesc>این استعمارگران لباس‌های ژنده و فرسوده پوشیده‌اند که آن‌ها را ناراحت می‌کند:
-{0}
-
-برای آن‌ها لباس‌هایی تهیه کنید که این‌قدر آسیب ندیده باشند.
-
-می‌توانید لباس‌ها را در محل ساخت‌وساز یا میز خیاطی بدوزید، یا از تاجران بخرید.</AlertTatteredApparelDesc>
+  <AlertTatteredApparelDesc>این استعمارگران لباس‌های ژنده و فرسوده پوشیده‌اند که آن‌ها را ناراحت می‌کند:\n{0}\n\nبرای آن‌ها لباس‌هایی تهیه کنید که این‌قدر آسیب ندیده باشند.\n\nمی‌توانید لباس‌ها را در محل ساخت‌وساز یا میز خیاطی بدوزید، یا از تاجران بخرید.</AlertTatteredApparelDesc>
 
   <!-- EN: Unhappy nudity -->
   <AlertUnhappyNudity>برهنگی ناراحت‌کننده</AlertUnhappyNudity>
   <!-- EN: These colonists are nude and not happy about it:\n{0}\n\nGet them some clothes.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
-  <AlertUnhappyNudityDesc>این استعمارگران برهنه هستند و از این بابت ناخشنودند:
-{0}
-
-برای آن‌ها لباس تهیه کنید.
-
-می‌توانید لباس‌ها را در محل ساخت‌وساز یا میز خیاطی بدوزید، یا از تاجران بخرید.</AlertUnhappyNudityDesc>
+  <AlertUnhappyNudityDesc>این استعمارگران برهنه هستند و از این بابت ناخشنودند:\n{0}\n\nبرای آن‌ها لباس تهیه کنید.\n\nمی‌توانید لباس‌ها را در محل ساخت‌وساز یا میز خیاطی بدوزید، یا از تاجران بخرید.</AlertUnhappyNudityDesc>
 
   <!-- EN: Starvation -->
   <Starvation>گرسنگی</Starvation>
   <!-- EN: These colonists are starving:\n{0}\n\nGet them some food. -->
-  <StarvationDesc>این استعمارگران در حال گرسنگی کشیدن هستند:
-{0}
-
-برای آن‌ها غذا تهیه کنید.</StarvationDesc>
+  <StarvationDesc>این استعمارگران در حال گرسنگی کشیدن هستند:\n{0}\n\nبرای آن‌ها غذا تهیه کنید.</StarvationDesc>
 
   <!-- EN: Animal starvation -->
   <StarvationAnimals>گرسنگی حیوانات</StarvationAnimals>
   <!-- EN: These colony animals are starving:\n{0}\n\nGet them some food. -->
-  <StarvationAnimalsDesc>این حیوانات مستعمره در حال گرسنگی کشیدن هستند:
-{0}
-
-برای آن‌ها غذا تهیه کنید.</StarvationAnimalsDesc>
+  <StarvationAnimalsDesc>این حیوانات مستعمره در حال گرسنگی کشیدن هستند:\n{0}\n\nبرای آن‌ها غذا تهیه کنید.</StarvationAnimalsDesc>
 
   <!-- EN: Exhaustion -->
   <Exhaustion>خستگی مفرط</Exhaustion>
   <!-- EN: These colonists are exhausted and need rest:\n{0}\n\nGet them some rest. They'll need a bed marked for colonist use. Also, make sure they're not drafted. -->
-  <ExhaustionDesc>این استعمارگران از فرط خستگی ناتوان شده‌اند و به استراحت نیاز دارند:
-{0}
-
-برای آن‌ها استراحت فراهم کنید. آن‌ها به تختی نیاز دارند که برای استفاده استعمارگران علامت‌گذاری شده باشد. همچنین مطمئن شوید که در حالت آماده‌باش نظامی نیستند.</ExhaustionDesc>
+  <ExhaustionDesc>این استعمارگران از فرط خستگی ناتوان شده‌اند و به استراحت نیاز دارند:\n{0}\n\nبرای آن‌ها استراحت فراهم کنید. آن‌ها به تختی نیاز دارند که برای استفاده استعمارگران علامت‌گذاری شده باشد. همچنین مطمئن شوید که در حالت آماده‌باش نظامی نیستند.</ExhaustionDesc>
 
   <!-- EN: Need food hopper -->
   <NeedFoodHopper>نیاز به قیف غذا</NeedFoodHopper>
@@ -154,22 +103,12 @@
   <!-- EN: Need meal source -->
   <NeedMealSource>نیاز به منبع غذا</NeedMealSource>
   <!-- EN: You have no way of preparing proper meals from raw food.\n\nBuild a stove, campfire, or nutrient dispenser.\n\n(It cannot be in a prison cell, otherwise colonists cannot use it.) -->
-  <NeedMealSourceDesc>شما راهی برای تهیه وعده‌های غذایی مناسب از غذای خام ندارید.
-
-یک اجاق، آتش کمپ، یا دستگاه توزیع‌کننده خمیر مغذی بسازید.
-
-(نباید در سلول زندان باشد، وگرنه استعمارگران نمی‌توانند از آن استفاده کنند.)</NeedMealSourceDesc>
+  <NeedMealSourceDesc>شما راهی برای تهیه وعده‌های غذایی مناسب از غذای خام ندارید.\n\nیک اجاق، آتش کمپ، یا دستگاه توزیع‌کننده خمیر مغذی بسازید.\n\n(نباید در سلول زندان باشد، وگرنه استعمارگران نمی‌توانند از آن استفاده کنند.)</NeedMealSourceDesc>
 
   <!-- EN: Need recreation variety -->
   <NeedJoySource>نیاز به تنوع تفریحی</NeedJoySource>
   <!-- EN: There are only {0} different recreation types available in {1}, but at the current expectations level ({2}), colonists need {3} different kinds of recreation to remain satisfied. Provide recreation variety supplying a new, different kind of recreation.\n\n{4}\n\n{5}\n\nNote: You can check the recreation type of any item in its stats page, accessible with the 'i' button. -->
-  <NeedJoySourceDesc>تنها {0} نوع تفریح مختلف در {1} موجود است، اما در سطح انتظارات فعلی ({2})، استعمارگران برای راضی ماندن به {3} نوع تفریح مختلف نیاز دارند. با افزودن وسیله‌ای جدید و متفاوت، تنوع تفریحی را افزایش دهید.
-
-{4}
-
-{5}
-
-توجه: می‌توانید نوع تفریح هر وسیله را در صفحه آمار آن (با دکمه «i») بررسی کنید.</NeedJoySourceDesc>
+  <NeedJoySourceDesc>تنها {0} نوع تفریح مختلف در {1} موجود است، اما در سطح انتظارات فعلی ({2})، استعمارگران برای راضی ماندن به {3} نوع تفریح مختلف نیاز دارند. با افزودن وسیله‌ای جدید و متفاوت، تنوع تفریحی را افزایش دهید.\n\n{4}\n\n{5}\n\nتوجه: می‌توانید نوع تفریح هر وسیله را در صفحه آمار آن (با دکمه «i») بررسی کنید.</NeedJoySourceDesc>
   <!-- EN: Available recreation types -->
   <AvailableRecreationTypes>انواع تفریحات موجود</AvailableRecreationTypes>
   <!-- EN: Missing recreation types -->
@@ -213,10 +152,7 @@
   <!-- EN: {0} colonists idle -->
   <ColonistsIdle>{0} استعمارگر بیکار</ColonistsIdle>
   <!-- EN: These colonists are wandering idly:\n{0}\n\nYou should probably find them something productive to do. -->
-  <ColonistsIdleDesc>این استعمارگران بی‌هدف پرسه می‌زنند:
-{0}
-
-احتمالاً باید کار مفیدی برای آن‌ها پیدا کنید.</ColonistsIdleDesc>
+  <ColonistsIdleDesc>این استعمارگران بی‌هدف پرسه می‌زنند:\n{0}\n\nاحتمالاً باید کار مفیدی برای آن‌ها پیدا کنید.</ColonistsIdleDesc>
   
   <!-- EN: Caravan idle -->
   <CaravanIdle>کاروان بیکار</CaravanIdle>
@@ -233,10 +169,7 @@
   <!-- EN: Hypothermia -->
   <AlertHypothermia>هیپوترمی</AlertHypothermia>
   <!-- EN: These colonists are suffering from hypothermia:\n{0}\n\nMake sure their clothing is appropriate for the season and that indoor spaces are properly heated. -->
-  <AlertHypothermiaDesc>این استعمارگران دچار سرمازدگی (هیپوترمی) شده‌اند:
-{0}
-
-مطمئن شوید لباس‌های آن‌ها برای فصل مناسب است و فضاهای سرپوشیده به خوبی گرم می‌شوند.</AlertHypothermiaDesc>
+  <AlertHypothermiaDesc>این استعمارگران دچار سرمازدگی (هیپوترمی) شده‌اند:\n{0}\n\nمطمئن شوید لباس‌های آن‌ها برای فصل مناسب است و فضاهای سرپوشیده به خوبی گرم می‌شوند.</AlertHypothermiaDesc>
   
   <!-- EN: {0} patients await medical operation -->
   <PatientsAwaitingMedicalOperation>{0} بیمار منتظر عمل جراحی</PatientsAwaitingMedicalOperation>
@@ -253,31 +186,22 @@
   <!-- EN: People are at risk of death because of severe illness:\n{0}\n\nMake sure that they get the best medical care possible. -->
   <PawnsWithLifeThreateningDiseaseDesc>افراد به دلیل بیماری شدید در معرض خطر مرگ هستند:\n\n{0}\nمطمئن شوید که بهترین مراقبت پزشکی ممکن را دریافت می‌کنند.</PawnsWithLifeThreateningDiseaseDesc>
   <!-- EN: People are at risk for death because of severe illness:\n{0}\n\nIf possible, consider amputating or replacing infected limbs in order to keep colonists alive. -->
-  <PawnsWithLifeThreateningDiseaseAmputationDesc>افراد به دلیل بیماری شدید در معرض خطر مرگ هستند:
-{0}
-
-در صورت امکان، برای زنده نگه داشتن استعمارگران، قطع یا جایگزینی اندام‌های عفونی را در نظر بگیرید.</PawnsWithLifeThreateningDiseaseAmputationDesc>
+  <PawnsWithLifeThreateningDiseaseAmputationDesc>افراد به دلیل بیماری شدید در معرض خطر مرگ هستند:\n{0}\n\nدر صورت امکان، برای زنده نگه داشتن استعمارگران، قطع یا جایگزینی اندام‌های عفونی را در نظر بگیرید.</PawnsWithLifeThreateningDiseaseAmputationDesc>
 
   <!-- EN: Billiards needs space -->
   <BilliardsNeedsSpace>میز بیلیارد نیاز به فضا دارد</BilliardsNeedsSpace>
   <!-- EN: One of your billiards table is adjacent to an obstruction that will prevent colonists from using it.\n\nA billiards table needs clear space around it on all sides to be usable. -->
-  <BilliardsNeedsSpaceDesc>یکی از میزهای بیلیارد شما کنار مانعی قرار دارد که مانع استفاده استعمارگران از آن می‌شود.
-
-میز بیلیارد برای قابل استفاده بودن به فضای خالی در تمام اطراف خود نیاز دارد.</BilliardsNeedsSpaceDesc>
+  <BilliardsNeedsSpaceDesc>یکی از میزهای بیلیارد شما کنار مانعی قرار دارد که مانع استفاده استعمارگران از آن می‌شود.\n\nمیز بیلیارد برای قابل استفاده بودن به فضای خالی در تمام اطراف خود نیاز دارد.</BilliardsNeedsSpaceDesc>
 
   <!-- EN: Chess table needs chairs -->
   <ChessTablesNeedChairs>میز شطرنج به صندلی نیاز دارد</ChessTablesNeedChairs>
   <!-- EN: One of your chess tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the chess table. Up to two people can use a chess table at once. -->
-  <ChessTablesNeedChairsDesc>یکی از میزهای شطرنج شما صندلی مجاور ندارد.
-
-صندلی یا چهارپایه در کنار آن بسازید تا استعمارگران بتوانند از میز شطرنج استفاده کنند. حداکثر دو نفر می‌توانند هم‌زمان از یک میز شطرنج استفاده کنند.</ChessTablesNeedChairsDesc>
+  <ChessTablesNeedChairsDesc>یکی از میزهای شطرنج شما صندلی مجاور ندارد.\n\nصندلی یا چهارپایه در کنار آن بسازید تا استعمارگران بتوانند از میز شطرنج استفاده کنند. حداکثر دو نفر می‌توانند هم‌زمان از یک میز شطرنج استفاده کنند.</ChessTablesNeedChairsDesc>
 
   <!-- EN: Poker table needs chairs -->
   <PokerTablesNeedChairs>میز پوکر به صندلی نیاز دارد</PokerTablesNeedChairs>
   <!-- EN: One of your poker tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the poker table. Up to eight people can use a poker table at once. -->
-  <PokerTablesNeedChairsDesc>یکی از میزهای پوکر شما صندلی مجاور ندارد.
-
-صندلی یا چهارپایه در کنار آن بسازید تا استعمارگران بتوانند از میز پوکر استفاده کنند. حداکثر هشت نفر می‌توانند هم‌زمان از یک میز پوکر استفاده کنند.</PokerTablesNeedChairsDesc>
+  <PokerTablesNeedChairsDesc>یکی از میزهای پوکر شما صندلی مجاور ندارد.\n\nصندلی یا چهارپایه در کنار آن بسازید تا استعمارگران بتوانند از میز پوکر استفاده کنند. حداکثر هشت نفر می‌توانند هم‌زمان از یک میز پوکر استفاده کنند.</PokerTablesNeedChairsDesc>
 
   <!-- EN: Hunter has shield and ranged weapon -->
   <HunterHasShieldAndRangedWeapon>شکارچی دارای سپر و سلاح دوربرد است</HunterHasShieldAndRangedWeapon>
@@ -311,8 +235,7 @@
   <!-- EN: Guest unhappy -->
   <QuestPartMoodBelowThreshold>مهمان ناراضی</QuestPartMoodBelowThreshold>
   <!-- EN: The quest {0} requires you to keep this person in a good mood. However, their mood is poor. Take some action to make them feel better:\n{1} -->
-  <QuestPartMoodBelowThresholdDesc>مأموریت {0} از شما می‌خواهد این فرد را در روحیه خوبی نگه دارید، اما روحیه او ضعیف است. برای بهتر شدن حال او اقدامی انجام دهید:
-{1}</QuestPartMoodBelowThresholdDesc>
+  <QuestPartMoodBelowThresholdDesc>مأموریت {0} از شما می‌خواهد این فرد را در روحیه خوبی نگه دارید، اما روحیه او ضعیف است. برای بهتر شدن حال او اقدامی انجام دهید:\n{1}</QuestPartMoodBelowThresholdDesc>
   
   <!-- EN: Shuttle leaving in {0} -->
   <QuestPartShuttleLeaveDelay>شاتل در {0} ترک می‌کند</QuestPartShuttleLeaveDelay>
@@ -357,9 +280,7 @@
   <!-- EN: Some of your tame animals are roamers. If not kept in a pen or roped to a caravan hitching spot, they will wander away. -->
   <AlertAnimalPenNeededDesc>برخی از حیوانات اهلی شما پرسه زن هستند. اگر در آغل نگهداری نشوند یا به نقطه اتصال کاروان بسته نشوند، پرسه خواهند زد.</AlertAnimalPenNeededDesc>
   <!-- EN: You do not have any handlers to take animals to a pen.\n\nAssign a colonist to the Handling work type. -->
-  <AlertAnimalPenNeededNoHandlers>شما هیچ رام‌کننده‌ای برای بردن حیوانات به آغل ندارید.
-
-یک استعمارگر را به کار نگهداری حیوانات اختصاص دهید.</AlertAnimalPenNeededNoHandlers>
+  <AlertAnimalPenNeededNoHandlers>شما هیچ رام‌کننده‌ای برای بردن حیوانات به آغل ندارید.\n\nیک استعمارگر را به کار نگهداری حیوانات اختصاص دهید.</AlertAnimalPenNeededNoHandlers>
   <!-- EN: Create an animal pen by building a pen marker inside a fenced, barricaded, or walled area. Select the pen marker to see which animals it accepts and how many its pen can support.\n\nYour animal handlers will bring animals to their assigned pen automatically.\n\nA pen needs a door or gate to admit animals. -->
   <AlertAnimalPenNeededDescExplanation>با ساختن یک نشانگر آغل در داخل یک منطقه حصارکشی شده، سنگربندی شده یا دیوارکشی شده، یک آغل حیوانات ایجاد کنید. نشانگر آغل را انتخاب کنید تا ببینید کدام حیوانات را می‌پذیرد و آغل آن چند حیوان را می‌تواند پشتیبانی کند.\n\nنگهبانان حیوانات شما حیوانات را به طور خودکار به آغل اختصاص داده شده خود می‌آورند.\n\nیک آغل برای ورود حیوانات به در یا دروازه نیاز دارد.</AlertAnimalPenNeededDescExplanation>
   
@@ -398,15 +319,12 @@
   <!-- EN: Faction will become hostile if you stay -->
   <FactionWillBecomeHostileIfNotLeavingWithin>گروه در صورت ماندن متخاصم خواهد شد</FactionWillBecomeHostileIfNotLeavingWithin>
   <!-- EN: These factions will become hostile if you stay for longer at their settlement or outpost:\n{0} -->
-  <FactionWillBecomeHostileIfNotLeavingWithinDesc>این گروه‌ها در صورتی که بیشتر در سکونتگاه یا پاسگاه آن‌ها بمانید، متخاصم خواهند شد:
-{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+  <FactionWillBecomeHostileIfNotLeavingWithinDesc>این گروه‌ها در صورتی که بیشتر در سکونتگاه یا پاسگاه آن‌ها بمانید، متخاصم خواهند شد:\n{0}</FactionWillBecomeHostileIfNotLeavingWithinDesc>
 
   <!-- EN: {0} trees dying -->
   <AlertMinifiedTreeAboutToDie>{0} درخت در حال مرگ</AlertMinifiedTreeAboutToDie>
   <!-- EN: {0} extracted trees are going to die is less than a day. This will make some colonists unhappy because of their beliefs.\n\nYou can prevent this by replanting these trees. -->
-  <AlertMinifiedTreeAboutToDieDesc>{0} درخت ریشه‌دار جابه‌جاشده در کمتر از یک روز خشک خواهند شد. این موضوع به دلیل باورهای برخی استعمارگران باعث ناراحتی آن‌ها خواهد شد.
-
-می‌توانید با کاشت مجدد این درختان از این امر جلوگیری کنید.</AlertMinifiedTreeAboutToDieDesc>
+  <AlertMinifiedTreeAboutToDieDesc>{0} درخت ریشه‌دار جابه‌جاشده در کمتر از یک روز خشک خواهند شد. این موضوع به دلیل باورهای برخی استعمارگران باعث ناراحتی آن‌ها خواهد شد.\n\nمی‌توانید با کاشت مجدد این درختان از این امر جلوگیری کنید.</AlertMinifiedTreeAboutToDieDesc>
 
   <!-- EN: Need research bench -->
   <NeedResearchBench>نیاز به میز تحقیق</NeedResearchBench>
@@ -415,10 +333,6 @@
   
   <!-- UNUSED -->
   <HunterLacksWeapon>شکارچی فاقد سلاح مناسب است</HunterLacksWeapon>
-  <HunterLacksWeaponDesc>یک استعمارگر به عنوان شکارچی تعیین شده اما سلاح دوربرد مناسبی برای شکار ندارد.
-
-او تا زمانی که سلاح مناسبی حمل نکند، شکار نخواهد کرد.
-
-استعمارگران زیر به عنوان شکارچی تعیین شده‌اند و به سلاح دوربرد مناسب نیاز دارند:</HunterLacksWeaponDesc>
+  <HunterLacksWeaponDesc>یک استعمارگر به عنوان شکارچی تعیین شده اما سلاح دوربرد مناسبی برای شکار ندارد.\n\nاو تا زمانی که سلاح مناسبی حمل نکند، شکار نخواهد کرد.\n\nاستعمارگران زیر به عنوان شکارچی تعیین شده‌اند و به سلاح دوربرد مناسب نیاز دارند:</HunterLacksWeaponDesc>
 
 </LanguageData>

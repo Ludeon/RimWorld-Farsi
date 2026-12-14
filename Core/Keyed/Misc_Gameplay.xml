@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Various -->
@@ -109,9 +109,7 @@
   <!-- EN: Execute -->
   <Execute>اعدام</Execute>
   <!-- EN: Execute guilty colonist\n\nIf you toggle this on, a warden will proceed to execute this person. -->
-  <ExecuteColonist>اعدام استعمارگر مجرم
-
-اگر این گزینه را روشن کنید، یک نگهبان اقدام به اعدام این شخص خواهد کرد.</ExecuteColonist>
+  <ExecuteColonist>اعدام استعمارگر مجرم\n\nاگر این گزینه را روشن کنید، یک نگهبان اقدام به اعدام این شخص خواهد کرد.</ExecuteColonist>
   <!-- EN: {0_labelShort} is now marked for execution. The next available warden will go execute {0_objective}. -->
   <MessageColonistMarkedForExecution>{0_labelShort} اکنون برای اعدام علامت‌گذاری شده است. زندانبان بعدی در دسترس {0_objective} را اعدام خواهد کرد.</MessageColonistMarkedForExecution>
   <!-- EN: {0} of {1} -->
@@ -465,12 +463,7 @@
   <!-- EN: Required -->
   <Required>مورد نیاز</Required>
   <!-- EN: Warning: You cannot complete trade requests by using transport pods.\nIf you send the goods, the settlement will accept them as gifts but they will not reward you.\n\nFor trading, approach the settlement with a caravan!\n\nAre you sure you want to gift the loaded goods to the faction? -->
-  <GiveGiftViaTransportPodsTradeRequestWarning>هشدار: نمی‌توانید درخواست‌های تجاری را با استفاده از کپسول‌های حمل‌ونقل تکمیل کنید.
-اگر کالاها را ارسال کنید، سکونتگاه آن‌ها را به عنوان هدیه می‌پذیرد اما پاداشی به شما نمی‌دهد.
-
-برای تجارت، با یک کاروان به سکونتگاه بروید!
-
-آیا مطمئن هستید که می‌خواهید کالاهای بارگیری‌شده را به گروه هدیه دهید؟</GiveGiftViaTransportPodsTradeRequestWarning>
+  <GiveGiftViaTransportPodsTradeRequestWarning>هشدار: نمی‌توانید درخواست‌های تجاری را با استفاده از کپسول‌های حمل‌ونقل تکمیل کنید.\nاگر کالاها را ارسال کنید، سکونتگاه آن‌ها را به عنوان هدیه می‌پذیرد اما پاداشی به شما نمی‌دهد.\n\nبرای تجارت، با یک کاروان به سکونتگاه بروید!\n\nآیا مطمئن هستید که می‌خواهید کالاهای بارگیری‌شده را به گروه هدیه دهید؟</GiveGiftViaTransportPodsTradeRequestWarning>
   <!-- EN: prisoner -->
   <PrisonerLower>زندانی</PrisonerLower>
   <!-- EN: prisoners -->
@@ -544,9 +537,7 @@
   <!-- EN: Natural goodwill range -->
   <NaturalGoodwillRange>محدوده حسن نیت طبیعی</NaturalGoodwillRange>
   <!-- EN: Natural goodwill is based on faction identities and beliefs. If current goodwill is far from natural goodwill, it will slowly shift towards natural goodwill over time.\n\nAll goodwill effects are multiplied by {0} when moving towards natural goodwill. -->
-  <NaturalGoodwillDescription>حسن نیت طبیعی بر اساس هویت و باورهای گروه است. اگر حسن نیت فعلی از حسن نیت طبیعی دور باشد، به مرور زمان به سمت حسن نیت طبیعی تغییر می‌کند.
-
-تمام اثرات حسن نیت هنگام حرکت به سمت حسن نیت طبیعی در {0} ضرب می‌شوند.</NaturalGoodwillDescription>
+  <NaturalGoodwillDescription>حسن نیت طبیعی بر اساس هویت و باورهای گروه است. اگر حسن نیت فعلی از حسن نیت طبیعی دور باشد، به مرور زمان به سمت حسن نیت طبیعی تغییر می‌کند.\n\nتمام اثرات حسن نیت هنگام حرکت به سمت حسن نیت طبیعی در {0} ضرب می‌شوند.</NaturalGoodwillDescription>
   <!-- EN: reducing resistance of {0_nameIndef} -->
   <JobReport_ReduceResistance>کاهش مقاومت {0_nameIndef}</JobReport_ReduceResistance>
   <!-- EN: Too large -->
@@ -1274,17 +1265,9 @@
   <!-- EN: Toggle room stats display.\n\nDisplays room stats of the room where the cursor is pointing. -->
   <ShowRoomStatsToggleButton>تغییر وضعیت نمایش آمار اتاق.\n\nآمار اتاقی که اشاره‌گر در آن قرار دارد را نمایش می‌دهد.</ShowRoomStatsToggleButton>
   <!-- EN: Toggle colonist bar.\n\nDisplays icons and basic status for all colonists along the top of the screen.\n\nYou can reorder the colonists in the colonist bar by right-click and dragging them. -->
-  <ShowColonistBarToggleButton>تغییر وضعیت نوار استعمارگران.
-
-تصاویر و وضعیت پایه همه استعمارگران را در بالای صفحه نمایش می‌دهد.
-
-می‌توانید با راست‌کلیک و کشیدن استعمارگران، ترتیب آن‌ها را در نوار تغییر دهید.</ShowColonistBarToggleButton>
+  <ShowColonistBarToggleButton>تغییر وضعیت نوار استعمارگران.\n\nتصاویر و وضعیت پایه همه استعمارگران را در بالای صفحه نمایش می‌دهد.\n\nمی‌توانید با راست‌کلیک و کشیدن استعمارگران، ترتیب آن‌ها را در نوار تغییر دهید.</ShowColonistBarToggleButton>
   <!-- EN: Toggle colonist bar.\n\nDisplays icons and basic status for all colonists along the top of the screen.\n\nYou can reorder the colonists in the colonist bar by pressing the left trigger button and dragging them. -->
-  <ShowColonistBarToggleButtonController>تغییر وضعیت نوار استعمارگران.
-
-تصاویر و وضعیت پایه همه استعمارگران را در بالای صفحه نمایش می‌دهد.
-
-می‌توانید با نگه داشتن دکمه ماشه چپ و کشیدن آن‌ها، ترتیبشان را تغییر دهید.</ShowColonistBarToggleButtonController>
+  <ShowColonistBarToggleButtonController>تغییر وضعیت نوار استعمارگران.\n\nتصاویر و وضعیت پایه همه استعمارگران را در بالای صفحه نمایش می‌دهد.\n\nمی‌توانید با نگه داشتن دکمه ماشه چپ و کشیدن آن‌ها، ترتیبشان را تغییر دهید.</ShowColonistBarToggleButtonController>
   <!-- EN: Toggle automatically expanding the home area around new constructions. -->
   <AutoHomeAreaToggleButton>تغییر وضعیت گسترش خودکار منطقه خانه در اطراف ساخت و سازهای جدید.</AutoHomeAreaToggleButton>
   <!-- EN: Toggle automatic rebuild of destroyed structures in the home area. -->
@@ -1310,9 +1293,7 @@
   <!-- EN: Toggle visibility of names of landforms. -->
   <ShowWorldFeaturesToggleButton>تغییر وضعیت نمایش نام عوارض زمین.</ShowWorldFeaturesToggleButton>
   <!-- EN: Toggle heat overlay. This shows the air temperature in each room and outdoors.\n\nColonists will be unhappy if the temperature is too high or too low. Exposure to extreme temperatures can lead to hypothermia, frostbite, heatstroke, burns, and death. -->
-  <ShowTemperatureOverlayToggleButton>تغییر وضعیت نمای دما. دمای هوا را در هر اتاق و فضای باز نشان می‌دهد.
-
-اگر دما خیلی بالا یا خیلی پایین باشد استعمارگران ناراحت خواهند شد. قرار گرفتن در معرض دماهای شدید می‌تواند منجر به سرمازدگی (هیپوترمی)، یخ‌زدگی، گرمازدگی، سوختگی و مرگ شود.</ShowTemperatureOverlayToggleButton>
+  <ShowTemperatureOverlayToggleButton>تغییر وضعیت نمای دما. دمای هوا را در هر اتاق و فضای باز نشان می‌دهد.\n\nاگر دما خیلی بالا یا خیلی پایین باشد استعمارگران ناراحت خواهند شد. قرار گرفتن در معرض دماهای شدید می‌تواند منجر به سرمازدگی (هیپوترمی)، یخ‌زدگی، گرمازدگی، سوختگی و مرگ شود.</ShowTemperatureOverlayToggleButton>
 
   <!-- Hotkeys -->
   <!-- EN: Hotkey -->
@@ -1394,9 +1375,7 @@
   <!-- EN: Contains -->
   <CasketContains>حاوی</CasketContains>
   <!-- EN: Warning!\n\n{PAWN_nameDef} is your last free-standing colonist! If you let {PAWN_objective} step into that casket, you may not be able to continue playing. Are you sure you want to proceed? -->
-  <CasketWarning>هشدار!
-
-{PAWN_nameDef} آخرین استعمارگر آزاد شماست! اگر اجازه دهید {PAWN_objective} وارد آن تابوت شود، ممکن است نتوانید به بازی ادامه دهید. آیا مطمئن هستید که می‌خواهید ادامه دهید؟</CasketWarning>
+  <CasketWarning>هشدار!\n\n{PAWN_nameDef} آخرین استعمارگر آزاد شماست! اگر اجازه دهید {PAWN_objective} وارد آن تابوت شود، ممکن است نتوانید به بازی ادامه دهید. آیا مطمئن هستید که می‌خواهید ادامه دهید؟</CasketWarning>
 
   <!-- Ship launch report -->
   <!-- EN: Cannot launch. -->
@@ -1492,13 +1471,9 @@
   <!-- EN: Your machine persona will now try to guide the ship to a safe place. It might find a prosperous planet in this system. Or, it may undertake a centuries-long journey to another star. It might even decide to hide under ice on an asteroid for a few thousand years, waiting for someone to build a new glitterworld here.\n\nYou'll find out when you wake up. -->
   <GameOverShipLaunchedEnding>شخصیت ماشینی شما اکنون سعی خواهد کرد کشتی را به مکانی امن هدایت کند. ممکن است سیاره‌ای مرفه در این سیستم پیدا کند. یا ممکن است سفری چند قرنی به ستاره‌ای دیگر را آغاز کند. حتی ممکن است تصمیم بگیرد برای چند هزار سال زیر یخ روی یک سیارک پنهان شود و منتظر بماند تا کسی یک دنیای پر زرق و برق جدید در اینجا بسازد.\n\nوقتی بیدار شدید متوجه خواهید شد.</GameOverShipLaunchedEnding>
   <!-- EN: These colonists escaped:\n\n{0} -->
-  <GameOverColonistsEscaped>این استعمارگران فرار کردند:
-
-{0}</GameOverColonistsEscaped>
+  <GameOverColonistsEscaped>این استعمارگران فرار کردند:\n\n{0}</GameOverColonistsEscaped>
   <!-- EN: These colonists were left behind:\n\n{0} -->
-  <GameOverColonistsLeft>این استعمارگران جا ماندند:
-
-{0}</GameOverColonistsLeft>
+  <GameOverColonistsLeft>این استعمارگران جا ماندند:\n\n{0}</GameOverColonistsLeft>
   <!-- EN: In memory of:\n -->
   <GameOverInMemoryOf>به یاد:\n</GameOverInMemoryOf>
   <!-- EN: Keep watching -->
@@ -1508,9 +1483,7 @@
   <!-- EN: Create new wanderers -->
   <GameOverCreateNewWanderers>ایجاد سرگردان‌های جدید</GameOverCreateNewWanderers>
   <!-- EN: Everyone is dead or gone. Perhaps someone will find a use for the ruins of this place.\n\nChoose new wanderers arrive at your colony and continue the story. -->
-  <GameOverCreateNewWanderersText>همه مرده‌اند یا رفته‌اند. شاید کسی برای ویرانه‌های این مکان استفاده‌ای پیدا کند.
-
-سرگردان‌های جدیدی را انتخاب کنید تا به مستعمره شما برسند و داستان را ادامه دهند.</GameOverCreateNewWanderersText>
+  <GameOverCreateNewWanderersText>همه مرده‌اند یا رفته‌اند. شاید کسی برای ویرانه‌های این مکان استفاده‌ای پیدا کند.\n\nسرگردان‌های جدیدی را انتخاب کنید تا به مستعمره شما برسند و داستان را ادامه دهند.</GameOverCreateNewWanderersText>
   <!-- EN: Main menu -->
   <GameOverMainMenu>منوی اصلی</GameOverMainMenu>
   <!-- EN: No colony -->
@@ -1866,9 +1839,7 @@
   <!-- EN: Some of the selected participants are sleeping. They will wake up once you start the event. -->
   <RitualBeginSleepingWarning>برخی از شرکت‌کنندگان انتخاب شده خواب هستند. آنها پس از شروع رویداد بیدار خواهند شد.</RitualBeginSleepingWarning>
   <!-- EN: This position is best done by a colonist holding the social role of {0}.\n\nIf someone without this role fills this position, you won't get the following bonus(es) -->
-  <RitualRoleRequiresSocialRole>بهتر است این جایگاه توسط استعمارگری با نقش اجتماعی {0} انجام شود.
-
-اگر کسی بدون این نقش آن را بر عهده بگیرد، پاداش(های) زیر را دریافت نخواهید کرد</RitualRoleRequiresSocialRole>
+  <RitualRoleRequiresSocialRole>بهتر است این جایگاه توسط استعمارگری با نقش اجتماعی {0} انجام شود.\n\nاگر کسی بدون این نقش آن را بر عهده بگیرد، پاداش(های) زیر را دریافت نخواهید کرد</RitualRoleRequiresSocialRole>
   <!-- EN: No substitute available for the role of {0}. -->
   <RitualRoleCantSubstitute>جایگزینی برای نقش {0} موجود نیست.</RitualRoleCantSubstitute>
   <!-- EN: {0} progress -->
@@ -1884,9 +1855,7 @@
   <!-- EN: Ritual ambience sound -->
   <RitualAmbienceSound>صدای محیطی مراسم</RitualAmbienceSound>
   <!-- EN: Total {0} quality is below {1}. Proceeding will most likely negatively impact your colony.\n\nAre you sure? -->
-  <RitualQualityLowWarning>کیفیت کل {0} کمتر از {1} است. ادامه دادن به احتمال زیاد تأثیر منفی بر مستعمره شما خواهد گذاشت.
-
-آیا مطمئن هستید؟</RitualQualityLowWarning>
+  <RitualQualityLowWarning>کیفیت کل {0} کمتر از {1} است. ادامه دادن به احتمال زیاد تأثیر منفی بر مستعمره شما خواهد گذاشت.\n\nآیا مطمئن هستید؟</RitualQualityLowWarning>
   <!-- EN: No reachable appropriate place to speak. -->
   <AbilitySpeechDisabledNoSpot>مکان مناسب قابل دسترسی برای صحبت کردن وجود ندارد.</AbilitySpeechDisabledNoSpot>
   <!-- EN: {0_labelShort} is incapable of {1}. -->

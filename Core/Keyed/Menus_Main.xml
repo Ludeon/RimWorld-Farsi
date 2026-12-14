@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Main menu -->
@@ -279,9 +279,9 @@
   <!-- EN: This mod was made for a newer version of RimWorld than this, and will probably not work correctly. -->
   <ModNotMadeForThisVersion_Newer>این ماد برای نسخه جدیدتری از RimWorld ساخته شده است و احتمالاً به‌درستی کار نخواهد کرد.</ModNotMadeForThisVersion_Newer>
   <!-- EN: Mod needs properly formatted supported version information in About.xml. Like this: <supportedVersions><li>{0}</li></supportedVersions> - <targetVersion> is deprecated. Check log for further information. -->
-  <MessageModNeedsWellFormattedTargetVersion>ماد نیاز به اطلاعات نسخه پشتیبانی‌شده با قالب صحیح در About.xml دارد. مانند این: &lt;supportedVersions&gt;&lt;li&gt;{0}&lt;/li&gt;&lt;/supportedVersions&gt; - تگ &lt;targetVersion&gt; منسوخ شده است. برای اطلاعات بیشتر گزارش را بررسی کنید.</MessageModNeedsWellFormattedTargetVersion>
+  <MessageModNeedsWellFormattedTargetVersion>ماد نیاز به اطلاعات نسخه پشتیبانی‌شده با قالب صحیح در About.xml دارد. مانند این: &lt;supportedVersions>&lt;li>{0}&lt;/li>&lt;/supportedVersions> - تگ &lt;targetVersion> منسوخ شده است. برای اطلاعات بیشتر گزارش را بررسی کنید.</MessageModNeedsWellFormattedTargetVersion>
   <!-- EN: Mod needs a unique, properly formatted packageId in About.xml. It must must meet following requirements:\n\n  - Alphanumeric characters and dot only.\n  - No spaces.\n  - At least one dot.\n  - No repeated dots in a row, or starting or ending with a dot.\n  - 60 characters or less.\n  - Cannot contain word "Ludeon".\n\nFor example:\n<packageId>AuthorName.ModName</packageId>\n<packageId>AuthorName.ModName.Specific</packageId> -->
-  <MessageModNeedsWellFormattedPackageId>ماد نیاز به یک packageId یکتا و با قالب صحیح در About.xml دارد. باید شرایط زیر را داشته باشد:\n\n  - فقط حروف، اعداد انگلیسی و نقطه.\n  - بدون فاصله.\n  - حداقل یک نقطه.\n  - بدون نقطه‌های تکراری پشت سر هم، یا شروع یا پایان با نقطه.\n  - 60 کاراکتر یا کمتر.\n  - نباید شامل کلمه «Ludeon» باشد.\n\nمثال:\n&lt;packageId&gt;AuthorName.ModName&lt;/packageId&gt;\n&lt;packageId&gt;AuthorName.ModName.Specific&lt;/packageId&gt;</MessageModNeedsWellFormattedPackageId>
+  <MessageModNeedsWellFormattedPackageId>ماد نیاز به یک packageId یکتا و با قالب صحیح در About.xml دارد. باید شرایط زیر را داشته باشد:\n\n  - فقط حروف، اعداد انگلیسی و نقطه.\n  - بدون فاصله.\n  - حداقل یک نقطه.\n  - بدون نقطه‌های تکراری پشت سر هم، یا شروع یا پایان با نقطه.\n  - 60 کاراکتر یا کمتر.\n  - نباید شامل کلمه «Ludeon» باشد.\n\nمثال:\n&lt;packageId>AuthorName.ModName&lt;/packageId>\n&lt;packageId>AuthorName.ModName.Specific&lt;/packageId></MessageModNeedsWellFormattedPackageId>
   <!-- EN: This mod has issues in LoadFolders.xml, that you need to resolve before uploading: -->
   <ModHadLoadFolderIssues>این ماد در LoadFolders.xml مشکلاتی دارد که باید پیش از آپلود برطرف کنید:</ModHadLoadFolderIssues>
   <!-- EN: Folder {0} specified for version {1} doesn't exist. -->
@@ -297,7 +297,7 @@
   <!-- EN: Invalid version order: 'default' should be defined first. -->
   <ModLoadFolderOutOfOrderDefault>ترتیب نسخه نامعتبر: 'default' باید ابتدا تعریف شود.</ModLoadFolderOutOfOrderDefault>
   <!-- EN: Using 'default' in load folders is deprecated. Please define folders for each version using the <v...> tags. -->
-  <ModLoadFolderDefaultDeprecated>استفاده از 'default' در پوشه‌های بارگذاری منسوخ شده است. لطفاً پوشه‌ها را برای هر نسخه با استفاده از تگ‌های &lt;v...&gt; تعریف کنید.</ModLoadFolderDefaultDeprecated>
+  <ModLoadFolderDefaultDeprecated>استفاده از 'default' در پوشه‌های بارگذاری منسوخ شده است. لطفاً پوشه‌ها را برای هر نسخه با استفاده از تگ‌های &lt;v...> تعریف کنید.</ModLoadFolderDefaultDeprecated>
   <!-- EN: Version {0} is defined in load folders, but is not listed in 'supportedVersions' of mod's About.xml. -->
   <ModLoadFolderDefinesUnsupportedGameVersion>نسخه {0} در پوشه‌های بارگذاری تعریف شده است، اما در 'supportedVersions' فایل About.xml ماد فهرست نشده است.</ModLoadFolderDefinesUnsupportedGameVersion>
   <!-- EN: Drag to reorder -->

@@ -100,11 +100,7 @@
   <!-- EN: Lawbreaker: {PAWN_labelShort} -->
   <LetterLawViolationDetectedLabel>قانون‌شکن: {PAWN_labelShort}</LetterLawViolationDetectedLabel>
   <!-- EN: {FACTION_name} has detected {PAWN_labelShort}'s illegal use of: {CULPRIT} (detection chance {CHANCE}).\n\nAccording to the laws of {FACTION_name}, only those who hold the title of {TITLE} are allowed to use {CULPRIT}.\n\nAs a penalty, your faction relations have fallen by {GOODWILL}. -->
-  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name} استفاده غیرقانونی {PAWN_labelShort} از {CULPRIT} را شناسایی کرده است (شانس شناسایی {CHANCE}).
-
-طبق قوانین {FACTION_name}، فقط کسانی که عنوان {TITLE} را دارند مجاز به استفاده از {CULPRIT} هستند.
-
-به عنوان جریمه، روابط گروه شما به میزان {GOODWILL} کاهش یافته است.</LetterLawViolationDetectedForbiddenThingUse>
+  <LetterLawViolationDetectedForbiddenThingUse>{FACTION_name} استفاده غیرقانونی {PAWN_labelShort} از {CULPRIT} را شناسایی کرده است (شانس شناسایی {CHANCE}).\n\nطبق قوانین {FACTION_name}، فقط کسانی که عنوان {TITLE} را دارند مجاز به استفاده از {CULPRIT} هستند.\n\nبه عنوان جریمه، روابط گروه شما به میزان {GOODWILL} کاهش یافته است.</LetterLawViolationDetectedForbiddenThingUse>
 
   <!-- Wild decree mental break -->
   <!-- EN: Wild decree -->
