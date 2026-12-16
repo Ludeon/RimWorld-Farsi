@@ -34,6 +34,7 @@
     <Compile Include="..\Source\Text\PersianSearchMatcher.cs" Link="Source\Text\PersianSearchMatcher.cs" />
     <Compile Include="..\Source\Text\PersianTextNormalizer.cs" Link="Source\Text\PersianTextNormalizer.cs" />
     <Compile Include="..\Source\Text\RichTextTokenizer.cs" Link="Source\Text\RichTextTokenizer.cs" />
+    <Compile Include="..\Source\Text\RtlAnchorPolicy.cs" Link="Source\Text\RtlAnchorPolicy.cs" />
     <Compile Include="..\Source\Text\RtlClipGeometry.cs" Link="Source\Text\RtlClipGeometry.cs" />
     <Compile Include="..\Source\Text\RtlDiagnostics.cs" Link="Source\Text\RtlDiagnostics.cs" />
     <Compile Include="..\Source\Text\RtlGenerationalCache.cs" Link="Source\Text\RtlGenerationalCache.cs" />

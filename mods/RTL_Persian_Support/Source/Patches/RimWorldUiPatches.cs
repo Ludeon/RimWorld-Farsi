@@ -551,7 +551,8 @@ namespace RTL_Persian.Patches
 
     /// <summary>
     /// Swaps Left and Right horizontal anchors for UI rows that draw a label (MiddleLeft) and a
-    /// colored value/percentage (MiddleRight) into the same Rect (e.g. HealthCardUtility.DrawLeftRow),
+    /// colored value/percentage (MiddleRight) into the same Rect (HealthCardUtility.DrawLeftRow and
+    /// its caller DrawOverviewTab, which can inline DrawLeftRow under .NET 10 / WaylithCLR Tiered JIT),
     /// preventing RTL mirroring from stacking both strings on top of each other on the right edge.
     /// </summary>
     [HarmonyPatch]
@@ -561,11 +562,18 @@ namespace RTL_Persian.Patches
 
         private static List<MethodBase> CollectTargets()
         {
-            var list = new List<MethodBase>(1);
+            var list = new List<MethodBase>(2);
             Type healthCard = AccessTools.TypeByName("RimWorld.HealthCardUtility");
-            MethodInfo drawLeftRow = healthCard == null ? null : AccessTools.DeclaredMethod(healthCard, "DrawLeftRow");
-            if (drawLeftRow != null)
-                list.Add(drawLeftRow);
+            if (healthCard != null)
+            {
+                MethodInfo drawOverviewTab = AccessTools.DeclaredMethod(healthCard, "DrawOverviewTab");
+                if (drawOverviewTab != null)
+                    list.Add(drawOverviewTab);
+
+                MethodInfo drawLeftRow = AccessTools.DeclaredMethod(healthCard, "DrawLeftRow");
+                if (drawLeftRow != null)
+                    list.Add(drawLeftRow);
+            }
             return list;
         }
 
@@ -578,23 +586,18 @@ namespace RTL_Persian.Patches
         [HarmonyPrefix]
         public static void Prefix(out bool __state)
         {
+            __state = RtlGuiBackend.InvertHorizontalAnchorActive;
             if (RTL_Support.IsPersianActive()
                 && (RTL_Support.GetModSettings()?.enableRTLAlignment ?? true))
             {
-                __state = true;
-                RtlGuiBackend.InvertHorizontalAnchorDepth++;
-            }
-            else
-            {
-                __state = false;
+                RtlGuiBackend.InvertHorizontalAnchorActive = true;
             }
         }
 
         [HarmonyFinalizer]
         public static Exception Finalizer(Exception __exception, bool __state)
         {
-            if (__state)
-                RtlGuiBackend.InvertHorizontalAnchorDepth = Math.Max(0, RtlGuiBackend.InvertHorizontalAnchorDepth - 1);
+            RtlGuiBackend.InvertHorizontalAnchorActive = __state;
             return __exception;
         }
     }

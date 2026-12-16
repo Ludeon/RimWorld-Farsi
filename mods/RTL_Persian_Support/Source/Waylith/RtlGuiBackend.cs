@@ -76,7 +76,7 @@ namespace RTL_Persian.Waylith
         }
 
         internal static int TextFieldDrawDepth;
-        internal static int InvertHorizontalAnchorDepth;
+        internal static bool InvertHorizontalAnchorActive;
         internal static float ButtonTextSubtleWidthTrim;
         internal static float RightReserveTrim;
         internal static float OneShotWidthTrim;
@@ -211,13 +211,12 @@ namespace RTL_Persian.Waylith
             float oneShotTrim = OneShotWidthTrim;
             OneShotWidthTrim = 0f;
 
-            bool suppressMirror = false;
-            if (InvertHorizontalAnchorDepth > 0 && !ActiveStatRow.Active)
-            {
-                anchor = InvertHorizontalAnchor(anchor);
-                suppressMirror = true;
-            }
-            else if (ActiveStatRow.Active)
+            anchor = RtlAnchorPolicy.ResolveInitialDrawAnchor(
+                anchor,
+                InvertHorizontalAnchorActive,
+                ActiveStatRow.Active,
+                out bool suppressMirror);
+            if (ActiveStatRow.Active)
             {
                 const float gutter = 8f;
                 float labelWidth = ActiveStatRow.RowWidth - ActiveStatRow.ValueWidth;
@@ -228,7 +227,7 @@ namespace RTL_Persian.Waylith
                         rect.y,
                         Math.Max(1f, rect.width - gutter),
                         rect.height);
-                    anchor = SetHorizontalAnchor(anchor, 2);
+                    anchor = RtlAnchorPolicy.SetHorizontalAnchor(anchor, 2);
                     if (clipRect.width > 0f && clipRect.height > 0f)
                         clipRect = rect;
                     suppressMirror = true;
@@ -236,7 +235,7 @@ namespace RTL_Persian.Waylith
                 else if (Math.Abs(rect.width - ActiveStatRow.ValueWidth) < 1f && rect.x > 9f)
                 {
                     rect = new Rect(8f, rect.y, rect.width, rect.height);
-                    anchor = SetHorizontalAnchor(anchor, 0);
+                    anchor = RtlAnchorPolicy.SetHorizontalAnchor(anchor, 0);
                     if (clipRect.width > 0f && clipRect.height > 0f)
                         clipRect = rect;
                     suppressMirror = true;
@@ -288,7 +287,7 @@ namespace RTL_Persian.Waylith
             bool mirroredToRight = false;
             if (!suppressMirror && rtlAlignEnabled && TextFieldDrawDepth == 0 && !RTL_Support.suppressAnchorPatch && !isUnboundedDummyRect && block.AnyRtlParagraph)
             {
-                TextAnchor mirrored = MirrorLeftAnchorToRight(anchor);
+                TextAnchor mirrored = RtlAnchorPolicy.MirrorLeftAnchorToRight(anchor);
                 mirroredToRight = mirrored != anchor;
                 effectiveAnchor = mirrored;
             }
@@ -556,44 +555,6 @@ namespace RTL_Persian.Waylith
             verts.Add(new GuiVertex { position = new Vector2(x + w + topSkew, y), uv = new Vector2(info.U1, info.V0), color = color });
             verts.Add(new GuiVertex { position = new Vector2(x + w, y + h), uv = new Vector2(info.U1, info.V1), color = color });
             verts.Add(new GuiVertex { position = new Vector2(x, y + h), uv = new Vector2(info.U0, info.V1), color = color });
-        }
-
-        private static TextAnchor MirrorLeftAnchorToRight(TextAnchor anchor)
-        {
-            return anchor switch
-            {
-                TextAnchor.UpperLeft => TextAnchor.UpperRight,
-                TextAnchor.MiddleLeft => TextAnchor.MiddleRight,
-                TextAnchor.LowerLeft => TextAnchor.LowerRight,
-                _ => anchor
-            };
-        }
-
-        private static TextAnchor InvertHorizontalAnchor(TextAnchor anchor)
-        {
-            return anchor switch
-            {
-                TextAnchor.UpperLeft => TextAnchor.UpperRight,
-                TextAnchor.MiddleLeft => TextAnchor.MiddleRight,
-                TextAnchor.LowerLeft => TextAnchor.LowerRight,
-                TextAnchor.UpperRight => TextAnchor.UpperLeft,
-                TextAnchor.MiddleRight => TextAnchor.MiddleLeft,
-                TextAnchor.LowerRight => TextAnchor.LowerLeft,
-                _ => anchor
-            };
-        }
-
-        private static TextAnchor SetHorizontalAnchor(TextAnchor anchor, int horizontal)
-        {
-            // horizontal: 0 = Left, 2 = Right; preserves vertical row (Upper/Middle/Lower).
-            return anchor switch
-            {
-                TextAnchor.MiddleLeft or TextAnchor.MiddleCenter or TextAnchor.MiddleRight
-                    => horizontal == 0 ? TextAnchor.MiddleLeft : TextAnchor.MiddleRight,
-                TextAnchor.LowerLeft or TextAnchor.LowerCenter or TextAnchor.LowerRight
-                    => horizontal == 0 ? TextAnchor.LowerLeft : TextAnchor.LowerRight,
-                _ => horizontal == 0 ? TextAnchor.UpperLeft : TextAnchor.UpperRight
-            };
         }
 
         private static float ComputeVerticalStart(Rect rect, float blockHeight, TextAnchor anchor)
