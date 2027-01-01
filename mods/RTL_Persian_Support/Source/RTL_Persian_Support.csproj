@@ -18,7 +18,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
-    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" PrivateAssets="All" Condition="'$(UseLocalManaged)' != 'true'" />
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" PrivateAssets="All" Condition="'$(UseLocalManaged)' != 'true'" />
   </ItemGroup>
 
   <ItemGroup>
